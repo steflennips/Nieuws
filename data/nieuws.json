@@ -1,12 +1,12 @@
 {
- "bijgewerkt": "2026-11-28T12:35:03+00:00",
+ "bijgewerkt": "2026-11-29T12:48:06+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
    "status": "OK",
    "items": 20,
-   "bewaard": 11,
-   "verouderd": 8,
+   "bewaard": 10,
+   "verouderd": 9,
    "geweigerd": 0
   },
   {
@@ -4349,76 +4349,6 @@
    "datum": "2026-09-30",
    "samenvatting": "Een sterke stijging in winkeldiefstal maakt dat steeds meer Britse supermarkten en winkels beveiligingscamera's met AI-technologie en gezichtsherkenning installeren. \"Als we dat niet doen, gaan we failliet\", zegt Nathan Walmsley, de manager van supermarktketen Filco in Wales. \"Zo extreem is het\",...",
    "url": "https://nos.nl/l/2633181"
-  },
-  {
-   "id": "8b50552abc3b",
-   "titel": "FabCon and SQLCon Barcelona 2026: What’s new in Microsoft OneLake and its rapidly growing ecosystem",
-   "categorie": "BI",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-09-29",
-   "samenvatting": "If you haven’t already, check out Arun Ulag’s hero blog “FabCon and SQLCon 2026 in Barcelona: Building the data foundation for Microsoft Copilot and Agents” for a complete look at all our FabCon and SQLCon announcements across both Fabric and our database offerings. Organizations are moving quick...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/FabCon-and-SQLCon-Barcelona-2026-What-s-new-in-Microsoft-OneLake/ba-p/5369146"
-  },
-  {
-   "id": "796600bacc61",
-   "titel": "FabCon/SQLCon Barcelona 2026: What’s new in Fabric Data Factory",
-   "categorie": "BI",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-09-29",
-   "samenvatting": "If you haven't already, check out FabCon and SQLCon 2026 in Barcelona: Building the data foundation for Microsoft Copilot and Agents for a complete look at all of our FabCon Europe announcements across Fabric and Microsoft Databases. Almost every conversation I have with customers comes back to t...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/FabCon-SQLCon-Barcelona-2026-What-s-new-in-Fabric-Data-Factory/ba-p/5369551"
-  },
-  {
-   "id": "52701d7d8b2b",
-   "titel": "Power BI’s next chapter: The evolution of business intelligence",
-   "categorie": "BI",
-   "bron": "Power BI Blog (Microsoft)",
-   "taal": "en",
-   "datum": "2026-09-29",
-   "samenvatting": "If you haven't already, check out FabCon and SQLCon 2026 in Barcelona: Building the data foundation for Microsoft Copilot and Agents for a complete look at all of our FabCon Europe announcements across Fabric and Microsoft Databases. More than a decade ago, I watched Power BI change the way users...",
-   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-s-next-chapter-The-evolution-of-business-intelligence/ba-p/5369131"
-  },
-  {
-   "id": "36df02f7be51",
-   "titel": "Modernize your Azure Data Estate with Microsoft Fabric: A guided path from Azure Data Factory and Azure Synapse",
-   "categorie": "BI",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-09-29",
-   "samenvatting": "Authors: Faisal Mohamood and Bogdan Crivat If you haven't already, check out FabCon and SQLCon 2026 in Barcelona: Building the data foundation for Microsoft Copilot and Agents for a complete look at all of our FabCon Europe announcements across Fabric and Microsoft Databases. Most enterprise anal...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Modernize-your-Azure-Data-Estate-with-Microsoft-Fabric-A-guided/ba-p/5369129"
-  },
-  {
-   "id": "1d154616a3df",
-   "titel": "Trusted AI starts with Microsoft Fabric, Real-Time Intelligence, and IQ",
-   "categorie": "BI",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-09-29",
-   "samenvatting": "If you haven't already, check out FabCon and SQLCon 2026 in Barcelona: Building the data foundation for Microsoft Copilot and Agents for a complete look at all of our FabCon Europe announcements across Fabric and Microsoft Databases. Microsoft IQ: One enterprise, acting on one live picture Organi...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Trusted-AI-starts-with-Microsoft-Fabric-Real-Time-Intelligence/ba-p/5369528"
-  },
-  {
-   "id": "1c8b159a7e88",
-   "titel": "From prompt to production: What's new in Fabric Apps",
-   "categorie": "BI",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-09-29",
-   "samenvatting": "If you haven't already, check out FabCon and SQLCon 2026 in Barcelona: Building the data foundation for Microsoft Copilot and Agents for a complete look at all of our FabCon Europe announcements across Fabric and Microsoft Databases. Fabric Apps is the application layer built on Microsoft Fabric....",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/From-prompt-to-production-What-s-new-in-Fabric-Apps/ba-p/5369134"
-  },
-  {
-   "id": "0d1fcab20ea2",
-   "titel": "Connecting apps, databases, and AI on one foundation: new innovations at SQLCon and FabCon EU 2026",
-   "categorie": "Data",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-09-29",
-   "samenvatting": "If you haven't already, check out FabCon and SQLCon 2026 in Barcelona: Building the data foundation for Microsoft Copilot and Agents for a complete look at all of our FabCon Europe announcements across Fabric and Microsoft Databases. AI is changing what organizations need from their databases. Th...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Connecting-apps-databases-and-AI-on-one-foundation-new/ba-p/5369538"
   }
  ]
 }
