@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-29T12:48:06+00:00",
+ "bijgewerkt": "2026-11-30T14:43:27+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
@@ -66,7 +66,7 @@
    "feed": "Techzine",
    "status": "OK",
    "items": 10,
-   "bewaard": 5,
+   "bewaard": 2,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -80,6 +80,36 @@
   }
  ],
  "items": [
+  {
+   "id": "ec8101ee1cb0",
+   "titel": "Chatbots schieten tekort, ACM en AP komen met leidraad",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-11-30",
+   "samenvatting": "Chatbots moeten klanten en burgers helpen en niet van het kastje naar de muur sturen. Toch gebeurt dat in de praktijk nog te vaak. Veel organisaties zetten digitale assistenten inmiddels in als eerste aanspreekpunt voor klanten en burgers, maar gebruikers blijven geregeld in onduidelijkheid achter.",
+   "url": "https://www.computable.nl/2026/11/30/chatbots-schieten-tekort-acm-en-ap-komen-met-leidraad/"
+  },
+  {
+   "id": "cf5be9bf0980",
+   "titel": "Pega Surveyor laat AI-agents verouderde legacy-code doorgronden",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-11-30",
+   "samenvatting": "Pega Surveyor zet AI-agents in op basis van AWS Transform om verouderde code te analyseren. De inzichten gaan rechtstreeks naar Pega Blueprint en Infinity Studio, waar nieuwe applicaties worden ontworpen en gebouwd. Veel organisaties draaien nog op systemen waarvan de oorspronkelijke architecten...",
+   "url": "https://www.techzine.nl/nieuws/devops/584546/pega-surveyor-laat-ai-agents-verouderde-legacy-code-doorgronden/"
+  },
+  {
+   "id": "90b14e873b9f",
+   "titel": "Hoe ver is XPENG echt met zijn zakelijke robots en eigen AI-chips?",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-11-30",
+   "samenvatting": "Waar XPENG afgelopen zomer in München vooral een stip op de horizon zette, draait de onderliggende technologie in Guangzhou inmiddels in de praktijk. Tijdens demonstraties met autonoom rijdende auto’s, een bemande eVTOL en humanoïde robot IRON wordt duidelijk dat de fabrikant bouwt aan één unifor...",
+   "url": "https://www.techzine.nl/blogs/infrastructure/584539/hoe-ver-is-xpeng-echt-met-zijn-zakelijke-robots-en-eigen-ai-chips/"
+  },
   {
    "id": "efa000962777",
    "titel": "Architectural Patterns for Deterministic AI Pipelines",
@@ -4319,36 +4349,6 @@
    "datum": "2026-10-01",
    "samenvatting": "API contract testing helps you catch breaking changes before they disrupt your workflows. See how n8n validates API responses while your automations run.",
    "url": "https://blog.n8n.io/how-api-contract-testing-prevents-production-failures/"
-  },
-  {
-   "id": "c1d388349c38",
-   "titel": "Build, deploy, and govern Microsoft Fabric at scale",
-   "categorie": "BI",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-09-30",
-   "samenvatting": "If you haven’t already, check out Arun Ulag’s hero blog “FabCon and SQLCon 2026 in Barcelona: Building the data foundation for Microsoft Copilot and Agents” for a complete look at all of our FabCon and SQLCon announcements across both Fabric and our database offerings. Getting a data project work...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Build-deploy-and-govern-Microsoft-Fabric-at-scale/ba-p/5369145"
-  },
-  {
-   "id": "aa5c4589454b",
-   "titel": "Bringing governed analytics into the flow of work: Fabric Analytics at FabCon Europe 2026",
-   "categorie": "Data",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-09-30",
-   "samenvatting": "If you haven't already, check out FabCon and SQLCon 2026 in Barcelona: Building the data foundation for Microsoft Copilot and Agents for a complete look at all of our FabCon Europe announcements across Fabric and Microsoft Databases. An end-to-end look at what's new in Fabric Analytics and how go...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bringing-governed-analytics-into-the-flow-of-work-Fabric/ba-p/5368918"
-  },
-  {
-   "id": "a7e9daebfcad",
-   "titel": "Britse supermarkten zetten AI in om stijgend aantal winkeldiefstallen te stoppen",
-   "categorie": "AI",
-   "bron": "NOS Tech",
-   "taal": "nl",
-   "datum": "2026-09-30",
-   "samenvatting": "Een sterke stijging in winkeldiefstal maakt dat steeds meer Britse supermarkten en winkels beveiligingscamera's met AI-technologie en gezichtsherkenning installeren. \"Als we dat niet doen, gaan we failliet\", zegt Nathan Walmsley, de manager van supermarktketen Filco in Wales. \"Zo extreem is het\",...",
-   "url": "https://nos.nl/l/2633181"
   }
  ]
 }
