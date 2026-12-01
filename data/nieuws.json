@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-30T14:43:27+00:00",
+ "bijgewerkt": "2026-12-01T22:04:52+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
@@ -53,9 +53,9 @@
    "feed": "Computable",
    "status": "OK",
    "items": 10,
-   "bewaard": 1,
+   "bewaard": 3,
    "verouderd": 0,
-   "geweigerd": 1
+   "geweigerd": 0
   },
   {
    "feed": "Emerce",
@@ -66,7 +66,7 @@
    "feed": "Techzine",
    "status": "OK",
    "items": 10,
-   "bewaard": 2,
+   "bewaard": 4,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -81,6 +81,76 @@
  ],
  "items": [
   {
+   "id": "fea3af46b34f",
+   "titel": "AWS maakt on-chip AI mogelijk met speciale Trainium-chip",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-01",
+   "samenvatting": "Na Groq en Cerebras kiest ook AWS voor een AI-chip die een model van formaat geheel binnen supersnel geheugen houdt. Ondanks dat de specificaties niet bekend zijn, beloven de benchmarks veel. Het nieuwe open model Amazon Ergo haalt maximaal 2.200 tokens per seconde op een Trn3SR-systeem. Voor wat...",
+   "url": "https://www.techzine.nl/nieuws/devices/584617/aws-maakt-on-chip-ai-mogelijk-met-speciale-trainium-chip/"
+  },
+  {
+   "id": "d493cc531940",
+   "titel": "HPE Private Cloud AI krijgt modelrouting, agent-governance en XL-versie",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-01",
+   "samenvatting": "HPE breidt HPE Private Cloud AI, zijn turnkey AI-factory-oplossing, uit met hybrid modelrouting, een aparte CPU-runtime voor AI-agents en nog grotere XL-configuratie. Ook zet HPE stappen op het gebied van storage, cyber recovery en het beheren en afrekenen van agents, data en tokenkosten. HPE pre...",
+   "url": "https://www.techzine.nl/nieuws/infrastructure/584612/hpe-private-cloud-ai-krijgt-modelrouting-agent-governance-en-xl-versie/"
+  },
+  {
+   "id": "a685ae0dcd64",
+   "titel": "AWS zet automated reasoning centraal voor vertrouwen in code en AI-agents",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-01",
+   "samenvatting": "Tijdens re:Invent doet AWS enkele aankondigingen om het vertrouwen in de code, AI en AI-agents die organisaties gebruiken te vergroten. Met Project Code Confidence (C2) is het mogelijk om bugs in code te vinden en met AWS Greenlight wil AWS organisaties het vertrouwen geven om AI-agents autonoom...",
+   "url": "https://www.techzine.nl/blogs/devops/584608/aws-zet-automated-reasoning-centraal-voor-code-en-ai-agents/"
+  },
+  {
+   "id": "a4bea089ef81",
+   "titel": "Akamai Agent Security moet alle AI-agents in bedrijven bewaken",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-01",
+   "samenvatting": "Er is een alomvattende benadering nodig voor het beschermen van agents, stelt Akamai. Agent Security borduurt voort op het werk van het door Akamai overgenomen LayerX om vanaf begin volgend jaar agents in alle soorten en maten te bewaken. Agents zijn zoals bekend talrijk en riskant. Toegang tot b...",
+   "url": "https://www.techzine.nl/nieuws/security/584604/akamai-agent-security-moet-alle-ai-agents-in-bedrijven-bewaken/"
+  },
+  {
+   "id": "8c2ba9648f37",
+   "titel": "Kort: FBI start campagne tegen ai-aanvallen, nieuwe ‘groeibaas’ voor Netcompany (en meer)",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-01",
+   "samenvatting": "FBI deelt verdedigingsstrategie tegen ai-aanvallen, verkeer in tunnel A24 lag plat door softwarestoring, Jeroen Splinter nieuwe directeur Netcompany Nederland, personeelstekort remt Amsterdamse techbedrijven en Pro4All neemt De Bouwapp over.",
+   "url": "https://www.computable.nl/2026/12/01/kort-fbi-start-campagne-tegen-ai-aanvallen-nieuwe-groeibaas-voor-netcompany-en-meer/"
+  },
+  {
+   "id": "0b9fd7a668da",
+   "titel": "How we sped up product research 4x with our own n8n agent",
+   "categorie": "Automatisering",
+   "bron": "n8n Blog (workflow-automatisering)",
+   "taal": "en",
+   "datum": "2026-12-01",
+   "samenvatting": "n8n’s Rob Squires explains how he built “Darwin”, to turn our scattered customer insights into a shared research brain",
+   "url": "https://blog.n8n.io/how-we-sped-up-product-research-4x-with-our-own-n8n-agent/"
+  },
+  {
+   "id": "fb51d8fd084c",
+   "titel": "On-Demand Billing for OneLake: Pay Only for What You Use",
+   "categorie": "Data",
+   "bron": "Microsoft Fabric Blog",
+   "taal": "en",
+   "datum": "2026-11-30",
+   "samenvatting": "Microsoft OneLake brings your entire data estate, whether in OneLake or across multiple clouds, into a single, open data lake for analytics, AI, and business applications. Until now, accessing OneLake required active Fabric capacity, so pausing or throttling could affect data availability. On-dem...",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/On-Demand-Billing-for-OneLake-Pay-Only-for-What-You-Use/ba-p/5428932"
+  },
+  {
    "id": "ec8101ee1cb0",
    "titel": "Chatbots schieten tekort, ACM en AP komen met leidraad",
    "categorie": "AI",
@@ -91,6 +161,26 @@
    "url": "https://www.computable.nl/2026/11/30/chatbots-schieten-tekort-acm-en-ap-komen-met-leidraad/"
   },
   {
+   "id": "e8b405fe21e6",
+   "titel": "Publish and consume Business Events with Eventstream (Generally Available)",
+   "categorie": "Data",
+   "bron": "Microsoft Fabric Blog",
+   "taal": "en",
+   "datum": "2026-11-30",
+   "samenvatting": "Streaming data tells you what happened. A Business Event captures why it matters: a station is full, inventory needs replenishment, or a deal requires approval. With Business Events, teams can turn operational data into reusable signals that downstream consumers can use for analytics, monitoring,...",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Publish-and-consume-Business-Events-with-Eventstream-Generally/ba-p/5410767"
+  },
+  {
+   "id": "e40aa52b994f",
+   "titel": "Fabric on-demand billing and Zero-provisioned (F0) Capacity (Preview)",
+   "categorie": "BI",
+   "bron": "Microsoft Fabric Blog",
+   "taal": "en",
+   "datum": "2026-11-30",
+   "samenvatting": "Microsoft is introducing a new way to consume Fabric called on-demand billing. This includes a new F0 SKU, enabling customers to get started with zero upfront commitment, as well as a hybrid option that pairs any traditional F SKU with the flexibility of on-demand billing. In addition to the trad...",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-on-demand-billing-and-Zero-provisioned-F0-Capacity/ba-p/5377585"
+  },
+  {
    "id": "cf5be9bf0980",
    "titel": "Pega Surveyor laat AI-agents verouderde legacy-code doorgronden",
    "categorie": "AI",
@@ -99,6 +189,16 @@
    "datum": "2026-11-30",
    "samenvatting": "Pega Surveyor zet AI-agents in op basis van AWS Transform om verouderde code te analyseren. De inzichten gaan rechtstreeks naar Pega Blueprint en Infinity Studio, waar nieuwe applicaties worden ontworpen en gebouwd. Veel organisaties draaien nog op systemen waarvan de oorspronkelijke architecten...",
    "url": "https://www.techzine.nl/nieuws/devops/584546/pega-surveyor-laat-ai-agents-verouderde-legacy-code-doorgronden/"
+  },
+  {
+   "id": "a79a3a16d1b4",
+   "titel": "Van ai-pilot naar dagelijkse praktijk (in 5 lessen)",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-11-30",
+   "samenvatting": "Pakketvervoerder Ampère gebruikt ai om te voorspellen hoeveel ruimte pakketten van verkooppartners innemen. Het model, Quantile-Assured Volume Estimation (QAVE), helpt bij de dagelijkse planning en is inmiddels toegepast op miljoenen pakketten.",
+   "url": "https://www.computable.nl/2026/11/30/van-ai-pilot-naar-dagelijkse-praktijk-in-5-lessen/"
   },
   {
    "id": "90b14e873b9f",
@@ -459,16 +559,6 @@
    "datum": "2026-11-23",
    "samenvatting": "This post covers an incident with a lead routing workflow and how n8n’s access controls help: projects and roles, SSO, and 2FA enforcement. Each one stops the incident at a different point.",
    "url": "https://blog.n8n.io/the-monday-morning-incident-your-lead-routing-workflow-stopped-routing/"
-  },
-  {
-   "id": "e40aa52b994f",
-   "titel": "Fabric on-demand billing and Zero-provisioned (F0) Capacity (Preview)",
-   "categorie": "BI",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-11-23",
-   "samenvatting": "Microsoft is introducing a new way to consume Fabric called on-demand billing. This includes a new F0 SKU, enabling customers to get started with zero upfront commitment, as well as a hybrid option that pairs any traditional F SKU with the flexibility of on-demand billing. In addition to the trad...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-on-demand-billing-and-Zero-provisioned-F0-Capacity/ba-p/5377585"
   },
   {
    "id": "bd4bdc2508e7",
@@ -4309,46 +4399,6 @@
    "datum": "2026-10-05",
    "samenvatting": "See what the people who implement Fabric are working on, learning, and sharing this month!",
    "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-Influencers-Spotlight-September-2026/ba-p/5372276"
-  },
-  {
-   "id": "e796f5e65453",
-   "titel": "When to Use an LLM Knowledge Graph or a Vector RAG",
-   "categorie": "AI",
-   "bron": "n8n Blog (workflow-automatisering)",
-   "taal": "en",
-   "datum": "2026-10-01",
-   "samenvatting": "An LLM knowledge graph and vector RAG ground models differently. See when to use each, how to build a knowledge graph from text, and how to run both smoothly.",
-   "url": "https://blog.n8n.io/llm-knowledge-graph/"
-  },
-  {
-   "id": "c3e7335cb8f5",
-   "titel": "iPaaS vs. API Management: What Engineers Choose When Both Fall Short",
-   "categorie": "Automatisering",
-   "bron": "n8n Blog (workflow-automatisering)",
-   "taal": "en",
-   "datum": "2026-10-01",
-   "samenvatting": "Compare iPaaS versus API management tools. See why engineering teams that need execution control, self-hosting, and code-level extensibility reach for n8n.",
-   "url": "https://blog.n8n.io/ipaas-vs-api-management/"
-  },
-  {
-   "id": "57c79bad39b1",
-   "titel": "Your AI transformation starts with what you’ve already built",
-   "categorie": "AI",
-   "bron": "Microsoft Power Platform Blog (Power Automate)",
-   "taal": "en",
-   "datum": "2026-10-01",
-   "samenvatting": "See how Power Apps, Power Platform, and Copilot Studio are helping teams transform ideas into AI-powered business solutions at PPCC 2026. The post Your AI transformation starts with what you’ve already built appeared first on Microsoft Power Platform Blog.",
-   "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/your-ai-transformation-starts-with-what-youve-already-built/"
-  },
-  {
-   "id": "10d65f76e074",
-   "titel": "How API Contract Testing Prevents Production Failures",
-   "categorie": "Automatisering",
-   "bron": "n8n Blog (workflow-automatisering)",
-   "taal": "en",
-   "datum": "2026-10-01",
-   "samenvatting": "API contract testing helps you catch breaking changes before they disrupt your workflows. See how n8n validates API responses while your automations run.",
-   "url": "https://blog.n8n.io/how-api-contract-testing-prevents-production-failures/"
   }
  ]
 }
