@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-01T22:04:52+00:00",
+ "bijgewerkt": "2026-12-03T03:19:02+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
@@ -45,7 +45,7 @@
    "feed": "n8n Blog (workflow-automatisering)",
    "status": "OK",
    "items": 15,
-   "bewaard": 14,
+   "bewaard": 13,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -53,7 +53,7 @@
    "feed": "Computable",
    "status": "OK",
    "items": 10,
-   "bewaard": 3,
+   "bewaard": 1,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -66,7 +66,7 @@
    "feed": "Techzine",
    "status": "OK",
    "items": 10,
-   "bewaard": 4,
+   "bewaard": 6,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -74,12 +74,122 @@
    "feed": "NOS Tech",
    "status": "OK",
    "items": 20,
-   "bewaard": 5,
+   "bewaard": 6,
    "verouderd": 0,
    "geweigerd": 0
   }
  ],
  "items": [
+  {
+   "id": "f88c007175a7",
+   "titel": "Skills over MCP support in n8n",
+   "categorie": "Automatisering",
+   "bron": "n8n Blog (workflow-automatisering)",
+   "taal": "en",
+   "datum": "2026-12-02",
+   "samenvatting": "If you've built up a set of agent skills, you'll know the pain. Every client wants its own copy. A folder for one, an upload for another, something else again for the next tool, and the moment you change one skill the rest are out of",
+   "url": "https://blog.n8n.io/skills-over-mcp-support-in-n8n/"
+  },
+  {
+   "id": "c9b01493cb39",
+   "titel": "Je AI-agents zijn een groter risico dan je medewerkers",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-02",
+   "samenvatting": "KnowBe4 leert medewerkers al 16 jaar lang om phishing-e-mails en verdachte links te herkennen. Nu richt het bedrijf zijn aandacht op een nieuw soort medewerker: de AI-agent. In deze aflevering van Techzine Talks legt Martin Kramer, CISO-adviseur bij KnowBe4, uit hoe het bedrijf zijn securityplatf...",
+   "url": "https://www.techzine.nl/blogs/security/584656/je-ai-agents-zijn-een-groter-risico-dan-je-medewerkers/"
+  },
+  {
+   "id": "b4464025b975",
+   "titel": "n8n v3 is here - what you need to know",
+   "categorie": "Automatisering",
+   "bron": "n8n Blog (workflow-automatisering)",
+   "taal": "en",
+   "datum": "2026-12-02",
+   "samenvatting": "n8n v3 is now the stable release. Here's where each version stands, what to do next, and what's changed since the beta.",
+   "url": "https://blog.n8n.io/n8n-v3-is-here/"
+  },
+  {
+   "id": "8f3e6e0803e3",
+   "titel": "HPE bouwt met Project Andiamo eigen AI-softwarelaag op AMD",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-02",
+   "samenvatting": "HPE introduceert Project Andiamo, modulaire AI-managementsoftware binnen de HPE CloudOps Software-familie bovenop AMD-infrastructuur. Daarmee bouwt HPE zelf een eigen softwarelaag die AI-infrastructuur op basis van AMD moet beheren. HPE presenteert tijdens Discover Barcelona 2026 een uitgebreide...",
+   "url": "https://www.techzine.nl/nieuws/infrastructure/584644/hpe-bouwt-met-project-andiamo-eigen-ai-softwarelaag-op-amd/"
+  },
+  {
+   "id": "65a3cbc87066",
+   "titel": "Kort: Boost voor Europese ai-startups, EU krijgt compliance-platform (en meer)",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-02",
+   "samenvatting": "Aptly en FizzyLemon krijgen kapitaalinjectie voor ai-ontwikkeling, Euraika lanceert EU-alternatief voor Vanta en Drata, vraag naar it-personeel daalt (maar werkgevers vinden sneller mensen), Nederland financiert samenwerking met Jordaanse ict-bedrijven, en Ilionx it- en securitypartner van IBS.",
+   "url": "https://www.computable.nl/2026/12/02/kort-boost-voor-europese-ai-startups-eu-krijgt-compliance-platform-en-meer/"
+  },
+  {
+   "id": "610559f412f0",
+   "titel": "AWS brengt Claude voor het eerst naar on-prem datacenters",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-02",
+   "samenvatting": "AWS en Anthropic maken Claude voor het eerst beschikbaar in de datacenters van klanten. Dat gebeurt via AWS AI Factories en Amazon Bedrock. Daarnaast verschijnt Claude Managed Agents for Amazon Bedrock als preview. De doelgroep: gereguleerde organisaties die gevoelige data niet naar de publieke c...",
+   "url": "https://www.techzine.nl/nieuws/infrastructure/584668/aws-brengt-claude-voor-het-eerst-naar-on-prem-datacenters/"
+  },
+  {
+   "id": "273223918ce8",
+   "titel": "Hack reserveringssysteem treft horeca: verzoek om aanbetaling via WhatsApp",
+   "categorie": "BI",
+   "bron": "NOS Tech",
+   "taal": "nl",
+   "datum": "2026-12-02",
+   "samenvatting": "Horecagelegenheden door het hele land hebben door een hack problemen met het reserveringssysteem. Klanten die een reservering plaatsen, kunnen een WhatsApp-bericht krijgen met het verzoek om een aanbetaling te doen. Hoeveel mensen daar op in zijn gegaan, is onbekend. Het probleem ligt mogelijk bi...",
+   "url": "https://nos.nl/l/2641965"
+  },
+  {
+   "id": "11e45ae5c404",
+   "titel": "AI Agent Lifecycle Management for Production Workflows",
+   "categorie": "AI",
+   "bron": "n8n Blog (workflow-automatisering)",
+   "taal": "en",
+   "datum": "2026-12-02",
+   "samenvatting": "AI agent lifecycle management helps you catch failures before users do. Learn how to test agent behavior and keep production workflows on track.",
+   "url": "https://blog.n8n.io/ai-agent-lifecycle-management-for-production-workflows/"
+  },
+  {
+   "id": "1026907d6bcc",
+   "titel": "Chrome dicht 21 kritieke lekken, waarvan Claude er tien vond",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-02",
+   "samenvatting": "Google heeft een Chrome-update uitgebracht die een einde maakt aan 229 kwetsbaarheden. 21 daarvan zijn als kritiek bestempeld. Alleen in juni werden er meer kritieke lekken tegelijk gedicht, een teken dat AI-gedreven opsporing van kwetsbaarheden meer fouten blootlegt dan ooit. Tien van de kritiek...",
+   "url": "https://www.techzine.nl/nieuws/security/584653/chrome-dicht-21-kritieke-lekken-waarvan-claude-er-tien-vond/"
+  },
+  {
+   "id": "0c11a27d6d6a",
+   "titel": "OpenAI laat Codex Cloud zelfstandig applicaties testen",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-02",
+   "samenvatting": "OpenAI heeft een belangrijke verbetering van Codex Cloud aangekondigd, waardoor het hulpmiddel breder inzetbaar wordt voor ontwikkelaars die aan web- en desktopapplicaties werken. Naast het schrijven en uitvoeren van code kan Codex in zijn cloudomgeving nu ook gebruikmaken van een browser en een...",
+   "url": "https://www.techzine.nl/nieuws/devops/584640/openai-laat-codex-cloud-zelfstandig-applicaties-testen/"
+  },
+  {
+   "id": "044f814f6949",
+   "titel": "AI-agents kiezen DuckDB, dus AWS maakt DuckDB heel belangrijk",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-02",
+   "samenvatting": "DuckLabs is een relatief kleine startup uit Amsterdam, maar heeft vlak na de overname door AWS al een enorme impact of het veel grotere Amerikaanse bedrijf. AWS voegt DuckDB, de embedded analytical database/engine van DuckLabs, toe aan de eigen query service Amazon Athena. Daarmee is het echter n...",
+   "url": "https://www.techzine.nl/blogs/devops/584627/ai-agents-kiezen-duckdb-dus-aws-maakt-duckdb-heel-belangrijk/"
+  },
   {
    "id": "fea3af46b34f",
    "titel": "AWS maakt on-chip AI mogelijk met speciale Trainium-chip",
