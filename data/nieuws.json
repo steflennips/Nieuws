@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-03T03:19:02+00:00",
+ "bijgewerkt": "2026-12-04T04:53:51+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
@@ -37,7 +37,7 @@
    "feed": "Camunda Blog (procesautomatisering)",
    "status": "OK",
    "items": 50,
-   "bewaard": 10,
+   "bewaard": 11,
    "verouderd": 13,
    "geweigerd": 4
   },
@@ -53,7 +53,7 @@
    "feed": "Computable",
    "status": "OK",
    "items": 10,
-   "bewaard": 1,
+   "bewaard": 3,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -66,7 +66,7 @@
    "feed": "Techzine",
    "status": "OK",
    "items": 10,
-   "bewaard": 6,
+   "bewaard": 7,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -74,12 +74,162 @@
    "feed": "NOS Tech",
    "status": "OK",
    "items": 20,
-   "bewaard": 6,
+   "bewaard": 5,
    "verouderd": 0,
    "geweigerd": 0
   }
  ],
  "items": [
+  {
+   "id": "e93adf16faa2",
+   "titel": "Databricks in gesprek over nieuwe financieringsronde",
+   "categorie": "Data",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-03",
+   "samenvatting": "Databricks voert gesprekken over een nieuwe financieringsronde waarbij het bedrijf wordt gewaardeerd op 232 miljard dollar. Dit is exclusief het nieuw aan te trekken kapitaal. Dit blijkt uit informatie van ingewijden. Mocht de deal doorgaan, dan verstevigt Databricks zijn positie als een van de m...",
+   "url": "https://www.techzine.nl/nieuws/data-management/584717/databricks-in-gesprek-over-nieuwe-financieringsronde/"
+  },
+  {
+   "id": "da2f76e92f8f",
+   "titel": "Upgrade existing SQL analytics endpoints with the new metadata sync upgrade APIs (Preview)",
+   "categorie": "Data",
+   "bron": "Microsoft Fabric Blog",
+   "taal": "en",
+   "datum": "2026-12-03",
+   "samenvatting": "You can now upgrade existing SQL analytics endpoints to new metadata sync. New metadata sync is generally available, and new SQL analytics endpoints already use it by default. With the upgrade path, the endpoints behind your existing reports, notebooks, and apps can move to new metadata sync too....",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Upgrade-existing-SQL-analytics-endpoints-with-the-new-metadata/ba-p/5446936"
+  },
+  {
+   "id": "b3d5bd25ea3a",
+   "titel": "LLM Evaluation: What To Measure, How To Score, and When To Automate",
+   "categorie": "AI",
+   "bron": "n8n Blog (workflow-automatisering)",
+   "taal": "en",
+   "datum": "2026-12-03",
+   "samenvatting": "Explore LLM evaluation methods and metric scoring. Discover how to build evaluation pipelines for reliable, production-grade AI systems.",
+   "url": "https://blog.n8n.io/llm-evaluation/"
+  },
+  {
+   "id": "984724498b38",
+   "titel": "Snowflake verhoogt prognose en sluit miljardendeal met Microsoft",
+   "categorie": "Data",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-03",
+   "samenvatting": "Snowflake heeft zijn prognose voor de productomzet over het volledige jaar verhoogd en zijn partnerschap met Microsoft uitgebreid met een nieuwe vijfjarige overeenkomst ter waarde van miljarden dollars voor het gebruik van Azure. Snowflake overtrof volgens Reuters de marktverwachtingen met zijn p...",
+   "url": "https://www.techzine.nl/nieuws/applications/584710/snowflake-verhoogt-prognose-en-sluit-miljardendeal-met-microsoft/"
+  },
+  {
+   "id": "8e11966c9026",
+   "titel": "Aanvallen op AI, steeds vaker door AI, stijgen bijna 800 procent",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-03",
+   "samenvatting": "AI-systemen zijn het snelst groeiende doelwit voor aanvallers. Dat blijkt uit nieuwe data van MadPot, het wereldwijde honeypot-netwerk van AWS. Pogingen om kwetsbaarheden in AI-software te misbruiken namen tussen Q1 en Q3 met bijna 800 procent toe. Ook zag AWS een (vermoedelijke) AI-agent die in...",
+   "url": "https://www.techzine.nl/blogs/security/584680/aanvallen-op-ai-steeds-vaker-door-ai-stijgen-bijna-800-procent/"
+  },
+  {
+   "id": "7c725542c60f",
+   "titel": "Infrastructure Automation: Workflows for DevOps and IT Teams",
+   "categorie": "Automatisering",
+   "bron": "n8n Blog (workflow-automatisering)",
+   "taal": "en",
+   "datum": "2026-12-03",
+   "samenvatting": "Learn how infrastructure automation works. See the core tools for IaC, configuration, and orchestration and how to connect them into DevOps workflows.",
+   "url": "https://blog.n8n.io/infrastructure-automation-workflows-for-devops-and-it-teams/"
+  },
+  {
+   "id": "5731fbf95c95",
+   "titel": "AI in het openbaar vervoer: een slim advies vraagt om uitleg",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-03",
+   "samenvatting": "In het openbaar vervoer hangen kosten, bereikbaarheid, aansluitingen en afspraken met de overheid nauw samen. Een beslissing die geld bespaart, kan tegelijk nadelig zijn voor reizigers. Volgens SAP staat de sector voor een Industry Turning Point: AI gaat vervoerders steeds vaker helpen zulke keuz...",
+   "url": "https://www.techzine.nl/experts/applications/584706/ai-in-het-openbaar-vervoer-een-slim-advies-vraagt-om-uitleg/"
+  },
+  {
+   "id": "414af16a8e43",
+   "titel": "New metadata sync on SQL analytics endpoint (Generally Available)",
+   "categorie": "Data",
+   "bron": "Microsoft Fabric Blog",
+   "taal": "en",
+   "datum": "2026-12-03",
+   "samenvatting": "New metadata sync for the SQL analytics endpoint is now generally available in Microsoft Fabric. When data lands in a lakehouse table, new metadata sync makes it queryable with T-SQL within seconds. It also checks freshness when a query arrives, so reads right after a load don't wait for the next...",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/New-metadata-sync-on-SQL-analytics-endpoint-Generally-Available/ba-p/5446933"
+  },
+  {
+   "id": "3bac998ffae4",
+   "titel": "The AI governance gap in life sciences",
+   "categorie": "AI",
+   "bron": "Camunda Blog (procesautomatisering)",
+   "taal": "en",
+   "datum": "2026-12-03",
+   "samenvatting": "Most life-sciences AI agents never leave the demo. 71% of organizations use agents; only 11% reach production. The gap is not the model's intelligence, it is the governance and infrastructure to operate agents in regulated work.",
+   "url": "https://camunda.com/blog/2026/12/ai-governance-gap-widest-in-life-sciences/"
+  },
+  {
+   "id": "24af2e139698",
+   "titel": "AI zet encryptie op zijn kop, of toch niet?",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-03",
+   "samenvatting": "Onheilspellende bevindingen van AI-bedrijven dwingen de National Security Agency ertoe aan te dringen op een onmiddellijke overstap naar post-quantumcryptografie (PQC). Er wordt echter geen specifieke dreiging genoemd, er zijn geen tijdschema’s voor openbaarmaking vastgesteld en klassieke algorit...",
+   "url": "https://www.techzine.nl/blogs/security/584720/ai-zet-encryptie-op-zijn-kop-of-toch-niet/"
+  },
+  {
+   "id": "2141b320e387",
+   "titel": "Huawei bouwt een ai-fabriek met tot wel een miljoen npu’s",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-03",
+   "samenvatting": "De cijfers zijn duizelingwekkend: een SuperPoD (Point of Delivery) die kan opschalen tot een geïntegreerde ai-fabriek met een miljoen npu's (Neural Processing Units). Het gaat hier om de Atlas 960E SuperPoD, die Huawei afgelopen september 2026 onthulde tijdens de Huawei Connect-conferentie.",
+   "url": "https://www.computable.nl/2026/12/03/huawei-bouwt-een-ai-fabriek-met-tot-wel-een-miljoen-npus/"
+  },
+  {
+   "id": "1f8dbe67bd9f",
+   "titel": "Ai verdringt webontwikkelaar en tester, vraag naar security-expert explodeert",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-03",
+   "samenvatting": "Wereldwijd verandert bijna 8 op de 10 banen, vooral onder invloed van ai. Ai zet ook de it-arbeidsmarkt op zijn kop. Nederlandse ict'ers kunnen de komende jaren rekenen op een ingrijpende herschikking van hun werk. Zo blijkt uit het Future of Jobs rapport van World Economic Forum.",
+   "url": "https://www.computable.nl/2026/12/03/ai-verdringt-webontwikkelaar-en-tester-vraag-naar-security-expert-explodeert/"
+  },
+  {
+   "id": "1f4859542523",
+   "titel": "HPE geeft Marvis agentic harness voor zelfrijdend netwerk",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-03",
+   "samenvatting": "Marvis, de AI-assistent die het zelfrijdende netwerk steeds dichterbij moet brengen, krijgt een agentic harness. Met dit framework is het mogelijk om autonome acties binnen vaste kaders uit te voeren. Het geeft AIOps zoals we het al een tijdje kennen een agentic boost. HPE kondigt tijdens Discove...",
+   "url": "https://www.techzine.nl/blogs/infrastructure/584684/hpe-geeft-marvis-agentic-harness-voor-zelfrijdend-netwerk/"
+  },
+  {
+   "id": "1a87da90872f",
+   "titel": "Kort: Icecat sleept OpenAI voor de rechter, ruim 7 miljoen voor InSpace (en meer)",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-03",
+   "samenvatting": "In dit nieuwsoverzicht: Icecat pakt OpenAI aan, nieuwe cyberincidenten gemeld, ontheffing voor datacenter Aalsmeer, Homerun haalt banden aan met Jobtoolz en InSpace haalt 7,5 miljoen op.",
+   "url": "https://www.computable.nl/2026/12/03/kort-icecat-sleept-openai-voor-de-rechter-ruim-7-miljoen-voor-inspace-en-meer/"
+  },
+  {
+   "id": "02a9b48e80c3",
+   "titel": "Veeam Data Platform v13.2 voegt extra Red Hat- en HPE-ondersteuning toe",
+   "categorie": "Data",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-03",
+   "samenvatting": "Veeam Data Platform v13.2 is algemeen beschikbaar. De release brengt ondersteuning voor HPE Morpheus multitenancy, Red Hat OpenStack Services on OpenShift, Virtuozzo en VMware Cloud Foundation Automation. Daarnaast breidt Veeam de threat detection uit naar AWS en Google Cloud en wordt Clean Room-...",
+   "url": "https://www.techzine.nl/nieuws/data-management/584730/veeam-data-platform-v13-2-voegt-extra-red-hat-en-hpe-ondersteuning-toe/"
+  },
   {
    "id": "f88c007175a7",
    "titel": "Skills over MCP support in n8n",
@@ -1272,7 +1422,7 @@
   },
   {
    "id": "cda7bcc43fbc",
-   "titel": "New in n8n: Public API rate limits that keep every team on your instance running",
+   "titel": "Public API rate limits that keep every team on your instance running",
    "categorie": "Automatisering",
    "bron": "n8n Blog (workflow-automatisering)",
    "taal": "en",
