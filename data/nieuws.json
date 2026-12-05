@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-04T04:53:51+00:00",
+ "bijgewerkt": "2026-12-05T12:48:03+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
@@ -53,7 +53,7 @@
    "feed": "Computable",
    "status": "OK",
    "items": 10,
-   "bewaard": 3,
+   "bewaard": 5,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -66,7 +66,7 @@
    "feed": "Techzine",
    "status": "OK",
    "items": 10,
-   "bewaard": 7,
+   "bewaard": 3,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -80,6 +80,56 @@
   }
  ],
  "items": [
+  {
+   "id": "ce1932a01343",
+   "titel": "Kort: PostNL zet ai in voor extra pakketautomaten, drone verbindt ziekenhuizen over landsgrenzen (en meer)",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-04",
+   "samenvatting": "PostNL voorspelt met ai waar 5.600 nieuwe pakketautomaten nodig zijn, Isaca dicht kloof tussen cybersecuritykennis en praktijk, app vergelijkt tank- en laadprijzen inclusief omrijkosten, en Yorizon breidt werkplekonderzoek uit via Coppa Group.",
+   "url": "https://www.computable.nl/2026/12/04/kort-postnl-zet-ai-in-voor-extra-pakketautomaten-drone-verbindt-ziekenhuizen-over-landsgrenzen-en-meer/"
+  },
+  {
+   "id": "b882766c09e5",
+   "titel": "Project Andiamo is HPE’s Private Cloud AI-software in een nieuw jasje",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-04",
+   "samenvatting": "Op HPE Discover Barcelona presenteerde HPE Project Andiamo als nieuwe modulaire AI-managementsoftware. In gesprek met HPE blijkt het echter te gaan om een nieuwe versie van de software die klanten al twee jaar in productie draaien. Wat verandert er dan wel, en wat betekent dit voor de relatie met...",
+   "url": "https://www.techzine.nl/blogs/infrastructure/584775/project-andiamo-is-hpes-private-cloud-ai-software-in-een-nieuw-jasje/"
+  },
+  {
+   "id": "b1d4aabf6132",
+   "titel": "Nederlandse AI-accelerators in Europese soevereine AI-server",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-04",
+   "samenvatting": "SiPearl, een Franse ontwerper van energiezuinige, krachtige CPU’s voor HPC-systemen, AI en datacenters, en Axelera AI, de Nederlandse ontwikkelaar van energiezuinige AI-accelerators, lanceren een Europese soevereine AI-server. De eerste leveringen van deze gezamenlijke AI-server vinden over enkel...",
+   "url": "https://www.techzine.nl/nieuws/infrastructure/584751/nederlandse-ai-accelerators-in-europese-soevereine-ai-server/"
+  },
+  {
+   "id": "a0018439242f",
+   "titel": "Van hulp tot hallucinatie: dit zijn de kansen en risico’s van chatbots",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-04",
+   "samenvatting": "Van een besparing van tachtig procent op klantenservicepersoneel tot slechts tien procent van de gesprekken waarin een gemeentechatbot het juiste antwoord geeft. De kansen en risico’s van chatbots zijn enorm.",
+   "url": "https://www.computable.nl/2026/12/04/van-hulp-tot-hallucinatie-dit-zijn-de-kansen-en-risicos-van-chatbots/"
+  },
+  {
+   "id": "625c9829165b",
+   "titel": "Gemini API past agentregels aan zonder cache te breken",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-04",
+   "samenvatting": "Google maakt het via de Interactions API mogelijk om systeeminstructies en tools halverwege een gesprek aan te passen. De prompt cache blijft daarbij intact. De functie is in public preview beschikbaar voor alle Gemini 4-modellen en kent geen aparte prijs. AI-agents die lang draaien, lopen vaak d...",
+   "url": "https://www.techzine.nl/nieuws/devops/584763/gemini-api-past-agentregels-aan-zonder-cache-te-breken/"
+  },
   {
    "id": "e93adf16faa2",
    "titel": "Databricks in gesprek over nieuwe financieringsronde",
@@ -4639,26 +4689,6 @@
    "datum": "2026-10-06",
    "samenvatting": "Teksten van ChatGPT-gebruikers worden voorzien van een onzichtbaar 'watermerk'. Hiermee moet duidelijker worden of een tekst authentiek is of gegenereerd is door kunstmatige intelligentie, aldus OpenAI. Het watermerk, genaamd textGrain, wordt komende tijd verwerkt in AI-teksten van gebruikers in...",
    "url": "https://nos.nl/l/2633893"
-  },
-  {
-   "id": "cd527351ce27",
-   "titel": "Tijdelijk verbod op AI-brillen in Noorwegen, regering stelt onderzoek in",
-   "categorie": "AI",
-   "bron": "NOS Tech",
-   "taal": "nl",
-   "datum": "2026-10-05",
-   "samenvatting": "De Noorse regering wil een tijdelijk verbod op AI-brillen op een aantal plekken in de openbare ruimte. De regering zegt zich zorgen te maken dat mensen zonder hun medeweten kunnen worden gefilmd of gefotografeerd. Zo'n AI-bril lijkt op een gewone bril maar heeft een ingebouwde camera en microfoon...",
-   "url": "https://nos.nl/l/2633750"
-  },
-  {
-   "id": "c58caf398265",
-   "titel": "Fabric Influencers Spotlight: September 2026",
-   "categorie": "BI",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-10-05",
-   "samenvatting": "See what the people who implement Fabric are working on, learning, and sharing this month!",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-Influencers-Spotlight-September-2026/ba-p/5372276"
   }
  ]
 }
