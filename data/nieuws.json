@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-05T12:48:03+00:00",
+ "bijgewerkt": "2026-12-06T12:45:22+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
@@ -4679,16 +4679,6 @@
    "datum": "2026-10-07",
    "samenvatting": "Een nieuwe AI-assistent van het Leids Universitair Medisch Centrum (LUMC) en KickstartAI kan inmiddels verschillende onderdelen van een wondverslag automatisch voorbereiden op basis van een foto. Uit een eerste pilot blijkt onder meer dat de technologie grotere wonden al relatief nauwkeurig kan o...",
    "url": "https://www.emerce.nl/nieuws/ai-helpt-verpleegkundigen-wonden-sneller-vast-leggen-lumc"
-  },
-  {
-   "id": "89e79816dce9",
-   "titel": "Ook ChatGPT-teksten krijgen onzichtbaar 'watermerk'",
-   "categorie": "AI",
-   "bron": "NOS Tech",
-   "taal": "nl",
-   "datum": "2026-10-06",
-   "samenvatting": "Teksten van ChatGPT-gebruikers worden voorzien van een onzichtbaar 'watermerk'. Hiermee moet duidelijker worden of een tekst authentiek is of gegenereerd is door kunstmatige intelligentie, aldus OpenAI. Het watermerk, genaamd textGrain, wordt komende tijd verwerkt in AI-teksten van gebruikers in...",
-   "url": "https://nos.nl/l/2633893"
   }
  ]
 }
