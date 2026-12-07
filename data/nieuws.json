@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-06T12:45:22+00:00",
+ "bijgewerkt": "2026-12-07T14:27:14+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
@@ -80,6 +80,66 @@
   }
  ],
  "items": [
+  {
+   "id": "edb8941fa6e1",
+   "titel": "Ai dreigt ongelijkheid fors te vergroten, waarschuwt AP",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-07",
+   "samenvatting": "Ai versnelt bijna onbeheersbaar. De ontwikkeling gaat razendsnel. Dit biedt grote kansen voor onze economie en samenleving, maar niet iedereen kan hier evenveel van profiteren. Omdat we hier onvoldoende op zijn voorbereid, dreigt ai de bestaande ongelijkheid in rap tempo te vergroten.",
+   "url": "https://www.computable.nl/2026/12/07/ai-dreigt-ongelijkheid-fors-te-vergroten-waarschuwt-ap/"
+  },
+  {
+   "id": "e53267e4ebd1",
+   "titel": "Bedrijven worstelen met veilig uitschakelen van AI-agents",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-07",
+   "samenvatting": "Bijna acht op de tien grote organisaties hebben een uur of langer nodig om de toegangsrechten van een gecompromitteerde AI-agent of machine-identiteit in te trekken, of zijn daar überhaupt niet toe in staat. Dat blijkt uit onderzoek van identity security-specialist RSA. Maar naarmate AI-agents me...",
+   "url": "https://www.techzine.nl/nieuws/security/584728/bedrijven-worstelen-met-veilig-uitschakelen-van-ai-agents/"
+  },
+  {
+   "id": "de6294176582",
+   "titel": "AI-modellen leggen kwetsbaarheden in cryptografie bloot",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-07",
+   "samenvatting": "De afgelopen maanden hebben onderzoekers van Anthropic en OpenAI tijdens het testen van nog niet uitgebrachte modellen onafhankelijk van elkaar zwakheden ontdekt in bepaalde cryptografische methoden die het internet beveiligen. Dit stellen beide bedrijven in een gezamenlijke verklaring die zaterd...",
+   "url": "https://www.techzine.nl/nieuws/security/584792/ai-modellen-leggen-kwetsbaarheden-in-cryptografie-bloot/"
+  },
+  {
+   "id": "ccd6beba8acd",
+   "titel": "F5 neemt Zenity over om security AI-agents te versterken",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-07",
+   "samenvatting": "F5 gaat Zenity overnemen, een bedrijf dat gespecialiseerd is in de beveiliging en governance van AI-agents. Het overnamebedrag is ongeveer 700 miljoen dollar. Zenity gaat volledig op in het F5 AI Security Platform, dat daarmee naast gebruikers en modellen ook de agents van organisaties moet besch...",
+   "url": "https://www.techzine.nl/nieuws/security/584802/f5-neemt-zenity-over-om-security-ai-agents-te-versterken/"
+  },
+  {
+   "id": "b027f4afe826",
+   "titel": "Kort: Logius kiest Info Support voor nieuwe Berichtenbox, jongste miljardair sluit zich aan bij filantropische ai-elite (en meer)",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-07",
+   "samenvatting": "In dit nieuwsoverzicht: Beheer Berichtenbox naar Info Support, Intellicare en Horizon IT brengen Topics AI breed op de markt, hack legt stadspassen en cadeaukaarten plat, Vesta Software Group stapt in Virtuagym en Nijmeegse miljardair koppelt ai-succes aan filantropie.",
+   "url": "https://www.computable.nl/2026/12/07/kort-logius-kiest-info-support-voor-nieuwe-berichtenbox/"
+  },
+  {
+   "id": "98e5893585ce",
+   "titel": "HPE maakt netwerkbeheer autonomer met ai-agents",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-07",
+   "samenvatting": "HPE breidt zijn zelfsturende netwerkarchitectuur uit met ai-agents die zelfstandig netwerkproblemen analyseren en oplossen. Met het nieuwe Marvis-raamwerk voor ai-agents zijn gespecialiseerde agents en tools coördineren om autonoom acties uit te voeren binnen bedrijfsnetwerken.",
+   "url": "https://www.computable.nl/2026/12/07/hpe-maakt-netwerkbeheer-autonomer-met-ai-agents/"
+  },
   {
    "id": "ce1932a01343",
    "titel": "Kort: PostNL zet ai in voor extra pakketautomaten, drone verbindt ziekenhuizen over landsgrenzen (en meer)",
@@ -4649,36 +4709,6 @@
    "datum": "2026-10-08",
    "samenvatting": "OutSystems maakt Agent Experience algemeen beschikbaar. Ontwikkelaars kunnen daarmee externe AI-codingagents als Claude Code, Cursor, Codex en Kiro inzetten op het low-codeplatform. De agent bepaalt de architectuur, OutSystems genereert de code. Governance en security zijn standaard ingebouwd. Ou...",
    "url": "https://www.techzine.nl/nieuws/devops/582603/outsystems-agent-experience-opent-platform-voor-claude-code-en-cursor/"
-  },
-  {
-   "id": "e6ecdb48b291",
-   "titel": "Planning in Microsoft Fabric: From insight to action",
-   "categorie": "BI",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-10-07",
-   "samenvatting": "If you haven't already, check out FabCon and SQLCon 2026 in Barcelona: Building the data foundation for Microsoft Copilot and Agents for a complete look at all of our FabCon Europe announcements across Fabric and Microsoft Databases. Planning in Microsoft Fabric IQ is redefining what modern enter...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Planning-in-Microsoft-Fabric-From-insight-to-action/ba-p/5369552"
-  },
-  {
-   "id": "9ecfdb8311ae",
-   "titel": "Kort: Agents vergroten risico sw-kwetsbaarheden, SAS lanceert platform ai-toezicht (en meer)",
-   "categorie": "AI",
-   "bron": "Computable",
-   "taal": "nl",
-   "datum": "2026-10-07",
-   "samenvatting": "IBM en Red Hat dichten vierhonderd softwarelekken die ai-aanvallen kunnen versterken, SAS brengt ai-governance voor modellen en agents naar de markt, Unit4 lijft Frans ai-softwarebedrijf Napta in, Your.Cloud breidt onderwijs-it uit met Speyk, en nieuwe topmannen voor Accenture en ARP.",
-   "url": "https://www.computable.nl/2026/10/07/kort-agents-vergroten-risico-sw-kwetsbaarheden-sas-lanceert-platform-ai-toezicht-en-meer/"
-  },
-  {
-   "id": "59f2cb2c8d0b",
-   "titel": "AI helpt verpleegkundigen wonden sneller vast te leggen bij LUMC",
-   "categorie": "Automatisering",
-   "bron": "Emerce",
-   "taal": "nl",
-   "datum": "2026-10-07",
-   "samenvatting": "Een nieuwe AI-assistent van het Leids Universitair Medisch Centrum (LUMC) en KickstartAI kan inmiddels verschillende onderdelen van een wondverslag automatisch voorbereiden op basis van een foto. Uit een eerste pilot blijkt onder meer dat de technologie grotere wonden al relatief nauwkeurig kan o...",
-   "url": "https://www.emerce.nl/nieuws/ai-helpt-verpleegkundigen-wonden-sneller-vast-leggen-lumc"
   }
  ]
 }
