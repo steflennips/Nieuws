@@ -1,12 +1,12 @@
 {
- "bijgewerkt": "2026-12-07T14:27:14+00:00",
+ "bijgewerkt": "2026-12-08T15:01:16+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
    "status": "OK",
    "items": 20,
-   "bewaard": 10,
-   "verouderd": 9,
+   "bewaard": 11,
+   "verouderd": 8,
    "geweigerd": 0
   },
   {
@@ -66,7 +66,7 @@
    "feed": "Techzine",
    "status": "OK",
    "items": 10,
-   "bewaard": 3,
+   "bewaard": 7,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -80,6 +80,106 @@
   }
  ],
  "items": [
+  {
+   "id": "dfc9e5820da4",
+   "titel": "AMD gaat Nvidia achterna met robotica-overname Robotec.ai",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-08",
+   "samenvatting": "De verzamelwoede van AMD zet door met steeds meer beweging richting sectoren die Nvidia ook bestrijkt. Naast de strijd om GPU’s en rackscale AI neemt AMD het opkomende gebied van robotica steeds serieuzer. Na eerdere overnames rondom spatial intelligence, van kritiek belang voor physical AI, volg...",
+   "url": "https://www.techzine.nl/nieuws/applications/584856/amd-gaat-nvidia-achterna-met-robotica-overname-robotec-ai/"
+  },
+  {
+   "id": "df78a04a8acf",
+   "titel": "Terraform en Vault in gevaar door gestolen release keys",
+   "categorie": "Automatisering",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-08",
+   "samenvatting": "Aanvallers hebben via twee bot-accounts van HashiCorp secrets buitgemaakt uit de CI/CD-omgeving van onder meer Vault, Packer en de Terraform-providers voor AWS, Google en Azure. Daarbij zitten release keys en signing-credentials. Dat blijkt uit onderzoek van Aikido. Op 5 december pushten de bot-a...",
+   "url": "https://www.techzine.nl/nieuws/security/584827/terraform-en-vault-in-gevaar-door-gestolen-release-keys/"
+  },
+  {
+   "id": "da4a7bd6775c",
+   "titel": "Quantumbedrijven slaan alarm: ai en quantum, een gevaarlijk stel",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-08",
+   "samenvatting": "Een groep Europese bedrijven, die werken aan quantumbeveiliging, waarschuwt dat de EU zijn digitale communicatie sneller moet beschermen tegen toekomstige cyberdreigingen. Ze doen dat in navolging van Amerikaanse veiligheidsdiensten zoals NSA en CISA die eveneens tot haast manen.",
+   "url": "https://www.computable.nl/2026/12/08/quantumbedrijven-slaan-alarm-ai-en-quantum-een-gevaarlijk-stel/"
+  },
+  {
+   "id": "cbae3dd65a87",
+   "titel": "Kort: Kabinet grijpt ai-regie onderwijs, clouduitval enorm onderschat (en meer)",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-08",
+   "samenvatting": "Het kabinet en onderwijspartijen hebben een regieplan opgesteld voor ai in het onderwijs, oude meuk afvoeren kan gratis, 12 miljoen voor ai-salescollega, speuren naar softwarefouten met Mythos, bedrijven hebben geen idee van impact clouduitval.",
+   "url": "https://www.computable.nl/2026/12/08/kort-kabinet-grijpt-ai-regie-onderwijs-clouduitval-enorm-onderschat-en-meer/"
+  },
+  {
+   "id": "c131d2fba7bb",
+   "titel": "Microsoft wil wettelijke grenzen voor de gevaarlijkste AI",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-08",
+   "samenvatting": "Ook Microsoft-president Brad Smith wil dat AI wordt geremd door wetgeving. De gevaarlijkste vormen van de technologie zouden in vijf stappen veel minder schadelijk kunnen zijn. Een opvallende vergelijking met de luchtvaart benadrukt de ernst die de techreus probeert mee te geven. Een deel van de...",
+   "url": "https://www.techzine.nl/nieuws/applications/584859/microsoft-wil-wettelijke-grenzen-voor-de-gevaarlijkste-ai/"
+  },
+  {
+   "id": "aa57a13b67e6",
+   "titel": "Google verdubbelt tarieven API’s Gemini 4 Carbon en Argon",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-08",
+   "samenvatting": "Ontwikkelaars die gebruikmaken van Gemini 4 Carbon en Argon moeten rekening houden met aanzienlijk hogere kosten. Google heeft de introductiekortingen voor beide AI-modellen beëindigd, waardoor de API-tarieven verdubbelen. Ook gebruikers van Gemini 3.8 Flash krijgen binnenkort te maken met hogere...",
+   "url": "https://www.techzine.nl/nieuws/applications/584847/google-verdubbelt-tarieven-apis-gemini-4-carbon-en-argon/"
+  },
+  {
+   "id": "7492395c0613",
+   "titel": "Initiatief OpenAI, Microsoft en Nvidia voor interoperabiliteit AI-agents",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-08",
+   "samenvatting": "OpenAI, Microsoft, Nvidia en Notion beloven standaarden te ondersteunen voor wat ze ‘interoperable context’ noemen. Gebruikers moeten instructies, skills, documenten en knowledge bases kunnen meenemen naar een andere AI-agent. Daarvoor bouwen de bedrijven voort op MCP, AGENTS.md, Agent Skills en...",
+   "url": "https://www.techzine.nl/nieuws/applications/584836/initiatief-openai-microsoft-en-nvidia-voor-interoperabiliteit-ai-agents/"
+  },
+  {
+   "id": "378f9acd2257",
+   "titel": "What 1.7million builders taught us about automation at work in 2026",
+   "categorie": "Automatisering",
+   "bron": "n8n Blog (workflow-automatisering)",
+   "taal": "en",
+   "datum": "2026-12-08",
+   "samenvatting": "n8n 2026 year in review: AI, agents and community at work",
+   "url": "https://blog.n8n.io/what-1-7million-builders-taught-us-about-automation-at-work-in-2026/"
+  },
+  {
+   "id": "223b4615a1db",
+   "titel": "Cloudflare geeft Nebius volwassen cloud security-opties",
+   "categorie": "Automatisering",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-08",
+   "samenvatting": "Nebius krijgt een native integratie met Cloudflare-diensten. Het betekent dat AI-applicaties die op Nebius draaien voorzien worden van load balancing, DDoS-bescherming, een WAF en API-security via Cloudflare. Het is niet bekend wanneer de dienst beschikbaar zal zijn. De Cloudflare-tools zullen di...",
+   "url": "https://www.techzine.nl/nieuws/infrastructure/584861/cloudflare-geeft-nebius-volwassen-cloud-securityopties/"
+  },
+  {
+   "id": "0a62c5cf2cb2",
+   "titel": "VM’s, AI en security: Red Hat mikt op één platform",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-08",
+   "samenvatting": "Red Hat ziet virtuele machines, AI en security steeds vaker samenkomen op één platform: Red Hat OpenShift. Volgens Kevin Sherry, Global VP van Red Hat Services, migreert het bedrijf inmiddels honderdduizenden VM’s en begeleidt het honderden AI-trajecten naar productie, waarbij governance de groot...",
+   "url": "https://www.techzine.nl/blogs/infrastructure/584782/vms-ai-en-security-red-hat-mikt-op-een-platform/"
+  },
   {
    "id": "edb8941fa6e1",
    "titel": "Ai dreigt ongelijkheid fors te vergroten, waarschuwt AP",
@@ -131,6 +231,26 @@
    "url": "https://www.computable.nl/2026/12/07/kort-logius-kiest-info-support-voor-nieuwe-berichtenbox/"
   },
   {
+   "id": "a66a6aba84a4",
+   "titel": "Understand how much compute your SQL pools use with SQL Pool Insights (Generally Available)",
+   "categorie": "Data",
+   "bron": "Microsoft Fabric Blog",
+   "taal": "en",
+   "datum": "2026-12-07",
+   "samenvatting": "When a query in Fabric Data Warehouse runs slower than usual, the first question is usually simple: was the warehouse busy? Until now, Query Insights could tell you whether a SQL pool was under pressure, but not how much of its compute it was actually using. Today, we're adding vnode utilization...",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Understand-how-much-compute-your-SQL-pools-use-with-SQL-Pool/ba-p/5449414"
+  },
+  {
+   "id": "a1d9d5b72a2a",
+   "titel": "‘Microsoft moet stoppen met dataopslag Israëlische surveillance-app’",
+   "categorie": "Data",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-07",
+   "samenvatting": "Mensenrechtenorganisaties The Rights Forum en Ekō hebben bij de Autoriteit Persoonsgegevens (AP) een handhavingsverzoek ingediend tegen Microsoft.",
+   "url": "https://www.computable.nl/2026/12/07/microsoft-moet-stoppen-met-dataopslag-israelische-surveillance-app/"
+  },
+  {
    "id": "98e5893585ce",
    "titel": "HPE maakt netwerkbeheer autonomer met ai-agents",
    "categorie": "AI",
@@ -139,6 +259,36 @@
    "datum": "2026-12-07",
    "samenvatting": "HPE breidt zijn zelfsturende netwerkarchitectuur uit met ai-agents die zelfstandig netwerkproblemen analyseren en oplossen. Met het nieuwe Marvis-raamwerk voor ai-agents zijn gespecialiseerde agents en tools coördineren om autonoom acties uit te voeren binnen bedrijfsnetwerken.",
    "url": "https://www.computable.nl/2026/12/07/hpe-maakt-netwerkbeheer-autonomer-met-ai-agents/"
+  },
+  {
+   "id": "8f0776fbf077",
+   "titel": "Retiring standalone Power BI Copilot in favor of Microsoft Copilot (Preview)",
+   "categorie": "BI",
+   "bron": "Power BI Blog (Microsoft)",
+   "taal": "en",
+   "datum": "2026-12-07",
+   "samenvatting": "We're retiring standalone Power BI Copilot on January 15, 2027, in favor of Microsoft Copilot in Power BI and Microsoft Fabric (preview). We're expanding the preview to people without a Copilot Premium license so they can use Fabric IQ in the Power BI service to find reports and ask questions abo...",
+   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Retiring-standalone-Power-BI-Copilot-in-favor-of-Microsoft/ba-p/5454486"
+  },
+  {
+   "id": "3fdc9e805068",
+   "titel": "Easy today, costly tomorrow. The risk in how you’re using AI agents.",
+   "categorie": "AI",
+   "bron": "n8n Blog (workflow-automatisering)",
+   "taal": "en",
+   "datum": "2026-12-07",
+   "samenvatting": "Repeatable, reliable processes require a different approach.",
+   "url": "https://blog.n8n.io/ai-agents-easy-today-costly-tomorrow/"
+  },
+  {
+   "id": "0c7d21fd7bed",
+   "titel": "Skill Sync in n8n",
+   "categorie": "Automatisering",
+   "bron": "n8n Blog (workflow-automatisering)",
+   "taal": "en",
+   "datum": "2026-12-07",
+   "samenvatting": "If your team keeps its agent skills in GitHub, you'll know the routine well. Someone improves a skill, opens a PR, it gets merged… and then someone has to remember to copy it into your AI client. Miss that step and your agents are quietly running last",
+   "url": "https://blog.n8n.io/skill-sync-in-n8n/"
   },
   {
    "id": "ce1932a01343",
@@ -4599,116 +4749,6 @@
    "datum": "2026-10-09",
    "samenvatting": "Een verschil van bijna 20 miljard dollar tussen twee omzetcijfers van OpenAI heeft geleid tot forse koersdalingen bij Amerikaanse technologiebedrijven. Vooral ondernemingen die nauw betrokken zijn bij de bouw van AI-infrastructuur werden geraakt. De onrust toont aan hoe gevoelig beleggers zijn ge...",
    "url": "https://www.techzine.nl/nieuws/privacy-compliance/582619/omzetcijfers-openai-zorgen-voor-onrust-op-beurs/"
-  },
-  {
-   "id": "fff2b666a8db",
-   "titel": "Kort: Google-detector voor ‘ai-watermerk’, datacenter Russisch Yandex geraakt door drone-aanval",
-   "categorie": "AI",
-   "bron": "Computable",
-   "taal": "nl",
-   "datum": "2026-10-08",
-   "samenvatting": "Google lanceert detector voor ai-content, datacenter Russische internetgigant Yandex getroffen door drone-aanval, Apollo-pionier en bedenker term ‘software engineering’ overleden, 50 miljoen voor aanbieder digitale obesitas-zorg Yazen en Techone-onderdeel SolidQ neemt Trots IT over.",
-   "url": "https://www.computable.nl/2026/10/08/kort-google-detector-voor-ai-watermerk-datacenter-russisch-yandex-geraakt-door-drone-aanval/"
-  },
-  {
-   "id": "e06de586c04d",
-   "titel": "IT Automation Software: 6 Tools for Different IT Jobs",
-   "categorie": "Automatisering",
-   "bron": "n8n Blog (workflow-automatisering)",
-   "taal": "en",
-   "datum": "2026-10-08",
-   "samenvatting": "The best IT automation software depends on what you’re automating. Here’s where six popular tools fit and what each brings to your IT stack.",
-   "url": "https://blog.n8n.io/it-automation-software/"
-  },
-  {
-   "id": "d44341b334c5",
-   "titel": "Ai jaagt cyberdreigingen aan, organisaties moeten veerkrachtig worden",
-   "categorie": "AI",
-   "bron": "Computable",
-   "taal": "nl",
-   "datum": "2026-10-08",
-   "samenvatting": "Ai versnelt cyberdreigingen dramatisch. Daardoor wordt cyberweerbaarheid een zakelijk en leiderschapsvraagstuk in plaats van slechts een technisch beveiligingsprobleem. Dat is de kernboodschap van het Microsoft Digital Defense Rapport 2026.",
-   "url": "https://www.computable.nl/2026/10/08/ai-jaagt-cyberdreigingen-aan-organisaties-moeten-veerkrachtig-worden/"
-  },
-  {
-   "id": "8f6eec551104",
-   "titel": "Kleine groepje klanten levert AI-reuzen meeste omzet",
-   "categorie": "AI",
-   "bron": "Emerce",
-   "taal": "nl",
-   "datum": "2026-10-08",
-   "samenvatting": "De top 1 procent abonnees bij AI’s neemt bijna een vijfde van alle consumentenuitgaven voor zijn rekening, meer dan de onderste helft van alle betalers samen.",
-   "url": "https://www.emerce.nl/nieuws/kleine-groepje-klanten-levert-aireuzen-meeste-omzet"
-  },
-  {
-   "id": "8ed94b54f3a0",
-   "titel": "Begin bij het einde: zo maak je agentic remediation mogelijk",
-   "categorie": "Automatisering",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-08",
-   "samenvatting": "Op woensdag 28 oktober staat tijdens ServiceNow World Forum in de RAI Amsterdam alles in het teken van succesvolle enterprise AI. Als voorproefje delen we in deze blog alvast een invalshoek: wat als we exposure management niet bij het begin, maar bij het einde aanpakken? Veel organisaties hebben...",
-   "url": "https://www.techzine.nl/experts/security/582599/begin-bij-het-einde-zo-maak-je-agentic-remediation-mogelijk/"
-  },
-  {
-   "id": "888e7aedee3a",
-   "titel": "Microsoft Power Pages is now available in Sweden Central and Italy North",
-   "categorie": "Automatisering",
-   "bron": "Microsoft Power Platform Blog (Power Automate)",
-   "taal": "en",
-   "datum": "2026-10-08",
-   "samenvatting": "We’re excited to announce the general availability of Microsoft Power Pages in the Sweden Central and Italy North regions. Whether you’re a no-code, low-code, or code-first developer, Power Pages empowers you to build scalable, secure, and business-centric websites. The post Microsoft Power Pages...",
-   "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/microsoft-power-pages-is-now-available-in-sweden-central-and-italy-north/"
-  },
-  {
-   "id": "52fe36fc0c94",
-   "titel": "Compacte en snelle Claude Haiku 5.5 vervangt eindelijk 4.5",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-08",
-   "samenvatting": "Op een week na een jaar geleden bracht Anthropic Claude Haiku 4.5 uit, een compact, goedkoop en snel alternatief voor Sonnet en Opus. Nu is er eindelijk weer een volledig geüpdatete optelsom in de Claude-reeks: Opus 5.5 voor ambitieuze taken, Sonnet 5.5 voor net wat minder complex werk en Haiku 5...",
-   "url": "https://www.techzine.nl/nieuws/applications/582583/compacte-en-snelle-claude-haiku-5-5-vervangt-eindelijk-4-5/"
-  },
-  {
-   "id": "4ba1655216c0",
-   "titel": "Ai in het soc: humans in de lead en in de loop",
-   "categorie": "AI",
-   "bron": "Computable",
-   "taal": "nl",
-   "datum": "2026-10-08",
-   "samenvatting": "Ai in het soc lijkt op een blaffende Rottweiler die misschien ook de baas gaat bijten. Soc-teamleads zien de enorme potentie, ook voor aanvallers, en zijn voorzichtig. 'We zetten bewust geen hele grote stappen', zegt een van hen. Hoe verandert ai hun werk? Is ai echt zo goed als vendoren beloven?",
-   "url": "https://www.computable.nl/2026/10/08/ai-in-het-soc-humans-in-de-lead-en-in-de-loop/"
-  },
-  {
-   "id": "2e359dcdbb03",
-   "titel": "AMD pakt de hele AI-stack, maar belooft keuzevrijheid",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-08",
-   "samenvatting": "AMD is in korte tijd opgeschoven van chipleverancier naar leverancier van complete AI-systemen, en wil met een modelbouwer nu ook de laag erboven in huis halen. Tegelijk positioneert het bedrijf zich in Europa als het open alternatief waarmee klanten nergens aan vast komen te zitten. CTO Mark Pap...",
-   "url": "https://www.techzine.nl/blogs/infrastructure/582589/amd-pakt-de-hele-ai-stack-maar-belooft-keuzevrijheid/"
-  },
-  {
-   "id": "1fa4db34bae3",
-   "titel": "Microsoft introduceert hybride ai voor Windows 11: slimmer en goedkoper",
-   "categorie": "AI",
-   "bron": "Computable",
-   "taal": "nl",
-   "datum": "2026-10-08",
-   "samenvatting": "Microsoft introduceert hybride intelligentie binnen het Windows-platform. Deze innovatieve architectuur voert ai-processen deels lokaal op de computer en deels via de cloud uit. Door taken slim te verdelen vermindert de kans op onverwacht hoge facturen van cloud providers.",
-   "url": "https://www.computable.nl/2026/10/08/microsoft-introduceert-hybride-ai-voor-windows-11-slimmer-en-goedkoper/"
-  },
-  {
-   "id": "147014871b60",
-   "titel": "OutSystems Agent Experience opent platform voor Claude Code en Cursor",
-   "categorie": "Automatisering",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-08",
-   "samenvatting": "OutSystems maakt Agent Experience algemeen beschikbaar. Ontwikkelaars kunnen daarmee externe AI-codingagents als Claude Code, Cursor, Codex en Kiro inzetten op het low-codeplatform. De agent bepaalt de architectuur, OutSystems genereert de code. Governance en security zijn standaard ingebouwd. Ou...",
-   "url": "https://www.techzine.nl/nieuws/devops/582603/outsystems-agent-experience-opent-platform-voor-claude-code-en-cursor/"
   }
  ]
 }
