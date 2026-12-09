@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08T15:01:16+00:00",
+ "bijgewerkt": "2026-12-09T17:30:34+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
@@ -66,7 +66,7 @@
    "feed": "Techzine",
    "status": "OK",
    "items": 10,
-   "bewaard": 7,
+   "bewaard": 6,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -74,12 +74,112 @@
    "feed": "NOS Tech",
    "status": "OK",
    "items": 20,
-   "bewaard": 5,
+   "bewaard": 6,
    "verouderd": 0,
    "geweigerd": 0
   }
  ],
  "items": [
+  {
+   "id": "fc0b81b92d6d",
+   "titel": "HR-platform Tellent laat AI-agents nooit over mensen beslissen",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-09",
+   "samenvatting": "Nu organisaties de stap maken van losse AI-experimenten naar autonome AI-agents, staat één vraag vaak centraal: hoe houd je controle over beslissingen die direct impact hebben op mensen? Bij het Europese HR-platform Tellent draait alles om het bouwen van strikte vangrails, datatraceerbaarheid en...",
+   "url": "https://www.techzine.nl/blogs/applications/584663/hr-platform-tellent-laat-ai-agents-nooit-over-mensen-beslissen/"
+  },
+  {
+   "id": "e8b3785534f5",
+   "titel": "Gemini-agent wordt de AI die alleen Google kan bouwen",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-09",
+   "samenvatting": "Na een ruim halfjaar te schitteren in afwezigheid in de AI-race, heeft Google met Gemini 4 Neon een LLM die wedijvert met de top. Nu benut het haar unieke positie in zowel AI als office-suites met een verenigde Gemini-agent binnen Google Workspace. Wat heeft het te bieden wat voorheen nog niet mo...",
+   "url": "https://www.techzine.nl/blogs/applications/584888/gemini-agent-wordt-de-ai-die-alleen-google-kan-bouwen/"
+  },
+  {
+   "id": "b0654e2bb844",
+   "titel": "Geminiforce verbindt AI van Google met Salesforce, Slack en Tableau",
+   "categorie": "Automatisering",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-09",
+   "samenvatting": "Geminiforce luidt de naam van de nieuwe integratie tussen de zojuist uitgebrachte Gemini-agent van Google en Salesforce-applicaties. Verkopers kunnen dankzij de integratie vanuit Google Workspace live met CRM-data werken zonder van app te hoeven wisselen. Het is een vergelijkbare integratie met d...",
+   "url": "https://www.techzine.nl/nieuws/applications/584904/geminiforce-verbindt-ai-van-google-met-salesforce-slack-en-tableau/"
+  },
+  {
+   "id": "98673150b6eb",
+   "titel": "Kort: Lira daagt Meta om ai-training, Founda Health versterkt positie in zorgdata (en meer)",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-09",
+   "samenvatting": "Meta voor rechter gedaagd wegens onrechtmatig gebruik teksten voor ai, zorgdata-aanbieder Founda Health neemt Firely over, faillissement luidt einde in voor appbouwer Elastique, G2 Speech voegt medische ai-codering toe aan software, en Emico breidt Magento-activiteiten uit met overname.",
+   "url": "https://www.computable.nl/2026/12/09/kort-lira-daagt-meta-om-ai-training-founda-health-versterkt-positie-in-zorgdata-en-meer/"
+  },
+  {
+   "id": "8de8b9aa8ade",
+   "titel": "Zscaler breidt Zero Trust uit naar AI-agents met nieuwe AI Security-updates",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-09",
+   "samenvatting": "Het beveiligen van AI-agents vraagt om een fundamenteel andere manier van denken. Zscaler heeft een deel van dat denken inmiddels gedaan en introduceert vandaag verschillende nieuwe componenten voor zijn AI Security-platform. We kregen de kans om met Dhawal Sharma, EVP voor AI en strategische ini...",
+   "url": "https://www.techzine.nl/blogs/security/584870/zscaler-breidt-zero-trust-uit-naar-ai-agents-met-nieuwe-ai-security-updates/"
+  },
+  {
+   "id": "625b2e04b270",
+   "titel": "Anthropic verbiedt Claude om cryptografie te kraken",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-09",
+   "samenvatting": "Anthropic scherpt het gebruiksbeleid en de cybersecurity van Claude aan. Je mag de modellen vanaf nu niet meer gebruiken om nieuwe of betere methoden te ontwikkelen waarmee veelgebruikte cryptografie te breken is. De extra safeguards zijn al actief op Opus 5.5, Fable 5.2 en Mythos 5.2. Het verbod...",
+   "url": "https://www.techzine.nl/nieuws/security/584873/anthropic-verbiedt-claude-om-cryptografie-te-kraken/"
+  },
+  {
+   "id": "5d7ae68650b7",
+   "titel": "Red Hat AI 3.6 zet autonome agents in een sandbox",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-09",
+   "samenvatting": "Red Hat brengt AI 3.6 uit. Nieuw zijn OpenShell voor geïsoleerde agent execution, een algemeen beschikbare MCP Gateway en multi-cluster Models-as-a-Service voor aanbieders die AI-diensten over meerdere locaties leveren. Agents beschikken over live credentials, roepen API’s aan en kunnen productie...",
+   "url": "https://www.techzine.nl/nieuws/infrastructure/584878/red-hat-ai-3-6-zet-autonome-agents-in-een-sandbox/"
+  },
+  {
+   "id": "54e964fcbe3e",
+   "titel": "UWV ziet minder werk op klantenservice, financiële afdelingen en reclame door AI",
+   "categorie": "AI",
+   "bron": "NOS Tech",
+   "taal": "nl",
+   "datum": "2026-12-09",
+   "samenvatting": "Kunstmatige intelligentie (AI) leidt tot minder werk bij de klantenservice, op financiële afdelingen en in de reclame en marketing. Dat concludeert het UWV, de overheidsorganisatie voor werk en uitkeringen. Het is voor het eerst dat het UWV onderzoek heeft gedaan naar de daadwerkelijke invloed va...",
+   "url": "https://nos.nl/l/2642964"
+  },
+  {
+   "id": "0e989dbfa4dd",
+   "titel": "Stichting Lira klaagt Meta aan om AI-training op auteursrechtelijke teksten",
+   "categorie": "AI",
+   "bron": "NOS Tech",
+   "taal": "nl",
+   "datum": "2026-12-09",
+   "samenvatting": "De belangenbehartiger van tekstschrijvers, Stichting Lira, heeft Meta voor de rechter gesleept omdat het bedrijf auteursrechtelijk beschermde teksten gebruikt voor het trainen van AI-modellen. De belangenvereniging wil via de rechter regelen dat Meta daarmee stopt. De Auteursbond en Nederlandse V...",
+   "url": "https://nos.nl/l/2643028"
+  },
+  {
+   "id": "09fc7ec662ff",
+   "titel": "Europa zet de toon bij tabular ai",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-09",
+   "samenvatting": "Wie de ontwikkelingen rond ai de afgelopen jaren heeft gevolgd, zou bijna denken dat alle belangrijke technologische doorbraken uit de VS komen. Maar op een terrein dat voor het bedrijfsleven wel eens minstens zo belangrijk zou kunnen worden als generatieve AI, speelt Europa een prominente rol.",
+   "url": "https://www.computable.nl/2026/12/09/europa-zet-de-toon-bij-tabular-ai/"
+  },
   {
    "id": "dfc9e5820da4",
    "titel": "AMD gaat Nvidia achterna met robotica-overname Robotec.ai",
@@ -111,6 +211,16 @@
    "url": "https://www.computable.nl/2026/12/08/quantumbedrijven-slaan-alarm-ai-en-quantum-een-gevaarlijk-stel/"
   },
   {
+   "id": "d6741deffc55",
+   "titel": "Ai-workflow is pas overdraagbaar als iemand anders haar kan stoppen",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-08",
+   "samenvatting": "Een ai-workflow is pas opgeleverd wanneer een andere medewerker deze veilig kan stoppen en het werk kan overnemen. Een geslaagde demonstratie is daarvoor onvoldoende.",
+   "url": "https://www.computable.nl/2026/12/08/ai-workflow-is-pas-overdraagbaar-als-iemand-anders-haar-kan-stoppen/"
+  },
+  {
    "id": "cbae3dd65a87",
    "titel": "Kort: Kabinet grijpt ai-regie onderwijs, clouduitval enorm onderschat (en meer)",
    "categorie": "AI",
@@ -131,6 +241,16 @@
    "url": "https://www.techzine.nl/nieuws/applications/584859/microsoft-wil-wettelijke-grenzen-voor-de-gevaarlijkste-ai/"
   },
   {
+   "id": "ad4f0d1f5485",
+   "titel": "Strengthening security in Microsoft Fabric: Outbound Access Protection expands to more workloads",
+   "categorie": "BI",
+   "bron": "Microsoft Fabric Blog",
+   "taal": "en",
+   "datum": "2026-12-08",
+   "samenvatting": "Protecting sensitive data and preventing unauthorized data movement are critical priorities for organizations adopting modern analytics platforms. As organizations bring more data and analytics workloads into Microsoft Fabric, they need consistent security controls across those experiences. We re...",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Strengthening-security-in-Microsoft-Fabric-Outbound-Access/ba-p/5454801"
+  },
+  {
    "id": "aa57a13b67e6",
    "titel": "Google verdubbelt tarieven API’s Gemini 4 Carbon en Argon",
    "categorie": "AI",
@@ -141,6 +261,16 @@
    "url": "https://www.techzine.nl/nieuws/applications/584847/google-verdubbelt-tarieven-apis-gemini-4-carbon-en-argon/"
   },
   {
+   "id": "9ec18f29e07a",
+   "titel": "Azure Event Hubs shortcuts to Fabric eventstreams (Preview)",
+   "categorie": "BI",
+   "bron": "Microsoft Fabric Blog",
+   "taal": "en",
+   "datum": "2026-12-08",
+   "samenvatting": "Your real-time data is already flowing through Azure Event Hubs. Now you can bring that stream into Microsoft Fabric without creating another copy for the eventstream's default stream. Today, we're announcing Azure Event Hubs shortcuts to eventstreams (Preview) in Microsoft Fabric. A shortcut con...",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Azure-Event-Hubs-shortcuts-to-Fabric-eventstreams-Preview/ba-p/5436803"
+  },
+  {
    "id": "7492395c0613",
    "titel": "Initiatief OpenAI, Microsoft en Nvidia voor interoperabiliteit AI-agents",
    "categorie": "AI",
@@ -149,6 +279,26 @@
    "datum": "2026-12-08",
    "samenvatting": "OpenAI, Microsoft, Nvidia en Notion beloven standaarden te ondersteunen voor wat ze ‘interoperable context’ noemen. Gebruikers moeten instructies, skills, documenten en knowledge bases kunnen meenemen naar een andere AI-agent. Daarvoor bouwen de bedrijven voort op MCP, AGENTS.md, Agent Skills en...",
    "url": "https://www.techzine.nl/nieuws/applications/584836/initiatief-openai-microsoft-en-nvidia-voor-interoperabiliteit-ai-agents/"
+  },
+  {
+   "id": "6589e77f5b26",
+   "titel": "10 Essential Nodes for Automating the Physical World",
+   "categorie": "Automatisering",
+   "bron": "n8n Blog (workflow-automatisering)",
+   "taal": "en",
+   "datum": "2026-12-08",
+   "samenvatting": "Sensors, smart plugs, lights, and screens can all be part of an n8n workflow. Here are the 10 nodes that connect your automations to the physical world, plus three projects to try.",
+   "url": "https://blog.n8n.io/10-essential-nodes-for-automating-the-physical-world/"
+  },
+  {
+   "id": "60a1fb2cd1e9",
+   "titel": "Microsoft schrapt volumekortingen",
+   "categorie": "Automatisering",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-08",
+   "samenvatting": "Microsoft schrapt automatische volumekortingen, waardoor de uitgangspositie voor onderhandelingen verslechtert en organisaties hun contract-, aankoop- en cloudstrategie opnieuw moeten beoordelen. Deze leverancier presenteert de veranderingen als een stap naar meer prijsconsistentie.",
+   "url": "https://www.computable.nl/2026/12/08/microsoft-schrapt-volumekortingen/"
   },
   {
    "id": "378f9acd2257",
@@ -4669,86 +4819,6 @@
    "datum": "2026-10-12",
    "samenvatting": "Amazon onderhandelt over de overname van AI-bedrijf Decart voor ongeveer 7 miljard dollar. De startup ontwikkelt onder meer software waarmee AI-modellen efficiënter op verschillende processors kunnen draaien. Dat meldt Reuters op basis van berichtgeving van The Wall Street Journal. Volgens bronne...",
    "url": "https://www.techzine.nl/nieuws/applications/582652/amazon-wil-mogelijk-7-miljard-betalen-voor-ai-specialist-decart/"
-  },
-  {
-   "id": "d60c1516f2da",
-   "titel": "Baan en Nederlof botsen over ai: versterkt het werknemers of vervangt het hen?",
-   "categorie": "AI",
-   "bron": "Computable",
-   "taal": "nl",
-   "datum": "2026-10-09",
-   "samenvatting": "Ai brengt de digitale transformatie van bedrijven in een stroomversnelling. Maar wat betekent dat voor werknemers? It-veteranen Jan Baan en Ad Nederlof komen tot verschillende conclusies: de eerste ziet vooral versterking, de ander grootschalige vervanging van werknemers.",
-   "url": "https://www.computable.nl/2026/10/09/baan-en-nederlof-botsen-over-ai-versterkt-het-werknemers-of-vervangt-het-hen/"
-  },
-  {
-   "id": "cfb8d5aaa934",
-   "titel": "Atlassian AMP slaat brug tussen mens en AI-agent",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-09",
-   "samenvatting": "Tijdens Atlassian Team in Amsterdam deze week kondigde het bedrijf het Agentic Multiplayer Protocol (AMP) aan. Ondanks de naam is AMP geen protocol zoals je wellicht zou verwachten. Maar wat is het dan wel? We duiken dieper de materie in met Jamil Valliani, VP Head of Product, AI bij Atlassian. V...",
-   "url": "https://www.techzine.nl/blogs/devops/582612/atlassian-amp-moet-mens-en-ai-agent-optimaal-samen-laten-werken-hoe-werkt-dat/"
-  },
-  {
-   "id": "9912c9bd0df3",
-   "titel": "Amazon vernieuwt advertentieplatform en zet in op agentic advertising",
-   "categorie": "AI",
-   "bron": "Emerce",
-   "taal": "nl",
-   "datum": "2026-10-09",
-   "samenvatting": "Amazon Ads introduceert nieuwe campagnetypen en een vernieuwd platform dat moet aansluiten bij de verschuiving naar zogenoemde agentic advertising. De aankondiging volgt op een initiatief van een jaar om losse advertentietools samen te voegen tot één door kunstmatige intelligentie (AI) aangedreve...",
-   "url": "https://www.emerce.nl/nieuws/amazon-vernieuwt-advertentieplatform-zet-agentic-advertising"
-  },
-  {
-   "id": "7ebbf94a2cc5",
-   "titel": "Oracle overweegt levering gas per truck voor snellere start AI-datacenter",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-09",
-   "samenvatting": "De groeisnelheid van de AI-vraag en de beperkingen van bouwwerkzaamheden botsen met elkaar. Oracle had gehoopt dat een gaspijpleiding voor de energie zou zorgen voor een nieuwe 2,45 gigawatt faciliteit in New Mexico. Echter lijken trucks met gecomprimeerd gas aan boord nodig om het AI-datacenter...",
-   "url": "https://www.techzine.nl/nieuws/infrastructure/582634/oracle-overweegt-levering-gas-per-truck-voor-snellere-start-ai-datacenter/"
-  },
-  {
-   "id": "4f7ba6a0b61e",
-   "titel": "IMF waarschuwt voor gevaarlijke mix van ai, energie en schuld",
-   "categorie": "AI",
-   "bron": "Computable",
-   "taal": "nl",
-   "datum": "2026-10-09",
-   "samenvatting": "Het Internationaal Monetair Fonds (IMF) waarschuwt voor een gevaarlijke cocktail van torenhoge ai-investeringen, energie-schokken en schulden.",
-   "url": "https://www.computable.nl/2026/10/09/imf-waarschuwt-voor-gevaarlijke-mix-van-ai-energie-en-schuld/"
-  },
-  {
-   "id": "2d9a86e65578",
-   "titel": "[Column] Wanneer kun je een AI-collega alleen laten?",
-   "categorie": "AI",
-   "bron": "Emerce",
-   "taal": "nl",
-   "datum": "2026-10-09",
-   "samenvatting": "co-Founded by AI richt een speciale werkomgeving in om hun AI-collega Mira zelfstandig en veilig taken te laten uitvoeren. Met een gedeeld geheugen, duidelijke grenzen voor bevoegdheden en vaste werkwijzen via skills zorgen ze dat de AI effectief werkt onder menselijke eindcontrole.",
-   "url": "https://www.emerce.nl/opinie/column-wanneer-kun-aicollega-alleen-laten"
-  },
-  {
-   "id": "253777ae6262",
-   "titel": "Shai-Hulud-worm duikt op in npm-SDK van AI-platform Tensorlake",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-09",
-   "samenvatting": "Shai-Hulud, de beruchte malware die al meermaals heeft toegeslagen, is terug. De worm verspreidde zich via een besmettr npm-SDK van AI-platform Tensorlake. Via dit platform kunnen gebruikers agents geïsoleerd draaien. De malware steelt onder meer credentials en cruciale directories verwijderen. D...",
-   "url": "https://www.techzine.nl/nieuws/security/582623/shai-hulud-worm-duikt-op-in-npm-sdk-van-ai-platform-tensorlake/"
-  },
-  {
-   "id": "23d95642fb1e",
-   "titel": "Omzetcijfers OpenAI zorgen voor onrust op beurs",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-09",
-   "samenvatting": "Een verschil van bijna 20 miljard dollar tussen twee omzetcijfers van OpenAI heeft geleid tot forse koersdalingen bij Amerikaanse technologiebedrijven. Vooral ondernemingen die nauw betrokken zijn bij de bouw van AI-infrastructuur werden geraakt. De onrust toont aan hoe gevoelig beleggers zijn ge...",
-   "url": "https://www.techzine.nl/nieuws/privacy-compliance/582619/omzetcijfers-openai-zorgen-voor-onrust-op-beurs/"
   }
  ]
 }
