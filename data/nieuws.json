@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-09T17:30:34+00:00",
+ "bijgewerkt": "2026-12-10T19:04:00+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
@@ -53,7 +53,7 @@
    "feed": "Computable",
    "status": "OK",
    "items": 10,
-   "bewaard": 5,
+   "bewaard": 4,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -74,12 +74,122 @@
    "feed": "NOS Tech",
    "status": "OK",
    "items": 20,
-   "bewaard": 6,
+   "bewaard": 5,
    "verouderd": 0,
    "geweigerd": 0
   }
  ],
  "items": [
+  {
+   "id": "e7b10ae3595d",
+   "titel": "De AI-agenda aan de bestuurstafel: van technologische vooruitgang naar aantoonbare bedrijfswaarde",
+   "categorie": "Automatisering",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-10",
+   "samenvatting": "AI is de afgelopen jaren steeds verder geïntegreerd in organisaties. AI-agents ondersteunen medewerkers in hun dagelijkse werk en krijgen een steeds grotere rol in bedrijfsprocessen. Tegelijk nemen de investeringen toe. Maar vertaalt die vooruitgang zich ook in betere bedrijfsresultaten? Volgens...",
+   "url": "https://www.techzine.nl/experts/applications/584926/de-ai-agenda-aan-de-bestuurstafel-van-technologische-vooruitgang-naar-aantoonbare-bedrijfswaarde/"
+  },
+  {
+   "id": "daa77208b44c",
+   "titel": "HashiCorp legt clouddiensten stil na cyberaanval",
+   "categorie": "Automatisering",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-10",
+   "samenvatting": "HashiCorp heeft zijn HCP Terraform-clouddiensten opgeschort nadat aanvallers ongeautoriseerde toegang kregen tot de cloudomgeving. Het IBM-dochterbedrijf onderzoekt momenteel de omvang van het beveiligingsincident en de mogelijke gevolgen voor klanten. HashiCorp ontwikkelt software voor het autom...",
+   "url": "https://www.techzine.nl/nieuws/security/584923/hashicorp-legt-clouddiensten-stil-na-cyberaanval/"
+  },
+  {
+   "id": "d2d29e3adcd0",
+   "titel": "Delftse ai-startup LatentWorlds haalt 31 miljoen dollar op",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-10",
+   "samenvatting": "LatentWorlds, een ai-bedrijf met hoofdvestiging in Delft, krijgt een eerste bedrijfsfinanciering van 31 miljoen dollar. Voor een zogenoemde seed-ronde (zaai-financiering) waarmee de startup zijn product en een eerste bewijs van commercieel succes opbouwt, is dat zeer veel beginkapitaal.",
+   "url": "https://www.computable.nl/2026/12/10/delftse-ai-startup-latentworlds-haalt-31-miljoen-dollar-op/"
+  },
+  {
+   "id": "9efbf5a4bc21",
+   "titel": "Nscale krijgt financiering datacenter voor Anthropic niet rond",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-10",
+   "samenvatting": "Nscale zet de bouw van zijn datacentercampus in de Amerikaanse staat West Virginia op pauze. Het Britse bedrijf heeft de financiering voor het datacenter van 8 gigawatt nog niet rond. Anthropic zou er voor maximaal 45 miljard dollar aan Nvidia-rekenkracht afnemen, maar een nieuw zuiniger beleid b...",
+   "url": "https://www.techzine.nl/nieuws/infrastructure/584949/nscale-krijgt-financiering-datacenter-voor-anthropic-niet-rond/"
+  },
+  {
+   "id": "92ae3ae24d0b",
+   "titel": "Build vs. Buy: An AI Agent Infrastructure Decision Guide",
+   "categorie": "AI",
+   "bron": "n8n Blog (workflow-automatisering)",
+   "taal": "en",
+   "datum": "2026-12-10",
+   "samenvatting": "Building versus buying AI agent infrastructure is rarely an all-or-nothing choice. See where a platform helps and where custom code earns its keep.",
+   "url": "https://blog.n8n.io/build-vs-buy-an-ai-agent-infrastructure-decision-guide/"
+  },
+  {
+   "id": "79dcc422e55c",
+   "titel": "Kort: 3,4 miljoen voor deftechbedrijf LiveDrop, Dutch AI Regulatory Sandbox geopend (en meer)",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-10",
+   "samenvatting": "In dit nieuwsoverzicht: Groeikapitaal voor LiveDrop, Aon biedt cyberverzekering mkb, Microsoft wil wettelijke grenzen aan ai, Keylane winkelt in Duitsland en toezichthouders helpen ontwikkelaars door ai-regelwoud.",
+   "url": "https://www.computable.nl/2026/12/10/kort-34-miljoen-voor-deftechbedrijf-livedrop-dutch-ai-regulatory-sandbox-geopend-en-meer/"
+  },
+  {
+   "id": "624ec64e5b54",
+   "titel": "UWV: Ai raakt vooral ict-starter, vraag naar specialist blijft",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-10",
+   "samenvatting": "Ai zet vooral startersfuncties in de ict-sector onder druk, terwijl de vraag naar ervaren specialisten vooralsnog overeind blijft. Dat meldt UWV na onderzoek naar de effecten van ai op de Nederlandse arbeidsmarkt.",
+   "url": "https://www.computable.nl/2026/12/10/uwv-ai-raakt-vooral-ict-starter-vraag-naar-specialist-blijft/"
+  },
+  {
+   "id": "3003cc1a5d6b",
+   "titel": "Broadcom ziet toekomst in AI-chips op maat",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-10",
+   "samenvatting": "Broadcom is van mening dat AI-ontwikkelaars zich het gebruik van standaard-GPU’s niet langer kunnen veroorloven, omdat speciaal ontworpen chips efficiënter zijn. Volgens Broadcom wordt het voor ontwikkelaars van AI-modellen steeds lastiger om de kosten voor het draaien van algemene GPU’s te recht...",
+   "url": "https://www.techzine.nl/nieuws/infrastructure/584916/broadcom-ziet-toekomst-in-ai-chips-op-maat/"
+  },
+  {
+   "id": "2bac79749469",
+   "titel": "Proton pakt privacyrisico’s bij AI-programmeren aan met Lumo Code",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-10",
+   "samenvatting": "Proton, vooral bekend om zijn Gmail-concurrent Proton Mail, heeft Lumo Code en de Lumo API gelanceerd. De strategie hierachter is om een op privacy gerichte AI-assistent te bieden voor softwareontwikkeling en het bouwen van applicaties. Lumo Code is duidelijk gericht op professionals in de ontwik...",
+   "url": "https://www.techzine.nl/blogs/applications/584942/proton-pakt-privacyrisicos-bij-ai-programmeren-aan-met-lumo-code/"
+  },
+  {
+   "id": "0bce4e604a81",
+   "titel": "AI-agents verwijderen post-quantumsecurity ongevraagd",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-10",
+   "samenvatting": "Een opvallende conclusie van OX Security: coding agents die de veiligheid van een IT-infrastructuur moeten verbeteren, halen soms juist post-quantumsecurity eruit weg. In 30 procent van de Claude Code-sessies die het bedrijf uitvoerde, verdween de aanwezige quantumveilige key exchange. Runtimes m...",
+   "url": "https://www.techzine.nl/nieuws/security/584937/ai-agents-verwijderen-post-quantumsecurity-ongevraagd/"
+  },
+  {
+   "id": "005fb2b1787f",
+   "titel": "Ai kan beveiliging versnellen. Maar wie bewijst dat het veilig is?",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-10",
+   "samenvatting": "AI kan aanvallen helpen herkennen en zelfs nieuwe software ontwikkelen. Maar hoe weten we of die software én de hardware waarop zij draait betrouwbaar zijn?",
+   "url": "https://www.computable.nl/2026/12/10/ai-kan-beveiliging-versnellen-maar-wie-bewijst-dat-het-veilig-is/"
+  },
   {
    "id": "fc0b81b92d6d",
    "titel": "HR-platform Tellent laat AI-agents nooit over mensen beslissen",
@@ -89,6 +199,16 @@
    "datum": "2026-12-09",
    "samenvatting": "Nu organisaties de stap maken van losse AI-experimenten naar autonome AI-agents, staat één vraag vaak centraal: hoe houd je controle over beslissingen die direct impact hebben op mensen? Bij het Europese HR-platform Tellent draait alles om het bouwen van strikte vangrails, datatraceerbaarheid en...",
    "url": "https://www.techzine.nl/blogs/applications/584663/hr-platform-tellent-laat-ai-agents-nooit-over-mensen-beslissen/"
+  },
+  {
+   "id": "fc0437947a9c",
+   "titel": "Query templates in Fabric data agents: Faster, more consistent answers for SQL and semantic models (Preview)",
+   "categorie": "BI",
+   "bron": "Microsoft Fabric Blog",
+   "taal": "en",
+   "datum": "2026-12-09",
+   "samenvatting": "Data agents in Microsoft Fabric let people ask questions about their data in plain language. Behind every answer, the agent has to turn that question into the right SQL or DAX query. For new or complex questions, the agent needs to explore the schema, reason about business logic and generate a qu...",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Query-templates-in-Fabric-data-agents-Faster-more-consistent/ba-p/5462763"
   },
   {
    "id": "e8b3785534f5",
@@ -159,6 +279,16 @@
    "datum": "2026-12-09",
    "samenvatting": "Kunstmatige intelligentie (AI) leidt tot minder werk bij de klantenservice, op financiële afdelingen en in de reclame en marketing. Dat concludeert het UWV, de overheidsorganisatie voor werk en uitkeringen. Het is voor het eerst dat het UWV onderzoek heeft gedaan naar de daadwerkelijke invloed va...",
    "url": "https://nos.nl/l/2642964"
+  },
+  {
+   "id": "2cb612cacbbe",
+   "titel": "The key in the screenshot: one pasted credential, one very long week",
+   "categorie": "Automatisering",
+   "bron": "n8n Blog (workflow-automatisering)",
+   "taal": "en",
+   "datum": "2026-12-09",
+   "samenvatting": "External secrets let you keep credentials in a vault and have n8n pull them in when a workflow runs, instead of storing the values inside n8n. This post starts with one leaked key, then adds three fixes, one layer at a time: an external vault, a vault shared with one",
+   "url": "https://blog.n8n.io/the-key-in-the-screenshot-one-pasted-credential-one-very-long-week/"
   },
   {
    "id": "0e989dbfa4dd",
@@ -369,6 +499,16 @@
    "datum": "2026-12-07",
    "samenvatting": "F5 gaat Zenity overnemen, een bedrijf dat gespecialiseerd is in de beveiliging en governance van AI-agents. Het overnamebedrag is ongeveer 700 miljoen dollar. Zenity gaat volledig op in het F5 AI Security Platform, dat daarmee naast gebruikers en modellen ook de agents van organisaties moet besch...",
    "url": "https://www.techzine.nl/nieuws/security/584802/f5-neemt-zenity-over-om-security-ai-agents-te-versterken/"
+  },
+  {
+   "id": "c4d66a390042",
+   "titel": "Announcing the public preview of the Link to Fabric monitoring dashboard",
+   "categorie": "BI",
+   "bron": "Microsoft Power Platform Blog (Power Automate)",
+   "taal": "en",
+   "datum": "2026-12-07",
+   "samenvatting": "Business teams report that their data isn’t fresh, but IT teams need visibility into what’s happening with sync. This has been a recurring customer pain point, and better monitoring has been one of your top requests. The Link to Fabric monitoring dashboard, now in public preview, is our first ste...",
+   "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/12/07/announcing-the-public-preview-of-the-link-to-fabric-monitoring-dashboard/"
   },
   {
    "id": "b027f4afe826",
