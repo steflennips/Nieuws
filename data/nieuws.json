@@ -1,19 +1,19 @@
 {
- "bijgewerkt": "2026-12-10T19:04:00+00:00",
+ "bijgewerkt": "2026-12-11T20:18:11+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
    "status": "OK",
    "items": 20,
-   "bewaard": 11,
-   "verouderd": 8,
+   "bewaard": 12,
+   "verouderd": 7,
    "geweigerd": 0
   },
   {
    "feed": "Microsoft Fabric Blog",
    "status": "OK",
    "items": 20,
-   "bewaard": 20,
+   "bewaard": 19,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -37,8 +37,8 @@
    "feed": "Camunda Blog (procesautomatisering)",
    "status": "OK",
    "items": 50,
-   "bewaard": 11,
-   "verouderd": 13,
+   "bewaard": 12,
+   "verouderd": 12,
    "geweigerd": 4
   },
   {
@@ -53,7 +53,7 @@
    "feed": "Computable",
    "status": "OK",
    "items": 10,
-   "bewaard": 4,
+   "bewaard": 6,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -66,7 +66,7 @@
    "feed": "Techzine",
    "status": "OK",
    "items": 10,
-   "bewaard": 6,
+   "bewaard": 4,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -74,12 +74,82 @@
    "feed": "NOS Tech",
    "status": "OK",
    "items": 20,
-   "bewaard": 5,
+   "bewaard": 4,
    "verouderd": 0,
-   "geweigerd": 0
+   "geweigerd": 1
   }
  ],
  "items": [
+  {
+   "id": "fcdc8d6cfbd6",
+   "titel": "Opensource helpt overheid met privacy en uitvoering toeslagen",
+   "categorie": "Automatisering",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-11",
+   "samenvatting": "Het Innovatiebudget Digitale Overheid heeft dertien digitaliseringsprojecten een vliegende start gegeven. Twee opvallende resultaten zijn een opensourcetool voor automatische anonimisering van documenten en een flexibel rekenhart voor de uitvoering van complexe overheidsregelingen.",
+   "url": "https://www.computable.nl/2026/12/11/opensource-helpt-overheid-met-privacy-en-uitvoering-toeslagen/"
+  },
+  {
+   "id": "8c1fe0f9ade9",
+   "titel": "Ai gaat de personal computer opnieuw uitvinden",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-11",
+   "samenvatting": "Al tientallen jaren werken we op vrijwel dezelfde manier met onze desktop of laptop. We openen applicaties, zoeken bestanden, navigeren door directories en schakelen voortdurend tussen programma's. Waarom past die computer zich niet aan de gebruiker aan?",
+   "url": "https://www.computable.nl/2026/12/11/ai-gaat-de-personal-computer-opnieuw-uitvinden/"
+  },
+  {
+   "id": "88d5dd421c9a",
+   "titel": "13 Personal AI Agents Compared: Which One Works Best for You?",
+   "categorie": "AI",
+   "bron": "n8n Blog (workflow-automatisering)",
+   "taal": "en",
+   "datum": "2026-12-11",
+   "samenvatting": "Compare 13 personal AI agents by how far they act on their own, where your data lives, and how transparent they are about every step they take.",
+   "url": "https://blog.n8n.io/personal-ai-agents/"
+  },
+  {
+   "id": "816c0b8ed714",
+   "titel": "GitHub-hack in mei was groter dan gedacht: 4.300 repo’s gestolen",
+   "categorie": "Data",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-11",
+   "samenvatting": "Het cyberincident bij GitHub in mei kende een grotere impact dan eerder het geval leek. In een gedetailleerde analyse van GitHub is te lezen dat 4.300 interne repositories gekopieerd ijn. Een aanvaller stal een token van een medewerker bij het bedrijf. Hoewel het niet om repositories van eindgebr...",
+   "url": "https://www.techzine.nl/nieuws/security/584978/github-hack-in-mei-was-groter-dan-gedacht-4300-repos-gestolen/"
+  },
+  {
+   "id": "6991bcb7ec90",
+   "titel": "Kort: NCSC maant tot actie na misbruik Microsoft-lek, HP isoleert ai-agents (en meer)",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-11",
+   "samenvatting": "NCSC spoort bedrijven aan na misbruik Microsoft-lek, HP maakt schaduw-ai zichtbaar en isoleert ai-agents, Brabant House of Cyber helpt fabrikanten met productbeveiliging, Ignite Group breidt dienstverlening aan it-bedrijven uit, en Leopol.ai combineert verkeersinformatie met digitale blaastest.",
+   "url": "https://www.computable.nl/2026/12/11/kort-ncsc-maant-tot-actie-na-misbruik-microsoft-lek-hp-isoleert-ai-agents-en-meer/"
+  },
+  {
+   "id": "65333986ecc2",
+   "titel": "Drie vragen voor organisaties die een Agentic SOC willen opzetten",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-11",
+   "samenvatting": "Aanvallers gebruiken AI om kwetsbaarheden sneller op te sporen en uit te buiten. Om organisaties hiertegen te beschermen passen cybersecurityprofessionals steeds vaker AI-agents toe in de vorm van de Agentic SOC: een Security Operations Center waarin autonome AI-agents cyberdreigingen onderzoeken...",
+   "url": "https://www.techzine.nl/experts/security/584979/drie-vragen-voor-organisaties-die-een-agentic-soc-willen-opzetten/"
+  },
+  {
+   "id": "33d9bb3be8a9",
+   "titel": "The Orchestrators: Inside the Build with Shay Matasaro",
+   "categorie": "Automatisering",
+   "bron": "Camunda Blog (procesautomatisering)",
+   "taal": "en",
+   "datum": "2026-12-11",
+   "samenvatting": "Every Camundi has a before and an after with AI. Discover how Shay Matasaro's Forward Deployed Engineers use AI and ProcessOS to rebuild complex customer workflows in days, not months.",
+   "url": "https://camunda.com/blog/2026/12/the-orchestrators-inside-the-build-with-shay-matasaro/"
+  },
   {
    "id": "e7b10ae3595d",
    "titel": "De AI-agenda aan de bestuurstafel: van technologische vooruitgang naar aantoonbare bedrijfswaarde",
@@ -109,6 +179,16 @@
    "datum": "2026-12-10",
    "samenvatting": "LatentWorlds, een ai-bedrijf met hoofdvestiging in Delft, krijgt een eerste bedrijfsfinanciering van 31 miljoen dollar. Voor een zogenoemde seed-ronde (zaai-financiering) waarmee de startup zijn product en een eerste bewijs van commercieel succes opbouwt, is dat zeer veel beginkapitaal.",
    "url": "https://www.computable.nl/2026/12/10/delftse-ai-startup-latentworlds-haalt-31-miljoen-dollar-op/"
+  },
+  {
+   "id": "c58ec73f05a2",
+   "titel": "Agentic Analytics Launcher from Power BI Desktop with VS Code",
+   "categorie": "BI",
+   "bron": "Power BI Blog (Microsoft)",
+   "taal": "en",
+   "datum": "2026-12-10",
+   "samenvatting": "In August, we introduced VS Code integration for Power BI Desktop. Detecting and reloading external PBIP changes is now generally available, making it easier to bring VS Code edits back into Desktop. Now, we’re building on that experience by making Power BI’s agentic authoring capabilities easier...",
+   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Agentic-Analytics-Launcher-from-Power-BI-Desktop-with-VS-Code/ba-p/5438369"
   },
   {
    "id": "9efbf5a4bc21",
