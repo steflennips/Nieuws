@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-13T18:40:29+00:00",
+ "bijgewerkt": "2026-12-14T20:14:11+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
@@ -37,15 +37,15 @@
    "feed": "Camunda Blog (procesautomatisering)",
    "status": "OK",
    "items": 50,
-   "bewaard": 12,
-   "verouderd": 12,
+   "bewaard": 13,
+   "verouderd": 11,
    "geweigerd": 4
   },
   {
    "feed": "n8n Blog (workflow-automatisering)",
    "status": "OK",
    "items": 15,
-   "bewaard": 13,
+   "bewaard": 14,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -53,7 +53,7 @@
    "feed": "Computable",
    "status": "OK",
    "items": 10,
-   "bewaard": 6,
+   "bewaard": 3,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -80,6 +80,136 @@
   }
  ],
  "items": [
+  {
+   "id": "fbd743e64619",
+   "titel": "Introducing SCIM provisioning: n8n access that follows your identity provider",
+   "categorie": "Automatisering",
+   "bron": "n8n Blog (workflow-automatisering)",
+   "taal": "en",
+   "datum": "2026-12-14",
+   "samenvatting": "n8n Enterprise now supports SCIM 2.0 user provisioning, so n8n accounts are created, updated and deactivated from the identity provider your IT team already manages.",
+   "url": "https://blog.n8n.io/introducing-scim-provisioning-n8n-access-that-follows-your-identity-provider/"
+  },
+  {
+   "id": "f8f844f2ff76",
+   "titel": "Info Support: AI-code ontloopt vaak de volledige testronde",
+   "categorie": "Automatisering",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-14",
+   "samenvatting": "Organisaties zetten AI volop in bij softwareontwikkeling, maar de kwaliteitscontrole loopt sterk uiteen. Volgens onderzoek van Info Support kijkt 32 procent AI-code wel na, maar laat deze niet de volledige test- en automatiseringsronde doorlopen. 18 procent stelt helemaal geen specifieke eisen. H...",
+   "url": "https://www.techzine.nl/nieuws/devops/585044/info-support-ai-code-ontloopt-vaak-de-volledige-testronde/"
+  },
+  {
+   "id": "d8a006f6a3cc",
+   "titel": "Production AI Playbook: Extending AI Agent capabilities in workflows",
+   "categorie": "AI",
+   "bron": "n8n Blog (workflow-automatisering)",
+   "taal": "en",
+   "datum": "2026-12-14",
+   "samenvatting": "An agent with no tools can reason but not act. This post covers how to connect agents to the tools, APIs, models, and services in your stack, and how to stay in control as you do, with five hands-on n8n exercises.",
+   "url": "https://blog.n8n.io/production-ai-playbook-extending-ai-agent-capabilities-in-workflows/"
+  },
+  {
+   "id": "d1c4a7550249",
+   "titel": "Record voor ransomware door ai-bende",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-14",
+   "samenvatting": "Twee maanden. Zoveel tijd had n0n nodig om de actiefste ransomwaregroep ter wereld te worden. Volgens securitybedrijf Check Point Research toont die snelle opmars hoe ai het werk van cybercriminelen versnelt.",
+   "url": "https://www.computable.nl/2026/12/14/record-voor-ransomware-door-ai-bende/"
+  },
+  {
+   "id": "c174dfeac425",
+   "titel": "New channels for n8n Agents: Microsoft Teams, WhatsApp (Business Platform), and your own apps",
+   "categorie": "Automatisering",
+   "bron": "n8n Blog (workflow-automatisering)",
+   "taal": "en",
+   "datum": "2026-12-14",
+   "samenvatting": "Your n8n Agents (in preview) can now reach more of the places your colleagues and customers already are. We've added three channels: Microsoft Teams for work chat, WhatsApp for customers, and the API channel for your own apps and tools.Three new channels available for n8n Agents The",
+   "url": "https://blog.n8n.io/agent-channels/"
+  },
+  {
+   "id": "b70936df2e44",
+   "titel": "Wrap and Extend: Modernize Legacy Regulated Systems",
+   "categorie": "Automatisering",
+   "bron": "Camunda Blog (procesautomatisering)",
+   "taal": "en",
+   "datum": "2026-12-14",
+   "samenvatting": "Rip-and-replace keeps failing in regulated healthcare and life sciences. There is another way to modernize: put an orchestration layer across the systems you already run, modernize the process on top, and swap the pieces underneath on your own schedule.",
+   "url": "https://camunda.com/blog/2026/12/wrap-and-extend-legacy-systems/"
+  },
+  {
+   "id": "adacdc386456",
+   "titel": "Create a User Data Function to publish Business Events from Real-Time hub (Generally Available)",
+   "categorie": "BI",
+   "bron": "Microsoft Fabric Blog",
+   "taal": "en",
+   "datum": "2026-12-14",
+   "samenvatting": "Business events are most useful when they represent meaningful application conditions, such as a sales proposal that requires approval, an order that passes validation, or a payment that needs follow-up. With User Data Functions in Microsoft Fabric, application logic can evaluate these conditions...",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Create-a-User-Data-Function-to-publish-Business-Events-from-Real/ba-p/5410769"
+  },
+  {
+   "id": "ace38688a180",
+   "titel": "Iceberg path rewriting for OneLake shortcuts (Generally Available)",
+   "categorie": "Data",
+   "bron": "Microsoft Fabric Blog",
+   "taal": "en",
+   "datum": "2026-12-14",
+   "samenvatting": "Point Snowflake, PyIceberg, and other Iceberg readers at your existing tables through OneLake shortcuts, with no data copies and no changes to your source files. Your Iceberg tables may already live in Amazon S3, Azure Data Lake Storage, or Google Cloud Storage. You want to read them through OneL...",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Iceberg-path-rewriting-for-OneLake-shortcuts-Generally-Available/ba-p/5464414"
+  },
+  {
+   "id": "8d23e726aea1",
+   "titel": "Anthropic-CEO ziet vooralsnog geen AI-model als te gevaarlijk",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-14",
+   "samenvatting": "Dario Amodei, CEO van Anthropic, verklaarde dat het bedrijf geen AI-modellen heeft die het als te gevaarlijk of onvoorspelbaar beschouwt om uit te brengen. Anthropic blijft wel de risico’s evalueren die gepaard gaan met steeds krachtigere AI-systemen. In een rapport dat donderdag werd gepubliceer...",
+   "url": "https://www.techzine.nl/nieuws/applications/585023/anthropic-ceo-ziet-vooralsnog-geen-ai-model-als-te-gevaarlijk/"
+  },
+  {
+   "id": "668cc050c65e",
+   "titel": "OneLake and the Open Lakehouse: Celebrating progress and what's next for Apache Iceberg, Polaris, and Ossie (Incubating)",
+   "categorie": "Data",
+   "bron": "Microsoft Fabric Blog",
+   "taal": "en",
+   "datum": "2026-12-14",
+   "samenvatting": "Making open data truly open across formats, engines, catalogs, and AI. The future of data and AI is open, and the momentum behind open data technologies has never been stronger. Over the past few years, Apache Iceberg has emerged as a foundational technology for modern data platforms. What starte...",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/OneLake-and-the-Open-Lakehouse-Celebrating-progress-and-what-s/ba-p/5465560"
+  },
+  {
+   "id": "5a1eefc68bc3",
+   "titel": "GPT-6.3 Astra geeft OpenAI een zetje, maar het krijgt zelf een financiële klap",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-14",
+   "samenvatting": "Net nu GPT-6.3 Astra OpenAI weer in de schijnwerpers zet als een van de toonaangevende AI-modellen, verkeert het bedrijf dat het heeft ontwikkeld naar verluidt in ernstige financiële moeilijkheden. Het bedrijfsproduct van OpenAI bleef in november 42 procent achter op de omzetdoelstelling, wat de...",
+   "url": "https://www.techzine.nl/blogs/applications/585002/gpt-6-3-astra-geeft-openai-een-zetje-maar-het-krijgt-zelf-een-financiele-klap/"
+  },
+  {
+   "id": "181336d69d97",
+   "titel": "Van onderzoek tot distributie: als AI-agents gaan samenwerken",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-14",
+   "samenvatting": "Hoeveel onderzoeksmedicatie moet een biotechbedrijf op voorraad houden als het aantal deelnemers aan een klinische studie nog niet vaststaat? En hoe voorkomt een leverancier van medische hulpmiddelen dat zijn klanten misgrijpen, zonder zelf met grote voorraden te blijven zitten? AI kan bedrijven...",
+   "url": "https://www.techzine.nl/experts/applications/585024/van-onderzoek-tot-distributie-als-ai-agents-gaan-samenwerken/"
+  },
+  {
+   "id": "e40aa52b994f",
+   "titel": "Fabric on-demand billing and Zero-provisioned (F0) Capacity (Preview)",
+   "categorie": "BI",
+   "bron": "Microsoft Fabric Blog",
+   "taal": "en",
+   "datum": "2026-12-13",
+   "samenvatting": "Microsoft is introducing a new way to consume Fabric called on-demand billing. This includes a new F0 SKU, enabling customers to get started with zero upfront commitment, as well as a hybrid option that pairs any traditional F SKU with the flexibility of on-demand billing. In addition to the trad...",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-on-demand-billing-and-Zero-provisioned-F0-Capacity/ba-p/5377585"
+  },
   {
    "id": "fcdc8d6cfbd6",
    "titel": "Opensource helpt overheid met privacy en uitvoering toeslagen",
@@ -1069,16 +1199,6 @@
    "datum": "2026-11-30",
    "samenvatting": "Streaming data tells you what happened. A Business Event captures why it matters: a station is full, inventory needs replenishment, or a deal requires approval. With Business Events, teams can turn operational data into reusable signals that downstream consumers can use for analytics, monitoring,...",
    "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Publish-and-consume-Business-Events-with-Eventstream-Generally/ba-p/5410767"
-  },
-  {
-   "id": "e40aa52b994f",
-   "titel": "Fabric on-demand billing and Zero-provisioned (F0) Capacity (Preview)",
-   "categorie": "BI",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-11-30",
-   "samenvatting": "Microsoft is introducing a new way to consume Fabric called on-demand billing. This includes a new F0 SKU, enabling customers to get started with zero upfront commitment, as well as a hybrid option that pairs any traditional F SKU with the flexibility of on-demand billing. In addition to the trad...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-on-demand-billing-and-Zero-provisioned-F0-Capacity/ba-p/5377585"
   },
   {
    "id": "cf5be9bf0980",
@@ -4639,126 +4759,6 @@
    "datum": "2026-10-15",
    "samenvatting": "SolarWinds introduceert Avior, doelgerichte AI voor IT-operations. Teams leggen een gewenst resultaat vast, waarna rolgebaseerde agents onderzoek doen, acties voorstellen of uitvoeren en het effect meten. AI-assistenten beantwoorden doorgaans vragen binnen een product. Avior begint juist bij het...",
    "url": "https://www.techzine.nl/nieuws/applications/582816/solarwinds-avior-laat-ai-agents-zelfstandig-it-doelen-nastreven/"
-  },
-  {
-   "id": "e07385242f8f",
-   "titel": "Trellix brengt agentic SOC-AI naar on-premises en air-gapped",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-14",
-   "samenvatting": "Trellix lanceert Wise for Private Cloud, een AI-core voor het agentic SOC die volledig binnen de eigen omgeving van een bedrijf draait. Data gaat niet naar publieke LLM’s, het prijsmodel is niet token-based en elke AI-beslissing is te auditen. Volgens de securityleverancier is Trellix Wise for Pr...",
-   "url": "https://www.techzine.nl/nieuws/security/582781/trellix-brengt-agentic-soc-ai-naar-on-premises-en-air-gapped/"
-  },
-  {
-   "id": "dc90af0ba170",
-   "titel": "Apple Minions verandert ongebruikte Macs in een AI-cloud",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-14",
-   "samenvatting": "Apple ontwikkelde een systeem dat ongebruikte GPU-capaciteit op Macs beschikbaar maakt voor AI-toepassingen. Apple noemt de technologie Minions. Het systeem verdeelt rekenopdrachten over meerdere apparaten die zijn uitgerust met Apple’s eigen chips. Door gebruik te maken van Minions kunnen bedrij...",
-   "url": "https://www.techzine.nl/nieuws/infrastructure/582776/apple-minions-verandert-ongebruikte-macs-in-een-ai-cloud/"
-  },
-  {
-   "id": "cd2011090264",
-   "titel": "De meningen zijn verdeeld over Gemini 4 Argon",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-14",
-   "samenvatting": "Na aangekondigd te zijn op 30 september is Gemini 4 Argon nu breed beschikbaar. Het nieuwe model brengt Google weer in de conversatie rondom de allerbeste AI-modellen. In tegenstelling tot eind vorig jaar is het landschap complex en zijn de meningen verdeeld over de nieuwe uitdager van Anthropic...",
-   "url": "https://www.techzine.nl/nieuws/applications/582766/de-meningen-zijn-verdeeld-over-gemini-4-argon/"
-  },
-  {
-   "id": "cb4462576dc4",
-   "titel": "De regie over autonome AI-agents: van uitdaging naar controle",
-   "categorie": "AI",
-   "bron": "Emerce",
-   "taal": "nl",
-   "datum": "2026-10-14",
-   "samenvatting": "In deze uitzending wordt de werkelijkheid van agentic orchestration besproken. Er wordt ontleed hoe je voorkomt dat een leger aan […]",
-   "url": "https://www.emerce.nl/videos/regie-autonome-aiagents-uitdaging-controle"
-  },
-  {
-   "id": "c0ce82e297b0",
-   "titel": "Workspace-level private link for SQL database in Microsoft Fabric (Preview)",
-   "categorie": "Data",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-10-14",
-   "samenvatting": "Secure SQL database connectivity at the workspace level",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Workspace-level-private-link-for-SQL-database-in-Microsoft/ba-p/5323519"
-  },
-  {
-   "id": "a96412352330",
-   "titel": "Spoelstra Spreekt: Hamsteren",
-   "categorie": "Automatisering",
-   "bron": "Computable",
-   "taal": "nl",
-   "datum": "2026-10-14",
-   "samenvatting": "Bij elk automatiseringstraject heb je altijd wel één oude zure medewerker zitten die iedereen gaat waarschuwen voor de gevaren van het nieuwe systeem. Meestal heet hij Harry of Nico.",
-   "url": "https://www.computable.nl/2026/10/14/spoelstra-spreekt-hamsteren/"
-  },
-  {
-   "id": "6e72f186d829",
-   "titel": "Kort: Bedrijven lanceren alternatief voor digitale identiteit, ai-agenten ontwikkelen eigen taal (en meer)",
-   "categorie": "AI",
-   "bron": "Computable",
-   "taal": "nl",
-   "datum": "2026-10-14",
-   "samenvatting": "ABN Amro en KPN willen overheid voor zijn met digitale identiteitsapp, ai-agenten ontwikkelen zelf begrippen om sensordata uit te wisselen en Berenschot automatiseert vierduizend inhuuraanvragen.",
-   "url": "https://www.computable.nl/2026/10/14/kort-bedrijven-lanceren-alternatief-voor-digitale-identiteit-ai-agenten-ontwikkelen-eigen-taal-en-meer/"
-  },
-  {
-   "id": "638fbf6acafb",
-   "titel": "Nederlands MKB ziet AI als productiemiddel, geen groeimotor",
-   "categorie": "AI",
-   "bron": "Emerce",
-   "taal": "nl",
-   "datum": "2026-10-14",
-   "samenvatting": "Marketeers in het Nederlandse MKB gebruiken AI vooral als versneller van het maakwerk, niet als vehikel voor algemene groeiversnelling van de organisatie.",
-   "url": "https://www.emerce.nl/nieuws/nederlands-mkb-ziet-ai-productiemiddel-geen-groeimotor"
-  },
-  {
-   "id": "4a4e394e9402",
-   "titel": "Agentic commerce: hoe ver geef je de klant uit handen?",
-   "categorie": "AI",
-   "bron": "Emerce",
-   "taal": "nl",
-   "datum": "2026-10-14",
-   "samenvatting": "Als consumenten straks via AI zoeken en bestellen, moet je als merk aanwezig zijn waar de klant zich bevindt. Maar […]",
-   "url": "https://www.emerce.nl/videos/agentic-commerce-hoe-ver-geef-klant-uit-handen"
-  },
-  {
-   "id": "3ce246d2cfaf",
-   "titel": "Kennissessie ChatGPT Ads",
-   "categorie": "AI",
-   "bron": "Emerce",
-   "taal": "nl",
-   "datum": "2026-10-14",
-   "samenvatting": "ChatGPT toont sinds eind augustus advertenties aan Nederlandse gebruikers. Sinds begin september kunnen merken via de Ads Manager zelf campagnes opzetten. OpenAI heeft de ambitie uitgesproken om er op termijn 100 miljard dollar per jaar mee om te zetten.",
-   "url": "https://www.emerce.nl/videos/kennissessie-chatgpt-ads"
-  },
-  {
-   "id": "312ebaff0258",
-   "titel": "Opname-apparaatje ontdekt in vergaderzaal OpenAI, medewerker opgepakt",
-   "categorie": "AI",
-   "bron": "NOS Tech",
-   "taal": "nl",
-   "datum": "2026-10-14",
-   "samenvatting": "AI-ontwikkelaar OpenAI heeft opname-apparatuur ontdekt in een van de eigen kantoren. Het Amerikaanse bedrijf spreekt van een \"geavanceerd opname-apparaat\". Het was geplaatst in een vergaderzaal in San Francisco waar vaak bedrijfsgevoelige informatie wordt besproken. OpenAI deed de ontdekking eind...",
-   "url": "https://nos.nl/l/2634884"
-  },
-  {
-   "id": "2b2167d55b56",
-   "titel": "Duitsers willen geen door AI geschreven boeken",
-   "categorie": "AI",
-   "bron": "Emerce",
-   "taal": "nl",
-   "datum": "2026-10-14",
-   "samenvatting": "Duitsers staan terughoudend tegenover het gebruik van kunstmatige intelligentie bij het schrijven van boeken. Voor het vertalen van boeken zien zij daarentegen wel een duidelijke rol voor AI.",
-   "url": "https://www.emerce.nl/nieuws/duitsers-willen-geen-door-ai-geschreven-boeken"
   }
  ]
 }
