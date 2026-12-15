@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-14T20:14:11+00:00",
+ "bijgewerkt": "2026-12-15T23:56:48+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
@@ -13,9 +13,9 @@
    "feed": "Microsoft Fabric Blog",
    "status": "OK",
    "items": 20,
-   "bewaard": 19,
+   "bewaard": 17,
    "verouderd": 0,
-   "geweigerd": 0
+   "geweigerd": 1
   },
   {
    "feed": "SQLBI",
@@ -45,7 +45,7 @@
    "feed": "n8n Blog (workflow-automatisering)",
    "status": "OK",
    "items": 15,
-   "bewaard": 14,
+   "bewaard": 13,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -53,7 +53,7 @@
    "feed": "Computable",
    "status": "OK",
    "items": 10,
-   "bewaard": 3,
+   "bewaard": 0,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -80,6 +80,96 @@
   }
  ],
  "items": [
+  {
+   "id": "ed66d2fa0950",
+   "titel": "One semantic model, four ways to ask: Bringing governed Power BI data to AI",
+   "categorie": "BI",
+   "bron": "Microsoft Fabric Blog",
+   "taal": "en",
+   "datum": "2026-12-15",
+   "samenvatting": "The Power BI semantic model has long been the heart of modern analytics. As natural-language querying becomes a practical way for people to explore data, that model has another role: providing business context to AI. Figure: A governed Power BI semantic model supports four conversational experien...",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/One-semantic-model-four-ways-to-ask-Bringing-governed-Power-BI/ba-p/5425752"
+  },
+  {
+   "id": "bc0d9ff95649",
+   "titel": "Bring your catalog, not your data: How we designed Catalog Federation in Microsoft OneLake (Generally Available)",
+   "categorie": "Data",
+   "bron": "Microsoft Fabric Blog",
+   "taal": "en",
+   "datum": "2026-12-15",
+   "samenvatting": "Most organizations don't have one data estate. They have several. Tables live in AWS Glue, Google Cloud Storage and Azure Data Lake Storage, and each estate is governed by a different catalog - Dremio Catalog, AWS Glue Data Catalog, Google Lakehouse Runtime Catalog, or one of the many catalogs bu...",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bring-your-catalog-not-your-data-How-we-designed-Catalog/ba-p/5464636"
+  },
+  {
+   "id": "95f248f2ee79",
+   "titel": "Power BI December 2026 Feature Summary",
+   "categorie": "BI",
+   "bron": "Power BI Blog (Microsoft)",
+   "taal": "en",
+   "datum": "2026-12-15",
+   "samenvatting": "Welcome to the December 2026 Power BI Feature Summary! As we close out the year, we’re bringing you another packed month of updates designed to make it easier to build, customize, manage, and deliver insights with Power BI. This month, you’ll find a wide range of reporting enhancements, including...",
+   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-December-2026-Feature-Summary/ba-p/5452242"
+  },
+  {
+   "id": "8ee1a94ef044",
+   "titel": "Power BI September 2026 Feature Summary",
+   "categorie": "BI",
+   "bron": "Power BI Blog (Microsoft)",
+   "taal": "en",
+   "datum": "2026-12-15",
+   "samenvatting": "As the Power BI, Microsoft Fabric, data, and analytics community gathers in Barcelona for the European Microsoft Fabric + SQL Community Conference, this month is packed with news. From new Copilot and AI experiences to reporting, modeling, data connectivity, developer enhancements, and mobile upd...",
+   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-September-2026-Feature-Summary/ba-p/5325831"
+  },
+  {
+   "id": "8ecbff69657e",
+   "titel": "Nvidia stopt ook leveringen van toegestane AI-chips aan China",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-15",
+   "samenvatting": "Nvidia stopt leveringen van diverse AI-chips aan China. De chipfabrikant gaat daarmee verder dan de Amerikaanse exportbeperkingen vereisen. Dit meldt Reuters op basis van meerdere bronnen. De stap markeert een grote koerswijziging voor de chipfabrikant, die er tot nu toe alles aan deed om de verk...",
+   "url": "https://www.techzine.nl/nieuws/privacy-compliance/585071/nvidia-stopt-ook-leveringen-van-toegestane-ai-chips-aan-china/"
+  },
+  {
+   "id": "7d71e11c4c5e",
+   "titel": "AI stuwt cloudomzet Oracle, maar schuldenlast blijft hoog",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-15",
+   "samenvatting": "Oracle rapporteert dat de kwartaalomzet uit cloudinfrastructuur met 146% steeg. De groei werd gedreven door de vraag naar rekenkracht voor AI. Dit is een positief signaal voor beleggers die zich zorgen maken over de grote datacenters die Oracle bouwt voor OpenAI en andere klanten. Oracle wist maa...",
+   "url": "https://www.techzine.nl/nieuws/infrastructure/585069/ai-stuwt-cloudomzet-oracle-maar-schuldenlast-blijft-hoog/"
+  },
+  {
+   "id": "66b27e41c80d",
+   "titel": "Mendix wordt headless: gewenste codeertools gebruiken zonder Studio Pro",
+   "categorie": "Automatisering",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-15",
+   "samenvatting": "Siemens lanceert headless development voor Mendix. Ontwikkelaars kunnen daarmee Mendix-applicaties bouwen en aanpassen met hun favoriete AI coding agents, zonder de visuele omgeving Studio Pro te openen. De governance van het platform blijft van kracht. Met de nieuwe Mendix CLI is Studio Pro niet...",
+   "url": "https://www.techzine.nl/nieuws/devops/584989/mendix-wordt-headless-gewenste-codeertools-gebruiken-zonder-studio-pro/"
+  },
+  {
+   "id": "5942ad4c4db8",
+   "titel": "Build apps from your semantic models with Power BI Desktop for Apps (Preview)",
+   "categorie": "BI",
+   "bron": "Power BI Blog (Microsoft)",
+   "taal": "en",
+   "datum": "2026-12-15",
+   "samenvatting": "In Power BI's next chapter, we shared a direction for creating purpose-built experiences grounded in trusted semantic models. Power BI Desktop for Apps brings that idea into an app-building experience: describe what you need, build a Fabric app using an existing Power BI semantic model, and refin...",
+   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Build-apps-from-your-semantic-models-with-Power-BI-Desktop-for/ba-p/5464415"
+  },
+  {
+   "id": "5825e7d01dbc",
+   "titel": "Nieuw afrekenmodel voor Oracle Fusion-applicaties",
+   "categorie": "Data",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-15",
+   "samenvatting": "Oracle introduceert Oracle Cloud Universal Credits als inkoopmodel voor vrijwel het hele cloud- en AI-portfolio. Naast OCI vallen nu ook Oracle AI Database, Fusion Cloud en de industrie-applicaties onder één contract met vooraf vastgelegde prijzen. Wie bij Oracle inkoopt, krijgt daar meestal meer...",
+   "url": "https://www.techzine.nl/nieuws/applications/585090/nieuw-afrekenmodel-voor-oracle-fusion-applicaties/"
+  },
   {
    "id": "fbd743e64619",
    "titel": "Introducing SCIM provisioning: n8n access that follows your identity provider",
@@ -109,6 +199,16 @@
    "datum": "2026-12-14",
    "samenvatting": "An agent with no tools can reason but not act. This post covers how to connect agents to the tools, APIs, models, and services in your stack, and how to stay in control as you do, with five hands-on n8n exercises.",
    "url": "https://blog.n8n.io/production-ai-playbook-extending-ai-agent-capabilities-in-workflows/"
+  },
+  {
+   "id": "d3cd681acd48",
+   "titel": "Anthropic-topman Amodei: collega's als Huang en Zuckerberg zien risico's AI niet",
+   "categorie": "AI",
+   "bron": "NOS Tech",
+   "taal": "nl",
+   "datum": "2026-12-14",
+   "samenvatting": "Anthropic-topman Dario Amodei is in het Amerikaanse actualiteitenprogramma 60 Minutes uitgebreid ingegaan op de gevaren van AI. Anthropic is de aanbieder van de taalmodellen van Claude. Amodei staat bekend als iemand die zich geregeld uitlaat over de risico's die de opmars van AI met zich meebren...",
+   "url": "https://nos.nl/l/2643870"
   },
   {
    "id": "d1c4a7550249",
@@ -4619,146 +4719,6 @@
    "datum": "2026-10-16",
    "samenvatting": "Ontwikkelaar Theo Browne gebruikte AI-agents om de TypeScript-compiler van Microsoft te herschrijven in Rust. Het resultaat zou twee keer zo snel werken als de officiële versie van Microsoft. Die is op Go gebaseerd. De implementatie biedt bovendien nagenoeg volledige compatibiliteit met bestaande...",
    "url": "https://www.techzine.nl/nieuws/devops/582847/ai-agents-zetten-typescript-compiler-om-naar-rust-voor-24-000-dollar/"
-  },
-  {
-   "id": "d53ad275256e",
-   "titel": "EDAY: de toekomst van media inkoop",
-   "categorie": "Automatisering",
-   "bron": "Emerce",
-   "taal": "nl",
-   "datum": "2026-10-15",
-   "samenvatting": "De inkoop van digitale campagnes verandert snel: adverteerders zoeken flexibiliteit, snelheid en controle, passend bij hun eigen werkwijze. Met het nieuwe platform Serve speelt Mediahuis hierop in door directe inkoop, programmatic opties (PMP/PG) en integratie via API en MCP mogelijk te maken. Sa...",
-   "url": "https://www.emerce.nl/nieuws/eday-toekomst-media-inkoop"
-  },
-  {
-   "id": "c3d989d7d52d",
-   "titel": "Databricks ADBC connector for Power BI and Microsoft Fabric (Generally Available)",
-   "categorie": "BI",
-   "bron": "Power BI Blog (Microsoft)",
-   "taal": "en",
-   "datum": "2026-10-15",
-   "samenvatting": "This release is part of the broader ODBC-to-ADBC transition for Power Query connectors described in the Transition from ODBC to ADBC drivers in Power BI and Microsoft Fabric documentation. What’s new Existing connections in your semantic models, dataflows, and paginated reports continue to work u...",
-   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Databricks-ADBC-connector-for-Power-BI-and-Microsoft-Fabric/ba-p/5369591"
-  },
-  {
-   "id": "a89e162003af",
-   "titel": "Onderzoek invloed AI op digital agencies: tarieven onder druk, eigen data als troef",
-   "categorie": "AI",
-   "bron": "Emerce",
-   "taal": "nl",
-   "datum": "2026-10-15",
-   "samenvatting": "De grote reclameholdings bouwen hun verdienmodel om onder druk van AI. WPP verwacht al eventjes dat de tarieven dalen en Monks wil eind 2026 al een kwart van de omzet uit abonnementen halen. Dit en meer blijkt uit een nieuw onderzoek dat Emerce vandaag publiceert.",
-   "url": "https://www.emerce.nl/nieuws/onderzoek-invloed-ai-agencies-2027"
-  },
-  {
-   "id": "9ed5f2a209f6",
-   "titel": "Cohere wil AI-securitystartup AISLE overnemen",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-15",
-   "samenvatting": "Cohere heeft een overeenkomst gesloten om AISLE over te nemen. Die startup bouwt autonome AI-systemen die onbekende kwetsbaarheden in kritieke software opsporen en helpen dichten. Met de deal wil Cohere security een vaste plek geven in zijn soevereine AI-platform. Cohere maakte de voorgenomen ove...",
-   "url": "https://www.techzine.nl/nieuws/security/582822/cohere-wil-ai-securitystartup-aisle-overnemen/"
-  },
-  {
-   "id": "8ee1a94ef044",
-   "titel": "Power BI September 2026 Feature Summary",
-   "categorie": "BI",
-   "bron": "Power BI Blog (Microsoft)",
-   "taal": "en",
-   "datum": "2026-10-15",
-   "samenvatting": "As the Power BI, Microsoft Fabric, data, and analytics community gathers in Barcelona for the European Microsoft Fabric + SQL Community Conference, this month is packed with news. From new Copilot and AI experiences to reporting, modeling, data connectivity, developer enhancements, and mobile upd...",
-   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-September-2026-Feature-Summary/ba-p/5325831"
-  },
-  {
-   "id": "7fcc8206c7e8",
-   "titel": "ServiceNow geeft AI-agents een paspoort voor runtime-controle",
-   "categorie": "Automatisering",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-15",
-   "samenvatting": "ServiceNow introduceert AI Passport, een cryptografisch ondertekende credential die tijdens runtime bepaalt wat AI-agents en MCP-servers mogen doen. Nvidia is design- en launchpartner. Daarnaast komt ServiceNow met shadow AI-detectie, AI-kostenbeheer en een Operational Resilience-oplossing voor b...",
-   "url": "https://www.techzine.nl/nieuws/applications/582827/servicenow-geeft-ai-agents-een-paspoort-voor-runtime-controle/"
-  },
-  {
-   "id": "7b0e7f9eb890",
-   "titel": "ChatGPT Ads zijn nog geen bewezen succes. Maar wie na één week al concludeert, bewijst vooral iets anders.",
-   "categorie": "AI",
-   "bron": "Emerce",
-   "taal": "nl",
-   "datum": "2026-10-15",
-   "samenvatting": "Het te snel trekken van conclusies over ChatGPT Ads op basis van een kortstondige test met een klein budget geef een misleidend beeld. Omdat ChatGPT zich in een unieke fase van de klantreis bevindt, vereist het kanaal een doordacht testprogramma. Aan de hand van zeven concrete hypotheses, van de...",
-   "url": "https://www.emerce.nl/achtergrond/chatgpt-ads-nog-geen-bewezen-succes-wie-na-n-week-al-concludeert-bewijst-vooral-iets-anders"
-  },
-  {
-   "id": "7692afe522ee",
-   "titel": "Fabric Policies: Granular governance at scale (Preview)",
-   "categorie": "BI",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-10-15",
-   "samenvatting": "As Microsoft Fabric grows across teams, workspaces, and capacities, governance becomes harder to manage with broad tenant-wide switches alone because governance models are not one-size-fits-all. Fabric Policies provide granular controls that can fit your governance model by defining what actions...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-Policies-Granular-governance-at-scale-Preview/ba-p/5368144"
-  },
-  {
-   "id": "55dcf1697838",
-   "titel": "Power BI October 2026 Feature Summary",
-   "categorie": "BI",
-   "bron": "Power BI Blog (Microsoft)",
-   "taal": "en",
-   "datum": "2026-10-15",
-   "samenvatting": "Last month, we shared a packed September update alongside the European Microsoft Fabric + SQL Community Conference. Even so, the Power BI team has continued delivering new capabilities, and we didn't want to wait another month to share them. This update includes enhancements across Copilot and AI...",
-   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-October-2026-Feature-Summary/ba-p/5374650"
-  },
-  {
-   "id": "517a4750abce",
-   "titel": "Emerce Rapport De Impact van AI op Digital Agencies (richting 2027)",
-   "categorie": "AI",
-   "bron": "Emerce",
-   "taal": "nl",
-   "datum": "2026-10-15",
-   "samenvatting": "Voor het derde jaar op rij heeft Emerce onderzocht welke impact AI heeft op digital agencies en hoe zij daarop […]",
-   "url": "https://www.emerce.nl/knowledgebase/emerce-rapport-impact-ai-digital-agencies-2027"
-  },
-  {
-   "id": "29d288b88a10",
-   "titel": "SAS Viya-analytics nu mogelijk op Europese STACKIT-cloud",
-   "categorie": "Data",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-15",
-   "samenvatting": "SAS biedt zijn data- en AI-platform Viya vanaf nu aan op STACKIT, de soevereine cloud van Schwarz Digits. Het aanbod is samen met partner CBTW ontwikkeld en richt zich op middelgrote Europese bedrijven die hun data binnen Europa willen houden. De infrastructuur wordt volledig in Europa gehost en...",
-   "url": "https://www.techzine.nl/nieuws/analytics/582819/sas-viya-analytics-nu-mogelijk-op-europese-stackit-cloud/"
-  },
-  {
-   "id": "19b3a302b138",
-   "titel": "200 banen weg bij TomTom",
-   "categorie": "Automatisering",
-   "bron": "Emerce",
-   "taal": "nl",
-   "datum": "2026-10-15",
-   "samenvatting": "TomTom kondigt organisatorische veranderingen aan die bedoeld zijn om TomTom doelgerichter, sneller en schaalbaarder te maken. Het bedrijf is opnieuw ingedeeld in drie divisies: Automated Driving (geautomatiseerd rijden), Location Intelligence (locatie-intelligentie) en Navigation (navigatie).",
-   "url": "https://www.emerce.nl/nieuws/200-banen-weg-tomtom"
-  },
-  {
-   "id": "0ef0da0ea642",
-   "titel": "Figma introduceert workflows voor nieuwe ontwikkelmethodes",
-   "categorie": "Automatisering",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-15",
-   "samenvatting": "Figma heeft op Config 2026 code layers in open beta uitgebracht. Daarnaast komt het met Specs, een nieuwe plek voor Markdown-context, en brengt het Payload CMS naar Figma Make. De Figma-agent is nu algemeen beschikbaar en er komen twintig nieuwe MCP-integraties bij. Figma kondigt de nieuwe functi...",
-   "url": "https://www.techzine.nl/nieuws/devops/582809/figma-introduceert-workflows-voor-nieuwe-ontwikkelmethodes/"
-  },
-  {
-   "id": "0cfaea06e12d",
-   "titel": "SolarWinds Avior laat AI-agents zelfstandig IT-doelen nastreven",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-15",
-   "samenvatting": "SolarWinds introduceert Avior, doelgerichte AI voor IT-operations. Teams leggen een gewenst resultaat vast, waarna rolgebaseerde agents onderzoek doen, acties voorstellen of uitvoeren en het effect meten. AI-assistenten beantwoorden doorgaans vragen binnen een product. Avior begint juist bij het...",
-   "url": "https://www.techzine.nl/nieuws/applications/582816/solarwinds-avior-laat-ai-agents-zelfstandig-it-doelen-nastreven/"
   }
  ]
 }
