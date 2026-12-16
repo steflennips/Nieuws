@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-15T23:56:48+00:00",
+ "bijgewerkt": "2026-12-16T14:58:20+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
@@ -29,7 +29,7 @@
    "feed": "Microsoft Power Platform Blog (Power Automate)",
    "status": "OK",
    "items": 10,
-   "bewaard": 5,
+   "bewaard": 6,
    "verouderd": 0,
    "geweigerd": 1
   },
@@ -53,7 +53,7 @@
    "feed": "Computable",
    "status": "OK",
    "items": 10,
-   "bewaard": 0,
+   "bewaard": 1,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -80,6 +80,66 @@
   }
  ],
  "items": [
+  {
+   "id": "b97af2bd87c6",
+   "titel": "Nvidia lanceert Nemotron 3.5 Decision voor snelle agentkeuzes",
+   "categorie": "BI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-16",
+   "samenvatting": "Nvidia brengt Nemotron 3.5 Decision uit, een open model met 8 miljard parameters. Het model kiest uit vooraf bepaalde opties en schrijft daarvoor geen tekst. Het is bedoeld voor de vele kleine beslissingen die AI-agents nemen, zoals toolkeuze, securitycontroles en routering. Een AI-agent neemt bi...",
+   "url": "https://www.techzine.nl/nieuws/analytics/585122/nvidia-lanceert-nemotron-3-5-decision-voor-snelle-agentkeuzes/"
+  },
+  {
+   "id": "95a6dd0ae656",
+   "titel": "De toekomst van AI-infrastructuur in België en Nederland",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-16",
+   "samenvatting": "De voorbije maanden heb ik, in mijn nieuwe rol als Vice President Secure Power bij Schneider Electric, uitgebreid de tijd genomen om in gesprek te gaan met klanten, partners en sectororganisaties. Eén overtuiging is daarbij alleen maar sterker geworden: de toekomst van onze datacenterindustrie bo...",
+   "url": "https://www.techzine.nl/experts/infrastructure/585127/de-toekomst-van-ai-infrastructuur-in-belgie-en-nederland/"
+  },
+  {
+   "id": "8f65d438898d",
+   "titel": "STMicroelectronics verwerft lasertechnologie voor AI-datacenters",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-16",
+   "samenvatting": "STMicroelectronics neemt de lasertechnologie en productiecapaciteit van het Franse Almae Technologies over. Ook kondigt het de lancering aan van ST Lumiere. Dit is een halfgeleidertechnologieplatform voor optische interconnecties in de cloud. De lancering van ST Lumiere is mogelijk gemaakt door e...",
+   "url": "https://www.techzine.nl/nieuws/infrastructure/585111/stmicroelectronics-verwerft-lasertechnologie-voor-ai-datacenters/"
+  },
+  {
+   "id": "4a60ebfd5661",
+   "titel": "Europeanen bereid AI-prestaties op te offeren voor nationale controle",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-16",
+   "samenvatting": "De meeste inwoners van vijf onderzochte Europese landen geven de voorkeur aan AI die onder nationale controle staat, zelfs als die technologisch minder geavanceerd is. Tegelijkertijd is het vertrouwen in de eigen overheid om AI op verantwoorde wijze te ontwikkelen gering. Dit blijkt uit een onder...",
+   "url": "https://www.techzine.nl/nieuws/privacy-compliance/585117/europeanen-bereid-ai-prestaties-op-te-offeren-voor-nationale-controle/"
+  },
+  {
+   "id": "2fc2d942f7b0",
+   "titel": "n8n Assistant for Enterprise: more builders, same governance",
+   "categorie": "Automatisering",
+   "bron": "n8n Blog (workflow-automatisering)",
+   "taal": "en",
+   "datum": "2026-12-16",
+   "samenvatting": "n8n Assistant builds, runs and fixes n8n workflows from plain language. Now in public beta for self-hosted Enterprise and Business, with admin controls.",
+   "url": "https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/"
+  },
+  {
+   "id": "0f65be7cef59",
+   "titel": "Nederlands ai-veiligheidsinstituut broodnodig",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-16",
+   "samenvatting": "Nederland moet een eigen 'AI Impact & Safety Institute' (NL-Aisi) oprichten om beter voorbereid te zijn op de kansen en risico's van kunstmatige intelligentie. Het beste is om klein te beginnen met een wendbaar onderzoekslab dat zich richt op de impact van ai op nationale veiligheid en maatschappij.",
+   "url": "https://www.computable.nl/2026/12/16/nederlands-ai-veiligheidsinstituut-broodnodig/"
+  },
   {
    "id": "ed66d2fa0950",
    "titel": "One semantic model, four ways to ask: Bringing governed Power BI data to AI",
@@ -199,6 +259,16 @@
    "datum": "2026-12-14",
    "samenvatting": "An agent with no tools can reason but not act. This post covers how to connect agents to the tools, APIs, models, and services in your stack, and how to stay in control as you do, with five hands-on n8n exercises.",
    "url": "https://blog.n8n.io/production-ai-playbook-extending-ai-agent-capabilities-in-workflows/"
+  },
+  {
+   "id": "d4a92cfcb155",
+   "titel": "Use Application Insights for Monitoring Power Pages Server Activity (Preview)",
+   "categorie": "Automatisering",
+   "bron": "Microsoft Power Platform Blog (Power Automate)",
+   "taal": "en",
+   "datum": "2026-12-14",
+   "samenvatting": "When a website experiences errors or slow performance, administrators and developers need visibility into server-side activity to quickly identify issues, understand their root causes, and improve site reliability. We’re introducing Application Insights integration for Power Pages in preview. The...",
+   "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/use-application-insights-for-monitoring-power-pages-server-activity-preview/"
   },
   {
    "id": "d3cd681acd48",
@@ -4579,146 +4649,6 @@
    "datum": "2026-10-19",
    "samenvatting": "Your agent handled several hundred cases, then the model changed and the prompt was edited twice. Can you tell whether it got better or worse?",
    "url": "https://camunda.com/blog/2026/10/is-your-ai-agent-still-working/"
-  },
-  {
-   "id": "fc07a227fa71",
-   "titel": "G7 test weerbaarheid van financiële sector tegen AI-cyberattacks",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-16",
-   "samenvatting": "De G7-landen bereiden cyberbeveiligingsoefeningen voor om te beoordelen hoe financiële instellingen en toezichthouders reageren op aanvallen waarbij AI wordt gebruikt. Het voornemen toont volgens Reuters de groeiende bezorgdheid aan over het feit dat kunstmatige intelligentie het moeilijker zou k...",
-   "url": "https://www.techzine.nl/nieuws/security/582842/g7-test-weerbaarheid-van-financiele-sector-tegen-ai-cyberattacks/"
-  },
-  {
-   "id": "e29cd9e1331d",
-   "titel": "Booking komt met AI-reisassistent",
-   "categorie": "AI",
-   "bron": "Emerce",
-   "taal": "nl",
-   "datum": "2026-10-16",
-   "samenvatting": "Booking.com richt AI-start-up Vayo op om zich te specialiseren in het domein van de AI-reisassistenten.",
-   "url": "https://www.emerce.nl/nieuws/bookingcom-komt-aireisassistent"
-  },
-  {
-   "id": "d5ae2a297190",
-   "titel": "Meeste Google-zoekopdrachten naar merken tonen AI Overviews",
-   "categorie": "AI",
-   "bron": "Emerce",
-   "taal": "nl",
-   "datum": "2026-10-16",
-   "samenvatting": "Praktisch alle zoekopdrachten bij Google naar een bedrijfsnaam of merk geven als eerste resultaat een AI-overview. Pas daarna en daaronder volgt het overzicht met blauwe, klikbare hyperlinks naar de betreffende bedrijven.",
-   "url": "https://www.emerce.nl/nieuws/meeste-googlezoekopdrachten-merken-tonen-ai-overviews"
-  },
-  {
-   "id": "d05bbbb9d2ab",
-   "titel": "Kort: Mollie reserveert 50 miljoen voor ai-platform met agents, Japan investeert fors in chipproductie VS (en meer)",
-   "categorie": "AI",
-   "bron": "Computable",
-   "taal": "nl",
-   "datum": "2026-10-16",
-   "samenvatting": "Mollie trekt vijftig miljoen euro uit voor ai-agents in financiële dienstverlening, Japan pompt 21 miljard dollar in chipfabrieken op Amerikaanse bodem, Odin Groep versterkt Belgische positie met overname AppSys, en oud-AIVD-technoloog gaat strategie en innovatie leiden bij Dictu.",
-   "url": "https://www.computable.nl/2026/10/16/kort-mollie-reserveert-50-miljoen-voor-ai-platform-met-agents-japan-investeert-fors-in-chipproductie-vs-en-meer/"
-  },
-  {
-   "id": "ca1b6d732abc",
-   "titel": "12 best enterprise workflow automation platforms",
-   "categorie": "Automatisering",
-   "bron": "n8n Blog (workflow-automatisering)",
-   "taal": "en",
-   "datum": "2026-10-16",
-   "samenvatting": "Compare the top enterprise workflow automation platforms for technical teams. See how each tool handles control, scale, and AI workflows.",
-   "url": "https://blog.n8n.io/enterprise-workflow-automation/"
-  },
-  {
-   "id": "bb31346f0e47",
-   "titel": "AI-soevereiniteit draait om controle, niet alleen om locatie",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-16",
-   "samenvatting": "Het debat over soevereine AI spelt zich af in een context waarin datasoevereiniteit, regelgeving en cloudtransformatie hoog op de agenda staan. Toch beginnen gesprekken over soevereine AI vaak nog met één vraag: waar bevinden de data zich? Als data binnen een bepaalde landsgrens of cloudregio bli...",
-   "url": "https://www.techzine.nl/experts/infrastructure/582858/ai-soevereiniteit-draait-om-controle-niet-alleen-om-locatie/"
-  },
-  {
-   "id": "a2abe771afaa",
-   "titel": "[Column] Claude, ChatGPT en Gemini: zo verdelen we het werk",
-   "categorie": "AI",
-   "bron": "Emerce",
-   "taal": "nl",
-   "datum": "2026-10-16",
-   "samenvatting": "co-Founded by AI bespaart kosten en verhoogt efficiëntie door AI-modellen (Claude, ChatGPT, Gemini) slim in te zetten op basis van taakzwaarte, kosten en het afbreukrisico. Lichte taken gaan naar goedkope modellen, terwijl zwaardere modellen gereserveerd blijven voor strategie en complexe product...",
-   "url": "https://www.emerce.nl/opinie/column-claude-chatgpt-gemini-verdelen-werk"
-  },
-  {
-   "id": "887a3867ebfe",
-   "titel": "Perplexity maakt SPACE open-source: sandbox voor AI-agents",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-16",
-   "samenvatting": "Perplexity maakt SPACE open-source. Dat is het sandboxplatform waarop Computer sinds juli draait. Developers krijgen zo een in productie geteste basis om AI-agents in afgeschermde omgevingen code te laten uitvoeren. Daar horen isolatie, herstel en controle over credentials en netwerktoegang bij....",
-   "url": "https://www.techzine.nl/nieuws/devops/582856/perplexity-maakt-space-open-source-sandbox-voor-ai-agents/"
-  },
-  {
-   "id": "69232c7fb0ea",
-   "titel": "Meta draait AI-model met 816 miljard parameters op twee Macs",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-16",
-   "samenvatting": "Meta presenteert Muse Spark Open. Dit is een AI-model met 816 miljard parameters dat lokaal kan draaien op twee Apple Mac Studio-computers. Meta geeft aan dat Muse Spark Open is ontworpen voor softwareontwikkeling en autonome AI-agents. Volgens de organisatie is het nieuwe model op dit moment het...",
-   "url": "https://www.techzine.nl/nieuws/infrastructure/582851/meta-draait-ai-model-met-816-miljard-parameters-op-twee-macs/"
-  },
-  {
-   "id": "528f8fd6977c",
-   "titel": "Ai‑aanbieders verspreiden valse informatie over illegale goksites",
-   "categorie": "AI",
-   "bron": "Computable",
-   "taal": "nl",
-   "datum": "2026-10-16",
-   "samenvatting": "Aanbieders van generatieve ai-diensten moeten zorgvuldiger omgaan met informatie over vergunningen en online goksites. Daarvoor waarschuwt het Keurmerk Verantwoorde Affiliates (KVA). Na eigen onderzoek blijkt dat populaire ai‑systemen zoals ChatGPT Nederlandse consumenten foutief doorverwijzen.",
-   "url": "https://www.computable.nl/2026/10/16/ai-aanbieders-verspreiden-valse-informatie-over-illegale-goksites/"
-  },
-  {
-   "id": "49e1cb969c24",
-   "titel": "Keurmerk waarschuwt voor illegale goksites Nederland in AI-tools",
-   "categorie": "AI",
-   "bron": "Emerce",
-   "taal": "nl",
-   "datum": "2026-10-16",
-   "samenvatting": "Nu acht Amerikaanse staten rechtszaken zijn begonnen tegen OpenAI vanwege vermeende veiligheidsrisico’s van ChatGPT, vraagt het Nederlandse Keurmerk Verantwoorde Affiliates (KVA) aandacht voor vergelijkbare zorgen over de betrouwbaarheid van AI-systemen. Uit eerder onderzoek van KVA blijkt dat po...",
-   "url": "https://www.emerce.nl/nieuws/keurmerk-waarschuwt-illegale-goksites-nederland-aitools"
-  },
-  {
-   "id": "47388c122d28",
-   "titel": "Ai-robotwok Charlie is bij Pad Thai nooit moe",
-   "categorie": "AI",
-   "bron": "Computable",
-   "taal": "nl",
-   "datum": "2026-10-16",
-   "samenvatting": "Pad Thai heeft op Utrecht Centraal een nieuwe vestiging geopend waarin tijdens piekmomenten een ai-robotwok wordt ingezet. De zogeheten Charlie helpt het keukenteam van de Thaise horeca-keten bij het bereiden van maaltijden wanneer de vraag in korte tijd sterk toeneemt.",
-   "url": "https://www.computable.nl/2026/10/16/ai-robotwok-charlie-is-bij-pad-thai-nooit-moe/"
-  },
-  {
-   "id": "177e58f1cd32",
-   "titel": "Nvidia lanceert Nemotron 3.5 Super VL en Bolt voor AI-agents",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-16",
-   "samenvatting": "Nvidia brengt drie nieuwe open modellen uit voor AI-agents. Nemotron 3.5 Super VL is een multimodaal model van 120 miljard parameters voor enterprise-workloads. Daarnaast verschijnen twee Bolt-modellen die lokaal draaien op RTX- en DGX Spark-hardware. Met de drie modellen wil Nvidia elke laag van...",
-   "url": "https://www.techzine.nl/nieuws/analytics/582853/nvidia-lanceert-nemotron-3-5-super-vl-en-bolt-voor-ai-agents/"
-  },
-  {
-   "id": "0baf33d84a14",
-   "titel": "AI-agents zetten TypeScript-compiler om naar Rust voor 24.000 dollar",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-16",
-   "samenvatting": "Ontwikkelaar Theo Browne gebruikte AI-agents om de TypeScript-compiler van Microsoft te herschrijven in Rust. Het resultaat zou twee keer zo snel werken als de officiële versie van Microsoft. Die is op Go gebaseerd. De implementatie biedt bovendien nagenoeg volledige compatibiliteit met bestaande...",
-   "url": "https://www.techzine.nl/nieuws/devops/582847/ai-agents-zetten-typescript-compiler-om-naar-rust-voor-24-000-dollar/"
   }
  ]
 }
