@@ -1,12 +1,12 @@
 {
- "bijgewerkt": "2026-12-16T14:58:20+00:00",
+ "bijgewerkt": "2026-12-17T10:41:55+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
    "status": "OK",
    "items": 20,
    "bewaard": 12,
-   "verouderd": 7,
+   "verouderd": 5,
    "geweigerd": 0
   },
   {
@@ -45,7 +45,7 @@
    "feed": "n8n Blog (workflow-automatisering)",
    "status": "OK",
    "items": 15,
-   "bewaard": 13,
+   "bewaard": 12,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -53,7 +53,7 @@
    "feed": "Computable",
    "status": "OK",
    "items": 10,
-   "bewaard": 1,
+   "bewaard": 3,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -66,7 +66,7 @@
    "feed": "Techzine",
    "status": "OK",
    "items": 10,
-   "bewaard": 4,
+   "bewaard": 3,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -80,6 +80,66 @@
   }
  ],
  "items": [
+  {
+   "id": "c051b6145ad5",
+   "titel": "Redis getroffen door aanval op GitHub-repositories",
+   "categorie": "Data",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-17",
+   "samenvatting": "Databaseleverancier Redis meldt dat aanvallers back-upgegevens van 26 gebruikers hebben buitgemaakt. De cybercriminelen stalen inloggegevens en voerden kwaadwillende activiteiten uit binnen een aantal GitHub-repositories van het bedrijf. In een incidentrapport meldt het bedrijf dat aanvallers op...",
+   "url": "https://www.techzine.nl/nieuws/security/585186/redis-getroffen-door-aanval-op-github-repositories/"
+  },
+  {
+   "id": "8dee2a8246e1",
+   "titel": "Gemini Titanium is Googles tegenhanger van Mythos en GPT-Cyber",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-17",
+   "samenvatting": "Een select gezelschap van Google-teams en -klanten krijgt toegang tot Gemini Titanium, Googles equivalent van Claude Mythos en GPT-6-Cyber. Het model vond ruim honderd zero-days binnen twee etmalen met slechts vijf onderzoekers achter de schermen. Toegang is zeer beperkt, met alleen goedkeuring v...",
+   "url": "https://www.techzine.nl/nieuws/security/585181/gemini-titanium-is-googles-tegenhanger-van-mythos-en-gpt-cyber/"
+  },
+  {
+   "id": "7a2ead0a7b57",
+   "titel": "Databricks haalt 4 miljard dollar op na forse omzetgroei",
+   "categorie": "Data",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-17",
+   "samenvatting": "Databricks kondigt een strategische financieringsronde van 4 miljard dollar aan bij een waardering van 236 miljard dollar. De investering vindt plaats op een moment dat de omzet van het bedrijf op jaarbasis uitkomt op meer dan 8 miljard dollar, een groei van ruim 70%. De investering volgt vier ma...",
+   "url": "https://www.techzine.nl/nieuws/data-management/585179/databricks-haalt-4-miljard-dollar-op-na-forse-omzetgroei/"
+  },
+  {
+   "id": "4ac8672f9455",
+   "titel": "How we built an AI SDR that aligns with our company values",
+   "categorie": "Automatisering",
+   "bron": "n8n Blog (workflow-automatisering)",
+   "taal": "en",
+   "datum": "2026-12-17",
+   "samenvatting": "Putting agents in front of customers can come with risks. n8n automation engineer Josef Hlava and GTM leader Walid Sharif explain how they built a sales agent that creates real revenue outcomes while building user trust",
+   "url": "https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values/"
+  },
+  {
+   "id": "cc1e0ef28a04",
+   "titel": "Use Google BigQuery data with Power BI through Microsoft Fabric Mirroring",
+   "categorie": "BI",
+   "bron": "Microsoft Fabric Blog",
+   "taal": "en",
+   "datum": "2026-12-16",
+   "samenvatting": "A warehouse decision should not have to become a reporting decision. If your team has invested in BigQuery to prepare and manage its data, adopting Power BI should not mean rebuilding that warehouse in another platform—or maintaining a separate copy workflow simply to connect the two. Mirroring f...",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Use-Google-BigQuery-data-with-Power-BI-through-Microsoft-Fabric/ba-p/5449302"
+  },
+  {
+   "id": "c7337bb0445a",
+   "titel": "Why semantic model AI readiness comes first in conversational analytics",
+   "categorie": "BI",
+   "bron": "Microsoft Fabric Blog",
+   "taal": "en",
+   "datum": "2026-12-16",
+   "samenvatting": "When I ask business users what they want from AI in Power BI, the answer is usually some version of, “Let me ask a question and get the right number.” To give that answer, Copilot has to resolve choices that a report author normally makes once at design time: which measure defines revenue, which...",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Why-semantic-model-AI-readiness-comes-first-in-conversational/ba-p/5462340"
+  },
   {
    "id": "b97af2bd87c6",
    "titel": "Nvidia lanceert Nemotron 3.5 Decision voor snelle agentkeuzes",
@@ -111,6 +171,16 @@
    "url": "https://www.techzine.nl/nieuws/infrastructure/585111/stmicroelectronics-verwerft-lasertechnologie-voor-ai-datacenters/"
   },
   {
+   "id": "7b68633d7e34",
+   "titel": "Define the outcome, boundaries, and validation for Project Osmos tasks (Preview)",
+   "categorie": "BI",
+   "bron": "Microsoft Fabric Blog",
+   "taal": "en",
+   "datum": "2026-12-16",
+   "samenvatting": "A retail company lands orders in a Fabric Lakehouse every night. Finance asks for a daily revenue table that reconciles completed orders. An engineer asks Project Osmos to “clean the orders and build a revenue table.” The task finishes, and the table exists, but the next morning, Finance finds ca...",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Define-the-outcome-boundaries-and-validation-for-Project-Osmos/ba-p/5462259"
+  },
+  {
    "id": "4a60ebfd5661",
    "titel": "Europeanen bereid AI-prestaties op te offeren voor nationale controle",
    "categorie": "AI",
@@ -119,6 +189,16 @@
    "datum": "2026-12-16",
    "samenvatting": "De meeste inwoners van vijf onderzochte Europese landen geven de voorkeur aan AI die onder nationale controle staat, zelfs als die technologisch minder geavanceerd is. Tegelijkertijd is het vertrouwen in de eigen overheid om AI op verantwoorde wijze te ontwikkelen gering. Dit blijkt uit een onder...",
    "url": "https://www.techzine.nl/nieuws/privacy-compliance/585117/europeanen-bereid-ai-prestaties-op-te-offeren-voor-nationale-controle/"
+  },
+  {
+   "id": "32c81501c14b",
+   "titel": "Zo zet Rochdale ai in voor slimmer onderhoud van vastgoed",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-16",
+   "samenvatting": "Met bijna 40.000 woningen, circa 50.000 reparaties per jaar en een onderhoudsbudget van 112 miljoen euro staat woningcorporatie Rochdale voor een permanente puzzel.",
+   "url": "https://www.computable.nl/2026/12/16/zo-zet-rochdale-ai-in-voor-slimmer-onderhoud-van-vastgoed/"
   },
   {
    "id": "2fc2d942f7b0",
@@ -139,6 +219,16 @@
    "datum": "2026-12-16",
    "samenvatting": "Nederland moet een eigen 'AI Impact & Safety Institute' (NL-Aisi) oprichten om beter voorbereid te zijn op de kansen en risico's van kunstmatige intelligentie. Het beste is om klein te beginnen met een wendbaar onderzoekslab dat zich richt op de impact van ai op nationale veiligheid en maatschappij.",
    "url": "https://www.computable.nl/2026/12/16/nederlands-ai-veiligheidsinstituut-broodnodig/"
+  },
+  {
+   "id": "0ed5ffa7aa5d",
+   "titel": "Gartner: Google, Microsoft en AWS domineren enterprise-ai",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-16",
+   "samenvatting": "Google, Microsoft en Amazon Web Services (AWS) liggen met hun geïntegreerde ai-ecosystemen voorop in de ai-race. Ze beschikken elk over brede en volwassen ai-mogelijkheden die het grootste deel van het ai-spectrum beslaan.",
+   "url": "https://www.computable.nl/2026/12/16/gartner-google-microsoft-en-aws-domineren-enterprise-ai/"
   },
   {
    "id": "ed66d2fa0950",
