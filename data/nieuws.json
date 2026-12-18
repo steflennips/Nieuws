@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-17T10:41:55+00:00",
+ "bijgewerkt": "2026-12-18T10:11:37+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
@@ -29,7 +29,7 @@
    "feed": "Microsoft Power Platform Blog (Power Automate)",
    "status": "OK",
    "items": 10,
-   "bewaard": 6,
+   "bewaard": 5,
    "verouderd": 0,
    "geweigerd": 1
   },
@@ -53,7 +53,7 @@
    "feed": "Computable",
    "status": "OK",
    "items": 10,
-   "bewaard": 3,
+   "bewaard": 2,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -74,12 +74,42 @@
    "feed": "NOS Tech",
    "status": "OK",
    "items": 20,
-   "bewaard": 4,
+   "bewaard": 5,
    "verouderd": 0,
    "geweigerd": 1
   }
  ],
  "items": [
+  {
+   "id": "7cee9ed877be",
+   "titel": "Box breidt integratie met Claude uit voor AI-agents",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-18",
+   "samenvatting": "Box breidt zijn samenwerking met Anthropic uit. AI-agents kunnen vanuit Claude rechtstreeks bedrijfsbestanden ophalen, analyseren, bewerken en opnieuw opslaan in Box. De uitbreiding maakt gebruik van het Model Context Protocol (MCP). Box is een van de eerste partners die de nieuwe MCP File Upload...",
+   "url": "https://www.techzine.nl/nieuws/applications/585221/box-breidt-integratie-met-claude-uit-voor-ai-agents/"
+  },
+  {
+   "id": "15eed217c0c4",
+   "titel": "Mistral pleit voor compacte AI met 5 Nano en Flash",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-18",
+   "samenvatting": "Mistral heeft een preview uitgebracht van Mistral 5 Nano en Flash, twee open-weight modellen die het samen met NVIDIA ontwikkelde. Ze zijn veel kleiner dan de LLM’s van de grootste concurrenten, maar kennen volgens Mistral op een optimale balans tussen prestaties en efficiëntie. Nano draait zelfs...",
+   "url": "https://www.techzine.nl/nieuws/applications/585215/mistral-pleit-voor-compacte-ai-met-5-nano-en-flash/"
+  },
+  {
+   "id": "d919cf2cedc6",
+   "titel": "Beyond row counts: Benchmarking Project Osmos (Preview)",
+   "categorie": "BI",
+   "bron": "Microsoft Fabric Blog",
+   "taal": "en",
+   "datum": "2026-12-17",
+   "samenvatting": "A pipeline can process every row and still make the wrong decision. It can merge two different customers, fill a review queue with rows nobody can act on, or fail a requirement it was never given. Row counts catch none of these. To see how Project Osmos, the Fabric data engineering agent now in p...",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Beyond-row-counts-Benchmarking-Project-Osmos-Preview/ba-p/5465905"
+  },
   {
    "id": "c051b6145ad5",
    "titel": "Redis getroffen door aanval op GitHub-repositories",
@@ -89,6 +119,16 @@
    "datum": "2026-12-17",
    "samenvatting": "Databaseleverancier Redis meldt dat aanvallers back-upgegevens van 26 gebruikers hebben buitgemaakt. De cybercriminelen stalen inloggegevens en voerden kwaadwillende activiteiten uit binnen een aantal GitHub-repositories van het bedrijf. In een incidentrapport meldt het bedrijf dat aanvallers op...",
    "url": "https://www.techzine.nl/nieuws/security/585186/redis-getroffen-door-aanval-op-github-repositories/"
+  },
+  {
+   "id": "bc66c3c84d1c",
+   "titel": "In 2026, partners chose n8n as the AI orchestration layer",
+   "categorie": "Automatisering",
+   "bron": "n8n Blog (workflow-automatisering)",
+   "taal": "en",
+   "datum": "2026-12-17",
+   "samenvatting": "Enterprises don't adopt AI alone. Getting AI agents out of pilots and into core business operations takes a platform that connects to every system, and people who know how to design, govern and run workflows at scale. That is why we spent the last 18 months building an",
+   "url": "https://blog.n8n.io/partner-ecosystem-2026/"
   },
   {
    "id": "8dee2a8246e1",
@@ -111,6 +151,16 @@
    "url": "https://www.techzine.nl/nieuws/data-management/585179/databricks-haalt-4-miljard-dollar-op-na-forse-omzetgroei/"
   },
   {
+   "id": "5e3a63e48cd7",
+   "titel": "Dell: Geen enkel functietype ontsnapt aan agentic AI",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-17",
+   "samenvatting": "Dell Technologies onderzocht 680 functietypes binnen het eigen bedrijf. AI kon ze allemaal verbeteren. Volgens President EMEA Adrian McDonald draait agentic AI om het digitaliseren van vaardigheden, waarbij de vraag waar de workloads draaien steeds belangrijker wordt. Europese organisaties willen...",
+   "url": "https://www.techzine.nl/blogs/infrastructure/585140/dell-geen-enkel-functietype-ontsnapt-aan-agentic-ai/"
+  },
+  {
    "id": "4ac8672f9455",
    "titel": "How we built an AI SDR that aligns with our company values",
    "categorie": "Automatisering",
@@ -119,6 +169,36 @@
    "datum": "2026-12-17",
    "samenvatting": "Putting agents in front of customers can come with risks. n8n automation engineer Josef Hlava and GTM leader Walid Sharif explain how they built a sales agent that creates real revenue outcomes while building user trust",
    "url": "https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values/"
+  },
+  {
+   "id": "3abf09db4050",
+   "titel": "Dit is hoe hackers AI gebruiken: 'Het is compleet aan het exploderen'",
+   "categorie": "AI",
+   "bron": "NOS Tech",
+   "taal": "nl",
+   "datum": "2026-12-17",
+   "samenvatting": "Bij securitybedrijf Northwave is het wel eens rustiger geweest in de aanloop naar kerst. \"En ik heb niet de indruk dat dat na de kerstvakantie beter gaat zijn. Ik vraag me af of computerbeveiligers de komende jaren überhaupt met vakantie kunnen\", zegt Pim Takkenberg van Northwave, dat gehackte be...",
+   "url": "https://nos.nl/l/2644406"
+  },
+  {
+   "id": "30d6e65f8f90",
+   "titel": "From data silos to OneLake: Wallenius Wilhelmsen's journey from Databricks and Synapse to Microsoft Fabric",
+   "categorie": "Data",
+   "bron": "Microsoft Fabric Blog",
+   "taal": "en",
+   "datum": "2026-12-17",
+   "samenvatting": "Co-authors Wallenius Wilhelmsen: Jon Terje Tjønn (Lead Data Architect), Shuang Wu (Data Engineering Lead), Prateek Vadodaria (Data Governance Lead) Microsoft: Anu Venkataraman (Senior Program Manager), Christian Farestveit (Senior Cloud Solution Architect) When the challenge isn't data volume, bu...",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/From-data-silos-to-OneLake-Wallenius-Wilhelmsen-s-journey-from/ba-p/5468365"
+  },
+  {
+   "id": "2f06b30bf723",
+   "titel": "Plan your Fabric governance architecture with policies (Preview)",
+   "categorie": "BI",
+   "bron": "Microsoft Fabric Blog",
+   "taal": "en",
+   "datum": "2026-12-17",
+   "samenvatting": "Microsoft Fabric brings data teams and business users together on one platform. As teams adopt its capabilities, administrators need to decide which features and workloads should be available, who can use them, and where. Fabric policies help put those governance decisions into practice. Use the...",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Plan-your-Fabric-governance-architecture-with-policies-Preview/ba-p/5467448"
   },
   {
    "id": "cc1e0ef28a04",
