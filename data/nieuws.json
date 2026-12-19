@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-18T10:11:37+00:00",
+ "bijgewerkt": "2026-12-19T09:45:05+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
@@ -37,8 +37,8 @@
    "feed": "Camunda Blog (procesautomatisering)",
    "status": "OK",
    "items": 50,
-   "bewaard": 13,
-   "verouderd": 11,
+   "bewaard": 12,
+   "verouderd": 12,
    "geweigerd": 4
   },
   {
@@ -53,9 +53,9 @@
    "feed": "Computable",
    "status": "OK",
    "items": 10,
-   "bewaard": 2,
+   "bewaard": 1,
    "verouderd": 0,
-   "geweigerd": 0
+   "geweigerd": 1
   },
   {
    "feed": "Emerce",
@@ -66,7 +66,7 @@
    "feed": "Techzine",
    "status": "OK",
    "items": 10,
-   "bewaard": 3,
+   "bewaard": 2,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -81,6 +81,16 @@
  ],
  "items": [
   {
+   "id": "cbf16cac9e6f",
+   "titel": "New in n8n Agents: Guardrails",
+   "categorie": "Automatisering",
+   "bron": "n8n Blog (workflow-automatisering)",
+   "taal": "en",
+   "datum": "2026-12-18",
+   "samenvatting": "Every agent prompt has had a line like this somewhere: “Never share customer email addresses.” “Don’t make refunds over $100.” “Stay on topic.” Most of the time, the model listens. But “most of the time” isn’t good",
+   "url": "https://blog.n8n.io/new-in-n8n-agents-guardrails/"
+  },
+  {
    "id": "7cee9ed877be",
    "titel": "Box breidt integratie met Claude uit voor AI-agents",
    "categorie": "AI",
@@ -89,6 +99,36 @@
    "datum": "2026-12-18",
    "samenvatting": "Box breidt zijn samenwerking met Anthropic uit. AI-agents kunnen vanuit Claude rechtstreeks bedrijfsbestanden ophalen, analyseren, bewerken en opnieuw opslaan in Box. De uitbreiding maakt gebruik van het Model Context Protocol (MCP). Box is een van de eerste partners die de nieuwe MCP File Upload...",
    "url": "https://www.techzine.nl/nieuws/applications/585221/box-breidt-integratie-met-claude-uit-voor-ai-agents/"
+  },
+  {
+   "id": "5ed5c652bff5",
+   "titel": "Geheugentekort bedreigt AI-chipambities Huawei",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-18",
+   "samenvatting": "Huawei wil het aantal AI-chips dat het in 2027 levert verdubbelen tot meer dan 2 miljoen. Hiermee hoopt het bedrijf marktaandeel af te snoepen van rivaal Nvidia. Tekorten aan geheugenchips kunnen die ambitie echter in de weg staan. Volgens bronnen van Reuters heeft Huawei dit streefcijfer aan toe...",
+   "url": "https://www.techzine.nl/nieuws/infrastructure/585235/geheugentekort-bedreigt-ai-chipambities-huawei/"
+  },
+  {
+   "id": "48a49aba202e",
+   "titel": "On-premises data gateway December 2026 release",
+   "categorie": "BI",
+   "bron": "Microsoft Fabric Blog",
+   "taal": "en",
+   "datum": "2026-12-18",
+   "samenvatting": "The December 2026 release of the on-premises data gateway (version 3000.346) continues our commitment to secure, reliable, and accessible connectivity between on-premises data sources and Microsoft Fabric services. This release focuses on strengthening gateway security, improving performance and...",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/On-premises-data-gateway-December-2026-release/ba-p/5468677"
+  },
+  {
+   "id": "3f03b68ed389",
+   "titel": "Ai versnelt cyberdreiging, securityteams kunnen niet volgen",
+   "categorie": "Automatisering",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-18",
+   "samenvatting": "Organisaties automatiseren steeds meer beveiligingstaken, maar slagen er niet in cyberincidenten sneller af te handelen. Tegelijkertijd leidt de opkomst van geavanceerde ai ertoe dat kwetsbaarheden sneller worden ontdekt en mogelijk uitgebuit.",
+   "url": "https://www.computable.nl/2026/12/18/ai-versnelt-cyberdreiging-securityteams-kunnen-niet-volgen/"
   },
   {
    "id": "15eed217c0c4",
@@ -4709,116 +4749,6 @@
    "datum": "2026-10-20",
    "samenvatting": "Coauthors: Idris Motiwala, and Justin Fine January–August 2026 updates expand how users find, inspect, compose, and analyze connections. Organizations use graph data to understand how information moves between systems, how services depend on one another, how conversations develop, and how people...",
    "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/More-expressive-graph-analysis-GQL-improvements-in-Microsoft/ba-p/5375740"
-  },
-  {
-   "id": "fc06fb4487de",
-   "titel": "Run your n8n AI workflows on NVIDIA DGX Spark, with no cloud API",
-   "categorie": "Automatisering",
-   "bron": "n8n Blog (workflow-automatisering)",
-   "taal": "en",
-   "datum": "2026-10-19",
-   "samenvatting": "Most small businesses want the same handful of AI jobs. They want to draft emails, summarize calls, read invoices, search their own documents, and make the odd image. Plenty of them can't send customer data to a cloud API to do it. Often the reason is data privacy",
-   "url": "https://blog.n8n.io/n8n-nvidia-dgx-spark/"
-  },
-  {
-   "id": "9472b61c6fb5",
-   "titel": "Pax8 mikt op managed intelligence en een AI OS voor MSP’s",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-19",
-   "samenvatting": "Zoals vaker bij nieuwe technologieën blijkt AI niet een bestaand hokje te plaatsen. Daarom vormt Pax8 tijdens Beyond 2026 een nieuw controlepaneel voor IT-leveranciers met voorspelbare AI-kosten en -resultaten. 8os is de naam voor het besturingssysteem voor AI-agents, waarbij mkb’ers tevens 8bot...",
-   "url": "https://www.techzine.nl/blogs/applications/582875/pax8-mikt-op-managed-intelligence-en-een-ai-os-voor-msps/"
-  },
-  {
-   "id": "4b30c238306c",
-   "titel": "Is Your AI Agent Still Working?",
-   "categorie": "AI",
-   "bron": "Camunda Blog (procesautomatisering)",
-   "taal": "en",
-   "datum": "2026-10-19",
-   "samenvatting": "Your agent handled several hundred cases, then the model changed and the prompt was edited twice. Can you tell whether it got better or worse?",
-   "url": "https://camunda.com/blog/2026/10/is-your-ai-agent-still-working-track-drift-token-spend-and-the-impact-of-every-change-across-ai-/"
-  },
-  {
-   "id": "4521c111c207",
-   "titel": "Fabric Data Warehouse integration with Fabric User Data Functions (Preview)",
-   "categorie": "BI",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-10-19",
-   "samenvatting": "Microsoft Fabric Data Warehouse now integrates with Fabric User Data Functions in preview, so you can extend T-SQL with custom Python logic without building separate applications or pipelines. Use the integration to send email or Teams messages, retrieve parameters and secrets from Fabric variabl...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-Data-Warehouse-integration-with-Fabric-User-Data/ba-p/5375137"
-  },
-  {
-   "id": "3fe5e9bd521e",
-   "titel": "Microsoft wil agentic insiders beveiligen met Project Perception",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-19",
-   "samenvatting": "Microsoft gebruikt Project Perception voortaan ook om AI-agents binnen organisaties te bewaken. Guardian Agents beoordelen elke actie van een agent voordat die wordt uitgevoerd. Volgens Microsoft zijn frontier-modellen niet te vertrouwen, ongeacht waar ze vandaan komen. Tot nu toe ging de meeste...",
-   "url": "https://www.techzine.nl/nieuws/security/582920/microsoft-wil-agentic-insiders-beveiligen-met-project-perception/"
-  },
-  {
-   "id": "38adc891ce40",
-   "titel": "ROI van AI voor developers is er (nog) niet: wat te doen?",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-19",
-   "samenvatting": "Het meten van de ontwikkelaarservaring is nog nooit zo urgent geweest als nu, nu AI een steeds belangrijkere rol speelt. Het is ook nog nooit zo complex geweest. Tijdens Atlassian Team ’26 Europe in Amsterdam kregen we de kans om hierover de diepte in te gaan met Justin Reock, adjunct-CTO van DX...",
-   "url": "https://www.techzine.nl/blogs/applications/582898/roi-van-ai-voor-developers-is-er-nog-niet-wat-te-doen/"
-  },
-  {
-   "id": "278898a84565",
-   "titel": "Fortanix Confidential AI schermt workloads af van infrastructuurbeheerder",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-19",
-   "samenvatting": "CNCF Confidential Containers (CoCo) maken het mogelijk om workloads op de Trusted Execution Environments op CPU’s en GPU’s te draaien. Fortanix biedt er vanaf nu support voor binnen het eigen Confidential AI. De encryptie gaat pas van de data af als zowel de hardware als de workload een verificat...",
-   "url": "https://www.techzine.nl/nieuws/security/582916/fortanix-confidential-ai-schermt-workloads-af-van-infrastructuurbeheerder/"
-  },
-  {
-   "id": "2035629165e2",
-   "titel": "Advanced NL2SQL and advanced DAX generation in Fabric data agents (Generally Available)",
-   "categorie": "BI",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-10-19",
-   "samenvatting": "Data agents in Microsoft Fabric let users ask questions about data in plain language. As a creator, you connect an agent to supported sources—including SQL databases, lakehouses, Power BI semantic models, and eventhouses—add the business context it needs, and share it with users across Fabric, Te...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Advanced-NL2SQL-and-advanced-DAX-generation-in-Fabric-data/ba-p/5374654"
-  },
-  {
-   "id": "17b79e538ded",
-   "titel": "Fabric Data Warehouse integration with Fabric User Data Functions (Preview)",
-   "categorie": "BI",
-   "bron": "Power BI Blog (Microsoft)",
-   "taal": "en",
-   "datum": "2026-10-19",
-   "samenvatting": "Microsoft Fabric Data Warehouse now integrates with Fabric User Data Functions in preview, so you can extend T-SQL with custom Python logic without building separate applications or pipelines. Use the integration to send email or Teams messages, retrieve parameters and secrets from Fabric variabl...",
-   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Fabric-Data-Warehouse-integration-with-Fabric-User-Data/ba-p/5375137"
-  },
-  {
-   "id": "034606c6efd3",
-   "titel": "Premier Jetten in gesprek met Zuidas-Russen van Nebius over ai",
-   "categorie": "AI",
-   "bron": "Computable",
-   "taal": "nl",
-   "datum": "2026-10-19",
-   "samenvatting": "Nebius, het uit het Russische Yandex voortgekomen ai-cloudbedrijf met hoofdkantoor in Amsterdam, gaat flink bijdragen aan de ai-ambities van Nederland. Premier Rob Jetten en staatssecretaris Willemijn Aerdts hebben daarover gesproken met Nebius-oprichter en ceo Arkady Volozh.",
-   "url": "https://www.computable.nl/2026/10/19/premier-jetten-in-gesprek-met-zuidas-russen-van-nebius-over-ai/"
-  },
-  {
-   "id": "01e1b2fbde1f",
-   "titel": "Is Your AI Agent Still Working?",
-   "categorie": "AI",
-   "bron": "Camunda Blog (procesautomatisering)",
-   "taal": "en",
-   "datum": "2026-10-19",
-   "samenvatting": "Your agent handled several hundred cases, then the model changed and the prompt was edited twice. Can you tell whether it got better or worse?",
-   "url": "https://camunda.com/blog/2026/10/is-your-ai-agent-still-working/"
   }
  ]
 }
