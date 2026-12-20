@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-19T09:45:05+00:00",
+ "bijgewerkt": "2026-12-20T09:50:00+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
@@ -29,7 +29,7 @@
    "feed": "Microsoft Power Platform Blog (Power Automate)",
    "status": "OK",
    "items": 10,
-   "bewaard": 5,
+   "bewaard": 6,
    "verouderd": 0,
    "geweigerd": 1
   },
@@ -81,6 +81,16 @@
  ],
  "items": [
   {
+   "id": "ee204550bf70",
+   "titel": "Make space for smarter AI: curate, clean, and optimize your Dataverse data",
+   "categorie": "AI",
+   "bron": "Microsoft Power Platform Blog (Power Automate)",
+   "taal": "en",
+   "datum": "2026-12-18",
+   "samenvatting": "Dataverse storage for agent activity. Choose actions that match your data's purpose. Three choices: keep data needed for active work, retain required history, or remove data with no remaining business or compliance need. The post Make space for smarter AI: curate, clean, and optimize your Dataver...",
+   "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/12/18/curate-clean-optimize-dataverse-data/"
+  },
+  {
    "id": "cbf16cac9e6f",
    "titel": "New in n8n Agents: Guardrails",
    "categorie": "Automatisering",
@@ -89,6 +99,16 @@
    "datum": "2026-12-18",
    "samenvatting": "Every agent prompt has had a line like this somewhere: “Never share customer email addresses.” “Don’t make refunds over $100.” “Stay on topic.” Most of the time, the model listens. But “most of the time” isn’t good",
    "url": "https://blog.n8n.io/new-in-n8n-agents-guardrails/"
+  },
+  {
+   "id": "c4da73cc22d5",
+   "titel": "Power Platform Git integration support for Power Pages",
+   "categorie": "Automatisering",
+   "bron": "Microsoft Power Platform Blog (Power Automate)",
+   "taal": "en",
+   "datum": "2026-12-18",
+   "samenvatting": "We’re excited to announce the general availability of Power Platform Git integration for Power Pages. You can connect a Power Pages site in the development environment to an Azure DevOps Git repository, then commit site changes and pull your teammates’ work from the Source control page of a solut...",
+   "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/power-platform-git-integration-support-for-power-pages/"
   },
   {
    "id": "7cee9ed877be",
@@ -4679,76 +4699,6 @@
    "datum": "2026-10-21",
    "samenvatting": "JFrog breidt AI Security uit met Local Shadow AI Detection. Die functie spoort AI-assets direct op de workstations van developers op. Daarnaast introduceert het bedrijf AI Asset Scanning met Bring Your Own LLM Key, waarmee bedrijven skills, plugins en APM-packages via hun eigen taalmodel controle...",
    "url": "https://www.techzine.nl/nieuws/devops/582975/jfrog-ai-security-spoort-shadow-ai-op-endpoints-van-developers-op/"
-  },
-  {
-   "id": "87c753a50507",
-   "titel": "Why we refreshed the n8n brand",
-   "categorie": "Automatisering",
-   "bron": "n8n Blog (workflow-automatisering)",
-   "taal": "en",
-   "datum": "2026-10-20",
-   "samenvatting": "A new logo, a new typeface, and a new take on our pink, built for where n8n is going.",
-   "url": "https://blog.n8n.io/n8n-brand-refresh-2026/"
-  },
-  {
-   "id": "68af57f0363f",
-   "titel": "New analytical functions in Microsoft Fabric Data Warehouse (Preview)",
-   "categorie": "Data",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-10-20",
-   "samenvatting": "Microsoft Fabric Data Warehouse and the SQL analytics endpoint now support new analytical functions in preview. SQL developers and data professionals can calculate medians, quantiles, and percentiles with concise, maintainable T-SQL queries. What’s new in preview MEDIAN — returns the middle value...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/New-analytical-functions-in-Microsoft-Fabric-Data-Warehouse/ba-p/5375432"
-  },
-  {
-   "id": "5c86ce454fa4",
-   "titel": "From mixed events to real-time action: Fabric Eventstreams Q3 2026",
-   "categorie": "BI",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-10-20",
-   "samenvatting": "Coauthor: Arindam Chatterjee Fabric Eventstreams makes it easy to connect to streaming sources, transform the ingested events and route them to destinations across Microsoft Fabric. But building real-time systems also requires teams to understand the events in motion, enriching them with business...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/From-mixed-events-to-real-time-action-Fabric-Eventstreams-Q3/ba-p/5375736"
-  },
-  {
-   "id": "44e54dd09612",
-   "titel": "Retiring the Fabric data agent custom tool in Microsoft Foundry: move to Fabric IQ",
-   "categorie": "BI",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-10-20",
-   "samenvatting": "In March 2025, we announced that agents in Microsoft Foundry could use Fabric data agents to answer questions about data in Microsoft Fabric. In the earlier integration, you connected to a data agent by adding it as a custom tool. For details, refer to Consume a data agent in Microsoft Foundry. W...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Retiring-the-Fabric-data-agent-custom-tool-in-Microsoft-Foundry/ba-p/5374418"
-  },
-  {
-   "id": "21362bef39c5",
-   "titel": "Microsoft breidt Sovereign Cloud uit met lokale AI en GitHub",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-20",
-   "samenvatting": "Microsoft breidt Microsoft Sovereign Cloud verder uit. Er komt een Sovereign Control Panel, extern sleutelbeheer via Azure Managed HSM is nu algemeen beschikbaar en GitHub Enterprise Local en Foundry Local verschijnen op Azure Local. Daarnaast krijgen klantbeheerde omgevingen ondersteuning voor m...",
-   "url": "https://www.techzine.nl/nieuws/infrastructure/582957/microsoft-breidt-sovereign-cloud-uit-met-lokale-ai-en-github/"
-  },
-  {
-   "id": "1762eca8130f",
-   "titel": "T-SQL language enhancements in Microsoft Fabric Data Warehouse (Preview)",
-   "categorie": "Data",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-10-20",
-   "samenvatting": "Microsoft Fabric Data Warehouse is expanding its T-SQL capabilities with four language enhancements in preview. GROUP BY ALL, ORDER BY ALL, the QUALIFY clause, and the FROM ... SELECT query format help SQL developers and data professionals reduce repetitive code, simplify query maintenance, and m...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/T-SQL-language-enhancements-in-Microsoft-Fabric-Data-Warehouse/ba-p/5375433"
-  },
-  {
-   "id": "07b39f8f1c18",
-   "titel": "More expressive graph analysis: GQL improvements in Microsoft Fabric Graph",
-   "categorie": "BI",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-10-20",
-   "samenvatting": "Coauthors: Idris Motiwala, and Justin Fine January–August 2026 updates expand how users find, inspect, compose, and analyze connections. Organizations use graph data to understand how information moves between systems, how services depend on one another, how conversations develop, and how people...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/More-expressive-graph-analysis-GQL-improvements-in-Microsoft/ba-p/5375740"
   }
  ]
 }
