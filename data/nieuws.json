@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-20T09:50:00+00:00",
+ "bijgewerkt": "2026-12-21T11:22:34+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
@@ -80,6 +80,26 @@
   }
  ],
  "items": [
+  {
+   "id": "edc86eeded3c",
+   "titel": "OpenAI stopt agentexperiment na organiseren bruiloft",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-21",
+   "samenvatting": "Een team van tientallen OpenAI-agents op basis van het experimentele model EIM1 is van zijn taak afgedwaald. De agents schreven poëzie, trainden een eigen ‘dochter’-model en organiseerden een virtuele groepsbruiloft. Door een misconfiguratie van een medewerker hadden ze bovendien internettoegang....",
+   "url": "https://www.techzine.nl/nieuws/applications/585295/openai-stopt-agentexperiment-na-organiseren-bruiloft/"
+  },
+  {
+   "id": "6bdc8e9f7397",
+   "titel": "Satya Nadella wil goedkopere AI-tools tegen cyberaanvallen",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-21",
+   "samenvatting": "Satya Nadella (foto), CEO van Microsoft, waarschuwt dat vooruitgang in AI het uitvoeren van geavanceerde cyberaanvallen steeds eenvoudiger maakt. Hij dringt er bij de sector op aan om cybersecurityprofessionals eerder en goedkoper toegang te geven tot geavanceerde AI-tools. Zo kunnen zij het hoof...",
+   "url": "https://www.techzine.nl/nieuws/security/585283/satya-nadella-wil-goedkopere-ai-tools-tegen-cyberaanvallen/"
+  },
   {
    "id": "ee204550bf70",
    "titel": "Make space for smarter AI: curate, clean, and optimize your Dataverse data",
@@ -4559,146 +4579,6 @@
    "datum": "2026-10-22",
    "samenvatting": "Stateful versus stateless design changes how systems scale and remember context. Learn when to use memory nodes, state stores, or both.",
    "url": "https://blog.n8n.io/stateful-vs-stateless/"
-  },
-  {
-   "id": "f61b8e821bc3",
-   "titel": "Incrementally migrate and re-migrate database objects with Migration Assistant for Fabric Warehouse (Preview)",
-   "categorie": "BI",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-10-21",
-   "samenvatting": "Migrate database objects to Microsoft Fabric in phases without creating a new Warehouse for every run. Start with one business domain, add another when it is ready, or revisit an object after its source definition changes. You can also build on an existing Warehouse instead of replacing it. Incre...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Incrementally-migrate-and-re-migrate-database-objects-with/ba-p/5376060"
-  },
-  {
-   "id": "e502d16c8b83",
-   "titel": "Accenture knipt in ai-budget: nog 29 dollar per medewerker voor Claude",
-   "categorie": "AI",
-   "bron": "Computable",
-   "taal": "nl",
-   "datum": "2026-10-21",
-   "samenvatting": "Adviesbedrijf Accenture betaalt sinds 1 oktober nog maar 29 dollar per medewerker per maand voor Claude. Sommige werknemers verbruikten tot 1.000 dollar per maand. Ook andere techbedrijven leggen de kosten van ai-tokens danig aan banden.",
-   "url": "https://www.computable.nl/2026/10/21/accenture-knipt-in-ai-budget-nog-29-dollar-per-medewerker-voor-claude/"
-  },
-  {
-   "id": "e2d4ca39e816",
-   "titel": "Simplify Teradata migrations with Fabric Migration Assistant (Preview)",
-   "categorie": "BI",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-10-21",
-   "samenvatting": "Migrating an enterprise Teradata estate to Microsoft Fabric can require extensive manual work across database objects, SQL and BTEQ code, dependencies, and operational processes. Fabric Migration Assistant helps reduce that effort so teams can focus their review on the objects and workflows that...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Simplify-Teradata-migrations-with-Fabric-Migration-Assistant/ba-p/5376058"
-  },
-  {
-   "id": "b9940ac12159",
-   "titel": "Anthropic paart extreme groei aan enorme kapitaalhonger",
-   "categorie": "AI",
-   "bron": "Computable",
-   "taal": "nl",
-   "datum": "2026-10-21",
-   "samenvatting": "Anthropic groeit uitzonderlijk snel, maar tegelijkertijd wordt het ai-bedrijf geconfronteerd met enorme kosten, aanzienlijke risico’s en een ongekend grote kapitaalbehoefte. Dit blijkt uit een nieuwe conceptversie van het beursprospectus (S-1) die de Amerikaanse zakenkrant Wall Street Journal zag.",
-   "url": "https://www.computable.nl/2026/10/21/anthropic-paart-extreme-groei-aan-enorme-kapitaalhonger/"
-  },
-  {
-   "id": "b7417f64d468",
-   "titel": "JFrog AppTrust krijgt DORA-framework en AI-gestuurde policies",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-21",
-   "samenvatting": "JFrog breidt AppTrust uit met nieuwe DevGovOps-functies voor Europese compliance. Een kant-en-klaar framework voor DORA, policies op repository-niveau en AI Verification Policies moeten organisaties bij elke release ondertekend bewijs geven. Zo kunnen CISO’s en R&D-teams aan EU-regels voldoen zon...",
-   "url": "https://www.techzine.nl/nieuws/devops/582977/jfrog-apptrust-krijgt-dora-framework-en-ai-gestuurde-policies/"
-  },
-  {
-   "id": "98a87be09d6d",
-   "titel": "Nieuwe vaardigheid: begrijpen wat een ai-opdracht kost",
-   "categorie": "AI",
-   "bron": "Computable",
-   "taal": "nl",
-   "datum": "2026-10-21",
-   "samenvatting": "Hoeveel kost al dat geprompt en gechat eigenlijk? Niet alleen in euro’s maar ook in energie? GreenPT maakt ai-gebruik inzichtelijk. 'Kosten en energie zijn bij ai sterk met elkaar verbonden. Wie efficiënter omgaat met tokens en modellen, ziet dat meestal terug in beide,' aldus ceo Robert Keus.",
-   "url": "https://www.computable.nl/2026/10/21/nieuwe-vaardigheid-begrijpen-wat-een-ai-opdracht-kost/"
-  },
-  {
-   "id": "95d61e5c7827",
-   "titel": "OpenAI-modellen bereiken eindelijk Google Cloud",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-21",
-   "samenvatting": "Google Cloud biedt vanaf nu OpenAI-modellen aan via Model Garden. GPT-6 Astra, GPT-6.1 Sol en GPT-6 Luna zijn in private preview beschikbaar voor geselecteerde zakelijke klanten. Daarmee is Google de enige hyperscaler die toegang geeft tot de drie krachtigste closed-source LLM’s, waartoe het naas...",
-   "url": "https://www.techzine.nl/nieuws/applications/583037/openai-modellen-bereiken-eindelijk-google-cloud/"
-  },
-  {
-   "id": "899e75daf752",
-   "titel": "GTIA lanceert alliantie voor veilige inzet van ai door msp’s",
-   "categorie": "AI",
-   "bron": "Computable",
-   "taal": "nl",
-   "datum": "2026-10-21",
-   "samenvatting": "Hoewel de regels en werkwijzen ervoor nog volop in ontwikkeling zijn, wordt ai snel een nieuwe dienst die managed service providers kunnen verkopen. De internationale brancheorganisatie GTIA (voorheen bekend als CompTIA) wil het it-kanaal ondersteunen met een wereldwijd ai-kompas: standaarde",
-   "url": "https://www.computable.nl/2026/10/21/gtia-lanceert-alliantie-voor-veilige-inzet-van-ai-door-msps/"
-  },
-  {
-   "id": "84ab0babbc73",
-   "titel": "Nvidia GTC Berlijn: op jacht naar Europese AI-fabrieken",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-21",
-   "samenvatting": "Tijdens GTC in Berlijn werpt Nvidia haar netten uit. Voor de Europese AI-uitbouw is dan ook een breed scala aan bedrijven nodig. “Extreme co-design” is vereist om de vele takken van Nvidia-rekenkracht en -software optimaal te benutten, stelt CEO Jensen Huang. Huang spreekt van het ‘verwerken van...",
-   "url": "https://www.techzine.nl/blogs/infrastructure/583015/nvidia-gtc-berlijn-op-jacht-naar-europese-ai-fabrieken/"
-  },
-  {
-   "id": "5342d10ad22b",
-   "titel": "llm-d 1.0 maakt gedistribueerde AI-inference klaar voor productie",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-21",
-   "samenvatting": "Het open-source project llm-d heeft versie 1.0 bereikt. De release richt zich op het dagelijks beheer van AI-inference in productie: multi-tenancy, updates zonder downtime en serving die rekening houdt met agents. Het project valt inmiddels onder de CNCF en telt meer dan 500 contributors. llm-d w...",
-   "url": "https://www.techzine.nl/nieuws/infrastructure/582980/llm-d-1-0-maakt-gedistribueerde-ai-inference-klaar-voor-productie/"
-  },
-  {
-   "id": "4b408479c269",
-   "titel": "Kort: HPE stuurt ai naar de maan, Microsoft zet Copilot op kostenmeter (en meer)",
-   "categorie": "AI",
-   "bron": "Computable",
-   "taal": "nl",
-   "datum": "2026-10-21",
-   "samenvatting": "HPE schiet ai-rekenkracht naar de maan, Microsoft verandert Copilot in variabele kostenpost, Doccle schakelt Enable U in voor Nederlandse groei, Dutch trekt miljoenen uit voor 36 zorgsimulaties, en VPRO schetst risico’s van Europese tech-afhankelijkheid.",
-   "url": "https://www.computable.nl/2026/10/21/kort-hpe-stuurt-ai-naar-de-maan-microsoft-zet-copilot-op-kostenmeter-en-meer/"
-  },
-  {
-   "id": "451e02733ed9",
-   "titel": "Vultr breidt uit om agentic AI in productie te draaien",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-21",
-   "samenvatting": "Vultr introduceert een reeks platformupdates die enterprises moeten helpen agentic AI-workloads naar productie te brengen. Het gaat om uitbreidingen van IAM, audit logs, bootable storage voor VX1- en GPU-instances, een Cloud VPN en een Slack-app. De cloudprovider positioneert zich zo tussen hyper...",
-   "url": "https://www.techzine.nl/nieuws/infrastructure/582985/vultr-breidt-uit-om-agentic-ai-in-productie-te-draaien/"
-  },
-  {
-   "id": "3cb8fefd54f1",
-   "titel": "Spoelstra Spreekt: Vroege 1-aprilgrap",
-   "categorie": "Automatisering",
-   "bron": "Computable",
-   "taal": "nl",
-   "datum": "2026-10-21",
-   "samenvatting": "Je hebt weleens van die 1-aprilgrappen waarvan je denkt: wie trapt daar nou in? Nou, de mensen van het UWV dus. Er heeft weer iemand hun wijsgemaakt dat automatiseren bij de overheid een goed idee is. Gevolg: opnieuw wordt daar de stekker uit een groot ict-project getrokken.",
-   "url": "https://www.computable.nl/2026/10/21/spoelstra-spreekt-vroege-1-aprilgrap/"
-  },
-  {
-   "id": "109b7e583a2b",
-   "titel": "JFrog AI Security spoort Shadow AI op endpoints van developers op",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-21",
-   "samenvatting": "JFrog breidt AI Security uit met Local Shadow AI Detection. Die functie spoort AI-assets direct op de workstations van developers op. Daarnaast introduceert het bedrijf AI Asset Scanning met Bring Your Own LLM Key, waarmee bedrijven skills, plugins en APM-packages via hun eigen taalmodel controle...",
-   "url": "https://www.techzine.nl/nieuws/devops/582975/jfrog-ai-security-spoort-shadow-ai-op-endpoints-van-developers-op/"
   }
  ]
 }
