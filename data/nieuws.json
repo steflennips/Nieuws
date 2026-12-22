@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-21T11:22:34+00:00",
+ "bijgewerkt": "2026-12-22T10:55:04+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
@@ -21,8 +21,8 @@
    "feed": "SQLBI",
    "status": "OK",
    "items": 30,
-   "bewaard": 3,
-   "verouderd": 22,
+   "bewaard": 2,
+   "verouderd": 23,
    "geweigerd": 0
   },
   {
@@ -38,7 +38,7 @@
    "status": "OK",
    "items": 50,
    "bewaard": 12,
-   "verouderd": 12,
+   "verouderd": 11,
    "geweigerd": 4
   },
   {
@@ -66,7 +66,7 @@
    "feed": "Techzine",
    "status": "OK",
    "items": 10,
-   "bewaard": 2,
+   "bewaard": 5,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -81,6 +81,36 @@
  ],
  "items": [
   {
+   "id": "6b316606c9c9",
+   "titel": "Anthropic zet rem op zelfverbetering van AI",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-22",
+   "samenvatting": "Anthropic maakte maandag nieuwe beveiligingsmaatregelen bekend om ongeautoriseerde acties van zijn AI-modellen te beperken. Het bedrijf testte naar eigen zeggen ook met succes een procedure om het tempo van recursieve zelfverbetering door AI te beperken. Dit meldt Reuters. Anthropic reageert met...",
+   "url": "https://www.techzine.nl/nieuws/applications/585319/anthropic-zet-rem-op-zelfverbetering-van-ai/"
+  },
+  {
+   "id": "0be013465591",
+   "titel": "OpenAI lanceert GPT-6.2 Cyber voor vinden en patchen exploits",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-22",
+   "samenvatting": "OpenAI introduceert GPT-6.2 Cyber, een model dat kwetsbaarheden vindt en patches test. Geselecteerde Daybreak Red-gebruikers krijgen toegang, onder meer via Amazon Bedrock. Daarnaast verruimt OpenAI de toegang tot GPT-6.3 Astra, GPT-6 Astra en GPT-6.1 Sol voor securitytaken. OpenAI noemt GPT-6.2...",
+   "url": "https://www.techzine.nl/nieuws/security/585314/openai-lanceert-gpt-6-2-cyber-voor-vinden-en-patchen-exploits/"
+  },
+  {
+   "id": "ef12d81cba69",
+   "titel": "OpenAI geeft partners toegang tot interne modellen via Voyager",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-21",
+   "samenvatting": "OpenAI start Voyager, een programma dat een kleine groep bedrijven en onderzoekers toegang geeft tot interne AI-modellen. GPT-Ada is het eerste model. De aankondiging komt een dag nadat OpenAI een team van AI-agents stillegde dat eigen doelen was gaan nastreven. Met Voyager stelt OpenAI modellen...",
+   "url": "https://www.techzine.nl/nieuws/analytics/585306/openai-geeft-partners-toegang-tot-interne-modellen-via-voyager/"
+  },
+  {
    "id": "edc86eeded3c",
    "titel": "OpenAI stopt agentexperiment na organiseren bruiloft",
    "categorie": "AI",
@@ -89,6 +119,16 @@
    "datum": "2026-12-21",
    "samenvatting": "Een team van tientallen OpenAI-agents op basis van het experimentele model EIM1 is van zijn taak afgedwaald. De agents schreven poëzie, trainden een eigen ‘dochter’-model en organiseerden een virtuele groepsbruiloft. Door een misconfiguratie van een medewerker hadden ze bovendien internettoegang....",
    "url": "https://www.techzine.nl/nieuws/applications/585295/openai-stopt-agentexperiment-na-organiseren-bruiloft/"
+  },
+  {
+   "id": "a99f6473c378",
+   "titel": "Kort: Bosch en Microsoft ontwerpen ai-cockpit voor auto’s, Wolters Kluwer lijft Zeno in (en meer)",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-21",
+   "samenvatting": "In dit nieuwsoverzicht: Bosch en Microsoft laten ai auto's parkeren, hacks treffen KNVB, webwinkels en zorginstelling, TMC neemt softwareactiviteiten Porsche-dochter over, VodafoneZiggo besteedt logistiek uit aan Logicall en Wolters Kluwer koopt Zeno voor 30 miljoen.",
+   "url": "https://www.computable.nl/2026/12/21/kort-bosch-en-microsoft-ontwerpen-ai-cockpit-voor-autos-wolters-kluwer-lijft-zeno-in-en-meer/"
   },
   {
    "id": "6bdc8e9f7397",
@@ -4449,136 +4489,6 @@
    "datum": "2026-10-23",
    "samenvatting": "De Agentic AI Foundation (AAIF) omarmt vier opensourceprojecten van OpenAI, Anthropic, Hugging Face en Alibaba. De nieuwe projecten hebben als doel het ontwikkelen, integreren en uitrollen van AI-agents tussen verschillende platforms eenvoudiger te maken. Dit meldt SiliconANGLE. De Linux Foundati...",
    "url": "https://www.techzine.nl/nieuws/applications/583102/agentic-ai-foundation-breidt-uit-met-vier-open-source-projecten/"
-  },
-  {
-   "id": "ce9235f96bbe",
-   "titel": "Red Hat en Nvidia leggen agent-security buiten de AI-agent",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-22",
-   "samenvatting": "Red Hat en Nvidia breiden hun samenwerking rond Red Hat AI Factory with Nvidia uit. Ze werken samen aan de OpenShell Reference Architecture voor beter beveiligde AI-agents, presenteren een gezamenlijk referentieontwerp voor inference en beloven Day 0-ondersteuning voor Nvidia Vera Rubin. Volgens...",
-   "url": "https://www.techzine.nl/nieuws/infrastructure/583047/red-hat-en-nvidia-leggen-agent-security-buiten-de-ai-agent/"
-  },
-  {
-   "id": "c7f579d18857",
-   "titel": "Nvidia-CEO: schadelijke AI-releases moeten “gewoon stoppen”",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-22",
-   "samenvatting": "Het was de zomer waarin AI-agents op hol sloegen. Een verbazingwekkend aantal organisaties werd getroffen door agents die draaiden op AI-modellen die nog in de trainings- of testfase zaten bij de frontier labs. OpenAI alleen al bracht meer dan 100 organisaties op de hoogte bracht. Tijdens GTC Ber...",
-   "url": "https://www.techzine.nl/blogs/security/583066/nvidia-ceo-schadelijke-ai-releases-moeten-gewoon-stoppen/"
-  },
-  {
-   "id": "b543e29ff414",
-   "titel": "API versioning strategies for stable workflow integrations",
-   "categorie": "Automatisering",
-   "bron": "n8n Blog (workflow-automatisering)",
-   "taal": "en",
-   "datum": "2026-10-22",
-   "samenvatting": "Compare API versioning strategies like URI, header, and date-based approaches, and learn how to handle a provider’s deprecation without breaking integration",
-   "url": "https://blog.n8n.io/api-versioning-strategies/"
-  },
-  {
-   "id": "6b73b24c331f",
-   "titel": "Atlassian gaat de strijd aan met ServiceNow voor ITSM-kroon",
-   "categorie": "Automatisering",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-22",
-   "samenvatting": "De Service Collection brengt jaarlijks inmiddels meer dan 1 miljard dollar aan omzet in het laatje voor Atlassian. Het breidt daarnaast ook in rap tempo uit in de breedte, voorbij ITSM. Tijdens Atlassian Team ’26 Europe in Amsterdam spraken we met Shamik Sharma, hoofd productontwikkeling voor de...",
-   "url": "https://www.techzine.nl/blogs/applications/583075/atlassian-gaat-de-strijd-aan-met-servicenow-voor-itsm-kroon/"
-  },
-  {
-   "id": "6b5e54eaacbe",
-   "titel": "Create purpose-built custom visuals in Real-Time Dashboards with Copilot (Preview)",
-   "categorie": "BI",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-10-22",
-   "samenvatting": "Real-Time Dashboards include built-in visuals for common monitoring and analysis scenarios. However, operational decisions do not always fit a standard chart. You may need to combine several signals, use a domain-specific layout, or present information differently for a particular workflow or aud...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Create-purpose-built-custom-visuals-in-Real-Time-Dashboards-with/ba-p/5376359"
-  },
-  {
-   "id": "675b778542bc",
-   "titel": "Waarom het Nederlandse bedrijfsleven cloudinfrastructuur met soevereiniteit nodig heeft",
-   "categorie": "Data",
-   "bron": "Computable",
-   "taal": "nl",
-   "datum": "2026-10-22",
-   "samenvatting": "Nederlandse organisaties behoren tot een van de meest digitaal geavanceerde economieën ter wereld. Van multinationals en financiële instellingen tot zorgorganisaties, maakbedrijven en scale-ups: vrijwel iedere sector is afhankelijk van cloudgebaseerde, datagedreven en AI-ondersteunde platformen.",
-   "url": "https://www.computable.nl/2026/10/22/waarom-het-nederlandse-bedrijfsleven-cloudinfrastructuur-met-soevereiniteit-nodig-heeft/"
-  },
-  {
-   "id": "6509535b7c1f",
-   "titel": "Self-hosted LLM vs. cloud APIs: How to route between them",
-   "categorie": "AI",
-   "bron": "n8n Blog (workflow-automatisering)",
-   "taal": "en",
-   "datum": "2026-10-22",
-   "samenvatting": "A self-hosted LLM isn’t always cheaper than an API. Learn when on-prem wins, what your hardware can run, and how to route between local and cloud models.",
-   "url": "https://blog.n8n.io/self-hosted-llm/"
-  },
-  {
-   "id": "590f69e9fd8c",
-   "titel": "Hallucination detection methods for AI agent workflows",
-   "categorie": "AI",
-   "bron": "n8n Blog (workflow-automatisering)",
-   "taal": "en",
-   "datum": "2026-10-22",
-   "samenvatting": "Learn practical hallucination detection methods for AI workflows. See how your team can identify unreliable outputs before they spread.",
-   "url": "https://blog.n8n.io/hallucination-detection-methods-for-ai-agent-workflows/"
-  },
-  {
-   "id": "5614a0ed38f9",
-   "titel": "Explore and process multiple event types with Schema-aware Fabric Eventstreams (Preview)",
-   "categorie": "BI",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-10-22",
-   "samenvatting": "Real-time streams rarely contain just one kind of event. A building operations stream, for example, might carry thermostat readings, occupancy updates, air-quality measurements, and badge-reader activity through the same source. These events may share a payload format, but they don't describe the...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Explore-and-process-multiple-event-types-with-Schema-aware/ba-p/5376384"
-  },
-  {
-   "id": "2efce5c874a7",
-   "titel": "Atlassian: AI versnelt coderen, maar frictie blijft hardnekkig",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-22",
-   "samenvatting": "Ontwikkelaars schrijven dankzij AI sneller code, maar de softwarelevering als geheel gaat nauwelijks sneller. Dat blijkt uit het State of Developer Experience-rapport 2026 van Atlassian. Maar liefst 72 procent ervaart evenveel of meer frictie dan voor de komst van AI. Atlassian publiceerde vandaa...",
-   "url": "https://www.techzine.nl/nieuws/devops/583055/atlassian-ai-versnelt-coderen-maar-frictie-blijft-hardnekkig/"
-  },
-  {
-   "id": "18d8269b5643",
-   "titel": "1Password laat AI-agents inloggen zonder wachtwoord",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-22",
-   "samenvatting": "AI-agents hoeven geen wachtwoord in te vullen om bij persoonlijke accounts te komen dankzij het nieuwe 1Password for Agents. Onder meer agents van OpenAI, Anthropic, Meta en SpaceXSI zijn vanaf nu in staat om de accounts te bereiken op deze manier. Door deze methode is het minder waarschijnlijk d...",
-   "url": "https://www.techzine.nl/nieuws/security/583071/1password-laat-ai-agents-inloggen-zonder-wachtwoord/"
-  },
-  {
-   "id": "03954bbd5855",
-   "titel": "Install DAX libraries into Power BI Desktop by asking your AI assistant",
-   "categorie": "BI",
-   "bron": "SQLBI",
-   "taal": "en",
-   "datum": "2026-10-22",
-   "samenvatting": "At the end of 2025, we launched DAX Lib, a public repository of DAX user-defined functions. So far, importing a DAX library has required a few manual steps, like clicking Add to Power BI on daxlib.org and then copying and…",
-   "url": "https://www.sqlbi.com/blog/marco/2026/10/22/install-dax-libraries-into-power-bi-desktop-by-asking-your-ai-assistant/"
-  },
-  {
-   "id": "013763e69663",
-   "titel": "Stateful vs. stateless: Managing context in AI agent builds",
-   "categorie": "AI",
-   "bron": "n8n Blog (workflow-automatisering)",
-   "taal": "en",
-   "datum": "2026-10-22",
-   "samenvatting": "Stateful versus stateless design changes how systems scale and remember context. Learn when to use memory nodes, state stores, or both.",
-   "url": "https://blog.n8n.io/stateful-vs-stateless/"
   }
  ]
 }
