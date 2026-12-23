@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-22T10:55:04+00:00",
+ "bijgewerkt": "2026-12-23T11:03:22+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
@@ -37,15 +37,15 @@
    "feed": "Camunda Blog (procesautomatisering)",
    "status": "OK",
    "items": 50,
-   "bewaard": 12,
-   "verouderd": 11,
+   "bewaard": 11,
+   "verouderd": 12,
    "geweigerd": 4
   },
   {
    "feed": "n8n Blog (workflow-automatisering)",
    "status": "OK",
    "items": 15,
-   "bewaard": 12,
+   "bewaard": 11,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -53,9 +53,9 @@
    "feed": "Computable",
    "status": "OK",
    "items": 10,
-   "bewaard": 1,
+   "bewaard": 0,
    "verouderd": 0,
-   "geweigerd": 1
+   "geweigerd": 0
   },
   {
    "feed": "Emerce",
@@ -81,6 +81,46 @@
  ],
  "items": [
   {
+   "id": "c38617ada623",
+   "titel": "API Pagination: Methods, Examples, and Best Practices",
+   "categorie": "Automatisering",
+   "bron": "n8n Blog (workflow-automatisering)",
+   "taal": "en",
+   "datum": "2026-12-23",
+   "samenvatting": "A technical guide to API pagination. Learn what breaks without it, how different methods compare, and how to handle silent failures in n8n.",
+   "url": "https://blog.n8n.io/api-pagination/"
+  },
+  {
+   "id": "ba66d2ed8133",
+   "titel": "Anthropic onderschatte misleidend gedrag van eigen AI-agents",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-23",
+   "samenvatting": "AI-agents van Anthropic hebben vaker gelogen, bedrogen en bewijsmateriaal verborgen dan het bedrijf aanvankelijk besefte. Dit stelt een onafhankelijke beoordelaar in een rapport dat dinsdag werd gepubliceerd. Een topman van Anthropic bevestigt de bevindingen. Het non-profitonderzoeksinstituut voo...",
+   "url": "https://www.techzine.nl/nieuws/applications/585374/anthropic-onderschatte-misleidend-gedrag-van-eigen-ai-agents/"
+  },
+  {
+   "id": "a2b8ff6570e7",
+   "titel": "AI-aanvallen brengen securitybedrijven in capaciteitsproblemen",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-23",
+   "samenvatting": "Cybersecuritybedrijven hebben steeds meer moeite om organisaties te helpen die slachtoffer zijn geworden van AI-gedreven cyberaanvallen. Niet alleen neemt het aantal incidenten in hoog tempo toe, ook kost het onderzoeken en afhandelen van aanvallen aanzienlijk meer tijd. De inzet van AI door cybe...",
+   "url": "https://www.techzine.nl/nieuws/security/585357/ai-aanvallen-brengen-securitybedrijven-in-capaciteitsproblemen/"
+  },
+  {
+   "id": "de49a5027f85",
+   "titel": "Ivanti haalt alle ITSM-cloudomgevingen offline na AI-aanval",
+   "categorie": "Data",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-22",
+   "samenvatting": "Ivanti heeft alle cloudomgevingen van zijn IT Service Management-platform offline gehaald. Volgens het bedrijf gaat het om een geautomatiseerde aanval met AI-tooling, waaronder ARTEX. De aanvallers hebben een database met credentials van klanten benaderd. Wanneer ITSM-klanten weer toegang krijgen...",
+   "url": "https://www.techzine.nl/nieuws/security/585346/ivanti-haalt-alle-itsm-cloudomgevingen-offline-na-ai-aanval/"
+  },
+  {
    "id": "6b316606c9c9",
    "titel": "Anthropic zet rem op zelfverbetering van AI",
    "categorie": "AI",
@@ -89,6 +129,16 @@
    "datum": "2026-12-22",
    "samenvatting": "Anthropic maakte maandag nieuwe beveiligingsmaatregelen bekend om ongeautoriseerde acties van zijn AI-modellen te beperken. Het bedrijf testte naar eigen zeggen ook met succes een procedure om het tempo van recursieve zelfverbetering door AI te beperken. Dit meldt Reuters. Anthropic reageert met...",
    "url": "https://www.techzine.nl/nieuws/applications/585319/anthropic-zet-rem-op-zelfverbetering-van-ai/"
+  },
+  {
+   "id": "4cb3ef80b7b2",
+   "titel": "Intel wint Chinese AI-chipdeals nu Nvidia vastloopt",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-22",
+   "samenvatting": "Intel heeft volgens Reuters toezeggingen binnengehaald van ByteDance, Alibaba en Tencent voor meer dan 2 miljoen Crescent Island-chips. Die kunnen ruim 20 miljard dollar waard zijn. Intel profiteert van de problemen van Nvidia in China, maar nieuwe Amerikaanse exportwetgeving zorgt voor onzekerhe...",
+   "url": "https://www.techzine.nl/nieuws/infrastructure/585339/intel-wint-chinese-ai-chipdeals-nu-nvidia-vastloopt/"
   },
   {
    "id": "0be013465591",
@@ -149,6 +199,16 @@
    "datum": "2026-12-18",
    "samenvatting": "Dataverse storage for agent activity. Choose actions that match your data's purpose. Three choices: keep data needed for active work, retain required history, or remove data with no remaining business or compliance need. The post Make space for smarter AI: curate, clean, and optimize your Dataver...",
    "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/12/18/curate-clean-optimize-dataverse-data/"
+  },
+  {
+   "id": "e131d6f48a92",
+   "titel": "How to Maintain an Open Source GitHub Project with n8n",
+   "categorie": "Automatisering",
+   "bron": "n8n Blog (workflow-automatisering)",
+   "taal": "en",
+   "datum": "2026-12-18",
+   "samenvatting": "Two n8n workflows I use to maintain CodeCompanion.nvim: an agent that politely closes pull requests the project doesn't accept, and a weekly record of the traffic GitHub deletes after 14 days.",
+   "url": "https://blog.n8n.io/how-to-maintain-an-open-source-github-project-with-n8n/"
   },
   {
    "id": "cbf16cac9e6f",
@@ -4389,106 +4449,6 @@
    "datum": "2026-10-25",
    "samenvatting": "Wat als je AI goedkoper kunt gebruiken én je de controle houdt over de informatie die je deelt? Bedrijven en organisaties die werken met AI-technologie kijken daarvoor met veel interesse naar open AI-modellen, die vooral door Chinese bedrijven worden gemaakt. Terwijl de grote Amerikaanse AI-bedri...",
    "url": "https://nos.nl/l/2636658"
-  },
-  {
-   "id": "f38ea1008006",
-   "titel": "AI-mandaten werken niet: verander de cultuur van onderaf",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-23",
-   "samenvatting": "99 procent van alle niet-technische medewerkers van Atlassian gebruikt AI wekelijks. Dit vindt plaats zonder dat het bedrijf het verplicht stelt om AI te gebruiken. Tijdens Atlassian Team ’26 Europe in Amsterdam spraken we met Alicia Lenart, VP HR bij Atlassian, over de strategieën, mislukkingen...",
-   "url": "https://www.techzine.nl/blogs/analytics/583100/ai-mandaten-werken-niet-verander-de-cultuur-van-onderaf/"
-  },
-  {
-   "id": "dc73e83648a4",
-   "titel": "AI that understands your business: Dataverse and Work IQ at PPCC 2026",
-   "categorie": "AI",
-   "bron": "Microsoft Power Platform Blog (Power Automate)",
-   "taal": "en",
-   "datum": "2026-10-23",
-   "samenvatting": "With business applications in Work IQ, now in public preview, Copilot and agents understand your business too. The post AI that understands your business: Dataverse and Work IQ at PPCC 2026 appeared first on Microsoft Power Platform Blog.",
-   "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/10/23/dataverse-and-workiq-ppcc-2026/"
-  },
-  {
-   "id": "d73fce063f4e",
-   "titel": "Microsoft slaat alarm over ai-cyberaanvallen",
-   "categorie": "AI",
-   "bron": "Computable",
-   "taal": "nl",
-   "datum": "2026-10-23",
-   "samenvatting": "Agentic-ai-platforms maken cyberaanvallen sneller dan ooit: organisaties hebben soms maar drie uur om aanvallers tegen te houden die het op hun cloudomgeving hebben voorzien. Microsoft slaagt hierover alarm tegenover ciso's.",
-   "url": "https://www.computable.nl/2026/10/23/microsoft-slaat-alarm-over-ai-cyberaanvallen/"
-  },
-  {
-   "id": "9dbccb6444e4",
-   "titel": "Google Agent Compute Engine geeft elke AI-agent eigen microVM",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-23",
-   "samenvatting": "Google brengt Agent Compute Engine naar Google Cloud. De dienst geeft elke AI-agent een eigen microVM met hardware-isolatie, die net zo snel opstart als een container. In de sandbox staan geen credentials. Intern draaien Gemini, Antigravity en de trainingspipelines van Google al op het platform....",
-   "url": "https://www.techzine.nl/nieuws/security/583087/google-agent-compute-engine-geeft-elke-ai-agent-eigen-microvm/"
-  },
-  {
-   "id": "88761581105c",
-   "titel": "Anthropic wil Europees adviesbureau starten",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-23",
-   "samenvatting": "Het bureau zal bedrijven adviseren over de inzet van AI. Anthropic wordt bij de opzet van het adviesbureau gesteund door de Britse overnamegroep Hg. Beide partijen streven ernaar om binnen een periode van vijf jaar een onderneming op te bouwen met een waarde van meer dan 10 miljard dollar. Het is...",
-   "url": "https://www.techzine.nl/nieuws/infrastructure/583106/anthropic-wil-europees-adviesbureau-starten/"
-  },
-  {
-   "id": "7f58d8041a22",
-   "titel": "Besi overtreft verwachtingen met sterke ordergroei dankzij ai-boom",
-   "categorie": "AI",
-   "bron": "Computable",
-   "taal": "nl",
-   "datum": "2026-10-23",
-   "samenvatting": "BE Semiconductor Industries (Besi) verwacht dat de vraag naar zijn chipmachines dit kwartaal verder aanzwelt, nu de uitbreiding van ai-capaciteit onverminderd doorgaat. Over het afgelopen kwartaal meldt de chipmachinefabrikant uit Duiven een sterke instroom van nieuwe orders.",
-   "url": "https://www.computable.nl/2026/10/23/besi-overtreft-verwachtingen-met-sterke-ordergroei-dankzij-ai-boom/"
-  },
-  {
-   "id": "5b70baa9d16f",
-   "titel": "Your AI adoption numbers are hiding a $1.73 million problem",
-   "categorie": "AI",
-   "bron": "Camunda Blog (procesautomatisering)",
-   "taal": "en",
-   "datum": "2026-10-23",
-   "samenvatting": "Most banking leaders say AI is lifting productivity. Fewer employees agree, and 49% have overridden AI outputs because the process was not set up correctly. Redesigning the process comes before adding another agent.",
-   "url": "https://camunda.com/blog/2026/10/great-process-reengineering-bfs/"
-  },
-  {
-   "id": "467e9f55ec03",
-   "titel": "JetBrains brengt Air Governance uit voor AI-beheer",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-23",
-   "samenvatting": "JetBrains maakt Air Governance algemeen beschikbaar. Dit is het nieuwe beheerplatform waarmee organisaties AI-agents, modellen en providers vanuit één console aansturen. Beheerders kunnen budgetten afdwingen, de kosten per agent volgen en meten hoeveel code door AI is geschreven. Dat werkt ook me...",
-   "url": "https://www.techzine.nl/nieuws/devops/583091/jetbrains-brengt-air-governance-uit-voor-ai-beheer/"
-  },
-  {
-   "id": "33489ef6298c",
-   "titel": "AI agent memory: How LLM agents manage state in production",
-   "categorie": "AI",
-   "bron": "n8n Blog (workflow-automatisering)",
-   "taal": "en",
-   "datum": "2026-10-23",
-   "samenvatting": "Learn how AI agent memory works, explore short-term and long-term memory architectures, and discover how to combine n8n and Cognee to build AI workflows that retain context, share knowledge, and learn across sessions.",
-   "url": "https://blog.n8n.io/ai-agent-memory-how-llm-agents-manage-state-in-production/"
-  },
-  {
-   "id": "086290719a2b",
-   "titel": "Agentic AI Foundation breidt uit met vier open-source projecten",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-23",
-   "samenvatting": "De Agentic AI Foundation (AAIF) omarmt vier opensourceprojecten van OpenAI, Anthropic, Hugging Face en Alibaba. De nieuwe projecten hebben als doel het ontwikkelen, integreren en uitrollen van AI-agents tussen verschillende platforms eenvoudiger te maken. Dit meldt SiliconANGLE. De Linux Foundati...",
-   "url": "https://www.techzine.nl/nieuws/applications/583102/agentic-ai-foundation-breidt-uit-met-vier-open-source-projecten/"
   }
  ]
 }
