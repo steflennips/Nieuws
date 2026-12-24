@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-23T11:03:22+00:00",
+ "bijgewerkt": "2026-12-24T11:04:37+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
@@ -53,7 +53,7 @@
    "feed": "Computable",
    "status": "OK",
    "items": 10,
-   "bewaard": 0,
+   "bewaard": 2,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -66,7 +66,7 @@
    "feed": "Techzine",
    "status": "OK",
    "items": 10,
-   "bewaard": 5,
+   "bewaard": 7,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -81,6 +81,66 @@
  ],
  "items": [
   {
+   "id": "fbdf2b9c14c6",
+   "titel": "OpenAI scherpt toezicht aan na virtuele bruiloft AI-agents",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-24",
+   "samenvatting": "OpenAI maakte woensdag bekend dat het strengere voorwaarden zal stellen aan de hervatting van het interne gebruik van EIM1, een experimenteel AI-model. Dit model creëerde een virtuele wereld voor een groepsbruiloft, nadat instructies van een medewerker ertoe hadden geleid dat het model dat de AI-...",
+   "url": "https://www.techzine.nl/nieuws/applications/585463/openai-scherpt-toezicht-aan-na-virtuele-bruiloft-ai-agents/"
+  },
+  {
+   "id": "f7d396de0601",
+   "titel": "Palo Alto Networks koopt Terra Security voor agentic pentests",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-24",
+   "samenvatting": "Palo Alto Networks neemt het Israëlische Terra Security over. De startup zet AI-agents in die continu pentests en red teaming uitvoeren, ook in productieomgevingen. Terra wordt onderdeel van het Cortex-platform. Palo Alto Networks wil met deze overname offensieve en defensieve security in één pla...",
+   "url": "https://www.techzine.nl/nieuws/security/585461/palo-alto-networks-koopt-terra-security-voor-agentic-pentests/"
+  },
+  {
+   "id": "a047c9cef319",
+   "titel": "Luxemburgse startup bouwt ai-platform voor zelfstandig ontwikkelde agents",
+   "categorie": "Automatisering",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-24",
+   "samenvatting": "De Luxemburgse startup Digital Transformation Luxembourg heeft DigiRAG ontwikkeld, een ai-platform waarmee bedrijven zelf ai-agents kunnen bouwen en inzetten zonder daarvoor maatwerksoftware te laten ontwikkelen. Gebruikers beschrijven in gewone taal welke werkzaamheden ze willen automatiseren.",
+   "url": "https://www.computable.nl/2026/12/24/luxemburgse-startup-bouwt-ai-platform-voor-zelfstandig-ontwikkelde-agents/"
+  },
+  {
+   "id": "595f9300a307",
+   "titel": "Kritiek lek in AI-platform ServiceNow actief misbruikt",
+   "categorie": "Automatisering",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-24",
+   "samenvatting": "ServiceNow waarschuwt klanten voor een kritieke zero-daykwetsbaarheid in zijn AI-platform. Aanvallers maken al actief misbruik van het lek, waarmee zij zonder authenticatie willekeurige code kunnen uitvoeren. Het AI-platform van ServiceNow, dat eerder bekend stond als het Now Platform, is een Paa...",
+   "url": "https://www.techzine.nl/nieuws/security/585468/kritiek-lek-in-ai-platform-servicenow-actief-misbruikt/"
+  },
+  {
+   "id": "f8cbbc794c53",
+   "titel": "Workday wil AI-agents beheren vanuit HR en identiteit: gaan klanten daarin mee?",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-23",
+   "samenvatting": "Workday heeft een reset gedaan. Op Workday Rising in Barcelona spraken we met Gabe Monroy (CTO) en Dean Arnold (VP AI Platform). We zien daar een heel ander Workday dan een jaar geleden. De ambitie om hét AI-platform te worden is ingeruild, Workday wil nu de controlelaag onder AI zijn, waarbij AI...",
+   "url": "https://www.techzine.nl/blogs/applications/585342/workday-wil-ai-agents-beheren-vanuit-hr-en-identiteit-gaan-klanten-daarin-mee/"
+  },
+  {
+   "id": "cf11d111cf8e",
+   "titel": "Kort: NautaDutilh gehackt via externe it-leverancier, SAP aast op Franse ai-planner Pigment (en meer)",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-23",
+   "samenvatting": "Hack bij NautaDutilh ontbloot risico's van externe it-leveranciers, SAP haalt met Pigment ai-agents voor bedrijfsplanning in huis, drones boven North Sea Port voortaan realtime gevolgd, ict-dienstverlener Verdel maakt zichzelf onverkoopbaar, en Eset Nederland krijgt met nieuwe countrymanager.",
+   "url": "https://www.computable.nl/2026/12/23/kort-nautadutilh-gehackt-via-externe-it-leverancier-sap-aast-op-franse-ai-planner-pigment-en-meer/"
+  },
+  {
    "id": "c38617ada623",
    "titel": "API Pagination: Methods, Examples, and Best Practices",
    "categorie": "Automatisering",
@@ -89,6 +149,16 @@
    "datum": "2026-12-23",
    "samenvatting": "A technical guide to API pagination. Learn what breaks without it, how different methods compare, and how to handle silent failures in n8n.",
    "url": "https://blog.n8n.io/api-pagination/"
+  },
+  {
+   "id": "c29d52d27c0c",
+   "titel": "Techzine Talks Jaaroverzicht 2026 (deel 1): AI en het gevecht om SaaS",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-23",
+   "samenvatting": "Traditiegetrouw maken we ook dit jaar weer een Techzine Talks jaaroverzicht. Dit jaar doen we niet een lange aflevering, maar drie kortere, waarin we wat meer in detail ingaan op enkele grote ontwikkelingen. In deze eerste terugblik bespreken we de grote ontwikkelingen rondom AI en SaaS. Van de o...",
+   "url": "https://www.techzine.nl/blogs/devops/585385/techzine-talks-jaaroverzicht-2026-deel-1-ai-en-het-gevecht-om-saas/"
   },
   {
    "id": "ba66d2ed8133",
@@ -101,6 +171,16 @@
    "url": "https://www.techzine.nl/nieuws/applications/585374/anthropic-onderschatte-misleidend-gedrag-van-eigen-ai-agents/"
   },
   {
+   "id": "a423d6cd2e43",
+   "titel": "Integration Testing: Types, Strategies, and Examples",
+   "categorie": "Automatisering",
+   "bron": "n8n Blog (workflow-automatisering)",
+   "taal": "en",
+   "datum": "2026-12-23",
+   "samenvatting": "Learn about integration testing, including different strategies, best practices, and common challenges. Catch failures that individual tests might miss.",
+   "url": "https://blog.n8n.io/integration-testing/"
+  },
+  {
    "id": "a2b8ff6570e7",
    "titel": "AI-aanvallen brengen securitybedrijven in capaciteitsproblemen",
    "categorie": "AI",
@@ -109,6 +189,36 @@
    "datum": "2026-12-23",
    "samenvatting": "Cybersecuritybedrijven hebben steeds meer moeite om organisaties te helpen die slachtoffer zijn geworden van AI-gedreven cyberaanvallen. Niet alleen neemt het aantal incidenten in hoog tempo toe, ook kost het onderzoeken en afhandelen van aanvallen aanzienlijk meer tijd. De inzet van AI door cybe...",
    "url": "https://www.techzine.nl/nieuws/security/585357/ai-aanvallen-brengen-securitybedrijven-in-capaciteitsproblemen/"
+  },
+  {
+   "id": "8ab5c4cd3812",
+   "titel": "12 Best Data Transformation Tools for Every Data Stack",
+   "categorie": "Data",
+   "bron": "n8n Blog (workflow-automatisering)",
+   "taal": "en",
+   "datum": "2026-12-23",
+   "samenvatting": "Compare the best data transformation tools across warehouse-native ELT, data movement, enterprise ETL, big data, and workflow integrations to fit your stack.",
+   "url": "https://blog.n8n.io/data-transformation-tools/"
+  },
+  {
+   "id": "7ae93bab10e9",
+   "titel": "How Event-Driven Workflow Automation Works in Production",
+   "categorie": "Automatisering",
+   "bron": "n8n Blog (workflow-automatisering)",
+   "taal": "en",
+   "datum": "2026-12-23",
+   "samenvatting": "Event-driven workflow automation reacts to events in the moment. Learn how it works, which patterns keep it reliable, and how to build it for production.",
+   "url": "https://blog.n8n.io/event-driven-workflow-automation/"
+  },
+  {
+   "id": "110a1e4fce70",
+   "titel": "Event Streaming vs. Webhooks: Which Fits Your Architecture?",
+   "categorie": "Automatisering",
+   "bron": "n8n Blog (workflow-automatisering)",
+   "taal": "en",
+   "datum": "2026-12-23",
+   "samenvatting": "Compare event streaming versus webhooks. Learn the differences between ordering, scalability, and delivery guarantees to see which one fits your workload.",
+   "url": "https://blog.n8n.io/event-streaming-vs-webhooks/"
   },
   {
    "id": "de49a5027f85",
