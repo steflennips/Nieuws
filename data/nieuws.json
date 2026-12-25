@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-24T11:04:37+00:00",
+ "bijgewerkt": "2026-12-25T11:14:53+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
@@ -66,7 +66,7 @@
    "feed": "Techzine",
    "status": "OK",
    "items": 10,
-   "bewaard": 7,
+   "bewaard": 5,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -74,7 +74,7 @@
    "feed": "NOS Tech",
    "status": "OK",
    "items": 20,
-   "bewaard": 5,
+   "bewaard": 4,
    "verouderd": 0,
    "geweigerd": 1
   }
@@ -111,6 +111,16 @@
    "url": "https://www.computable.nl/2026/12/24/luxemburgse-startup-bouwt-ai-platform-voor-zelfstandig-ontwikkelde-agents/"
   },
   {
+   "id": "674e39d12629",
+   "titel": "‘Bedrijven moeten ai niet alleen inzetten om efficiënter te werken’",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-24",
+   "samenvatting": "Veel bedrijven geloven in ai, maar benutten de mogelijkheden ervan onvoldoende. Volgens Jelle Prins, medeoprichter van ai-biotechbedrijf Cradle en medeauteur van het Nationale AI Deltaplan, moeten ondernemingen verder kijken dan kostenbesparing en efficiëntere processen.",
+   "url": "https://www.computable.nl/2026/12/24/bedrijven-moeten-ai-niet-alleen-inzetten-om-efficienter-te-werken/"
+  },
+  {
    "id": "595f9300a307",
    "titel": "Kritiek lek in AI-platform ServiceNow actief misbruikt",
    "categorie": "Automatisering",
@@ -119,6 +129,16 @@
    "datum": "2026-12-24",
    "samenvatting": "ServiceNow waarschuwt klanten voor een kritieke zero-daykwetsbaarheid in zijn AI-platform. Aanvallers maken al actief misbruik van het lek, waarmee zij zonder authenticatie willekeurige code kunnen uitvoeren. Het AI-platform van ServiceNow, dat eerder bekend stond als het Now Platform, is een Paa...",
    "url": "https://www.techzine.nl/nieuws/security/585468/kritiek-lek-in-ai-platform-servicenow-actief-misbruikt/"
+  },
+  {
+   "id": "337aa8869bf6",
+   "titel": "Dreigt Nederland zijn digitale koppositie te verliezen in het AI-tijdperk?",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-24",
+   "samenvatting": "Nederland behoort tot de digitale koplopers van Europa. Toch aarzelen veel bedrijven om op grotere schaal in AI te investeren. Komt dat door een gebrek aan ambitie in de bestuurskamer? Of is die terughoudendheid begrijpelijk zolang er nog veel onzekerheid is over de kosten en opbrengsten van AI?...",
+   "url": "https://www.techzine.nl/experts/infrastructure/585365/dreigt-nederland-zijn-digitale-koppositie-te-verliezen-in-het-ai-tijdperk/"
   },
   {
    "id": "f8cbbc794c53",
@@ -4549,16 +4569,6 @@
    "datum": "2026-10-26",
    "samenvatting": "The Fabric Notebook Toolkit (Preview) helps developers shorten the feedback loop between writing code and validating it with live notebook results. It connects coding agents to Microsoft Fabric notebooks through a command-line interface (CLI) that runs in the terminal alongside tools such as Clau...",
    "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Connect-coding-agents-to-Fabric-notebooks-with-FNTK-Preview/ba-p/5375986"
-  },
-  {
-   "id": "fd4462bf875e",
-   "titel": "Goedkoper en meer controle: bedrijven kijken met interesse naar Chinese AI",
-   "categorie": "AI",
-   "bron": "NOS Tech",
-   "taal": "nl",
-   "datum": "2026-10-25",
-   "samenvatting": "Wat als je AI goedkoper kunt gebruiken én je de controle houdt over de informatie die je deelt? Bedrijven en organisaties die werken met AI-technologie kijken daarvoor met veel interesse naar open AI-modellen, die vooral door Chinese bedrijven worden gemaakt. Terwijl de grote Amerikaanse AI-bedri...",
-   "url": "https://nos.nl/l/2636658"
   }
  ]
 }
