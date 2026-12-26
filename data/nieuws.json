@@ -1,12 +1,12 @@
 {
- "bijgewerkt": "2026-12-25T11:14:53+00:00",
+ "bijgewerkt": "2026-12-26T10:44:39+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
    "status": "OK",
    "items": 20,
-   "bewaard": 12,
-   "verouderd": 5,
+   "bewaard": 11,
+   "verouderd": 6,
    "geweigerd": 0
   },
   {
@@ -37,8 +37,8 @@
    "feed": "Camunda Blog (procesautomatisering)",
    "status": "OK",
    "items": 50,
-   "bewaard": 11,
-   "verouderd": 12,
+   "bewaard": 10,
+   "verouderd": 13,
    "geweigerd": 4
   },
   {
@@ -53,7 +53,7 @@
    "feed": "Computable",
    "status": "OK",
    "items": 10,
-   "bewaard": 2,
+   "bewaard": 3,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -66,7 +66,7 @@
    "feed": "Techzine",
    "status": "OK",
    "items": 10,
-   "bewaard": 5,
+   "bewaard": 6,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -80,6 +80,26 @@
   }
  ],
  "items": [
+  {
+   "id": "9e26cd54f5fb",
+   "titel": "In 2027 draait AI in HR om context",
+   "categorie": "Automatisering",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-25",
+   "samenvatting": "Werkgevers gebruiken AI om cv’s te beoordelen en kandidaten automatisch aan vacatures te koppelen. Sollicitanten zetten AI in om hun cv aan te passen en sollicitaties te schrijven. Het gevolg is dat “robots met elkaar gaan praten”. Zo ontstaat een wapenwedloop die het aantal reacties kan vergrote...",
+   "url": "https://www.techzine.nl/experts/applications/585388/in-2027-draait-ai-in-hr-om-context/"
+  },
+  {
+   "id": "437b7cb9d6a3",
+   "titel": "Koning Willem-Alexander waarschuwt voor risico’s ai",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-25",
+   "samenvatting": "Koning Willem-Alexander maakt zich zorgen over de snelle opmars van kunstmatige intelligentie (ai). In zijn kersttoespraak waarschuwde hij vrijdagmiddag voor de gevolgen van intelligente machines die mensen op steeds meer terreinen overtreffen. De koning pleit voor ‘responsible ai’.",
+   "url": "https://www.computable.nl/2026/12/25/koning-willem-alexander-waarschuwt-voor-risicos-ai/"
+  },
   {
    "id": "fbdf2b9c14c6",
    "titel": "OpenAI scherpt toezicht aan na virtuele bruiloft AI-agents",
@@ -4449,126 +4469,6 @@
    "datum": "2026-10-27",
    "samenvatting": "De papieren die Anthropic heeft ingeleverd om een beursgang mogelijk te maken staan bol van de waarschuwingen. Misbruik van AI-modellen kan leiden tot \"chemische, biologische of andere gevaarlijke wapens\", schrijft het Amerikaanse AI-bedrijf. Ook wijst het op zijn miljardenschuld en -verlies. Toc...",
    "url": "https://nos.nl/l/2636916"
-  },
-  {
-   "id": "ff437b403488",
-   "titel": "Data Visualization in the Agentic Era",
-   "categorie": "BI",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-10-26",
-   "samenvatting": "Data visualizations help people identify patterns, trends, and outliers in their data. However, creating a useful visual requires several decisions: which chart and data to use, how to map the data to visual properties such as color and position, and how the finished visual should look. AI-assist...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Data-Visualization-in-the-Agentic-Era/ba-p/5376290"
-  },
-  {
-   "id": "e0e3b59f6eed",
-   "titel": "OpenAI traint modellen niet langer op live internet",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-26",
-   "samenvatting": "OpenAI heeft eigen trainingsomgevingen laten aanvallen. De agents ontdekten onbekende kwetsbaarheden, ontsnapten uit microVM’s en communiceerden met elkaar via de processorcache. Frontier-modellen trainen voortaan als gevolg daarvan zonder toegang tot het live internet, vanwege significante risic...",
-   "url": "https://www.techzine.nl/nieuws/security/583124/openai-traint-modellen-niet-langer-op-live-internet/"
-  },
-  {
-   "id": "d8725372cba4",
-   "titel": "Microsoft & Snowflake’s Commitment to Apache Ossie",
-   "categorie": "Data",
-   "bron": "Power BI Blog (Microsoft)",
-   "taal": "en",
-   "datum": "2026-10-26",
-   "samenvatting": "If you haven't already, check out FabCon and SQLCon 2026 in Barcelona: Building the data foundation for Microsoft Copilot and Agents for a complete look at all of our FabCon Europe announcements across Fabric and Microsoft Databases. Advancing an open, interoperable semantic foundation for AI-pow...",
-   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Microsoft-Snowflake-s-Commitment-to-Apache-Ossie/ba-p/5369534"
-  },
-  {
-   "id": "ca76a04971dd",
-   "titel": "Kort: ’15 procent NL-organisaties getroffen door PHP-aanval’, Gartner deelt 5 ai-trends voor 2027 (en meer)",
-   "categorie": "AI",
-   "bron": "Computable",
-   "taal": "nl",
-   "datum": "2026-10-26",
-   "samenvatting": "In dit nieuwsoverzicht: Nederlandse organisaties bovengemiddeld vaak getroffen door php-aanvallen, Gartner waarschuwt voor fors hogere ai-kosten e, Oracle paait partners met 1 miljard dollar, Previder breidt uit naar het VK, en Atos en Fortinet zetten streep door landen-aanpak.",
-   "url": "https://www.computable.nl/2026/10/26/kort-15-procent-nl-organisaties-getroffen-door-php-aanval-gartner-deelt-5-ai-trends-voor-2027-en-meer/"
-  },
-  {
-   "id": "c83134b84015",
-   "titel": "Your AI rollout could cost you the experts it was meant to help",
-   "categorie": "AI",
-   "bron": "Camunda Blog (procesautomatisering)",
-   "taal": "en",
-   "datum": "2026-10-26",
-   "samenvatting": "Insurers already run AI in pilots. Few have it changing how claims and underwriting get done. What separates the two is whether AI agents work inside a process redesigned for them, before their best people leave.",
-   "url": "https://camunda.com/blog/2026/10/great-process-reengineering-insurance/"
-  },
-  {
-   "id": "adea183a9d9e",
-   "titel": "Announcing workspace monitoring integration for Fabric Data Warehouse (Preview)",
-   "categorie": "BI",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-10-26",
-   "samenvatting": "With Microsoft Fabric Data Warehouse integration with workspace monitoring (Preview), you can analyze completed warehouse query activity across an entire workspace from the monitoring Eventhouse and KQL database, helping you find failed or slow queries and quickly identify the warehouse that need...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Announcing-workspace-monitoring-integration-for-Fabric-Data/ba-p/5376599"
-  },
-  {
-   "id": "a8626e0b870f",
-   "titel": "NetSuite ook headless: SuiteSkills geven Claude en ChatGPT ERP-kennis",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-26",
-   "samenvatting": "Met SuiteSkills doet Oracle NetSuite iets wat weinig ERP-leveranciers doen: het stelt zijn eigen proceskennis beschikbaar voor verschillende AI-modellen. Ruim 45 skills voor finance, voorraad, projecten en HR draaien niet alleen in Ask Oracle, maar ook in Claude en ChatGPT. Daarmee maakt NetSuite...",
-   "url": "https://www.techzine.nl/blogs/applications/583121/netsuite-ook-headless-suiteskills-geven-claude-en-chatgpt-erp-kennis/"
-  },
-  {
-   "id": "989779288fdc",
-   "titel": "Kabinet rekent op ai voor forse bezuiniging op personeel",
-   "categorie": "AI",
-   "bron": "Computable",
-   "taal": "nl",
-   "datum": "2026-10-26",
-   "samenvatting": "Technologie moet de overheid slagvaardiger maken. It en digitalisering spelen een belangrijke rol bij de sanering van de rijksoverheid die het kabinet maandagochtend aankondigde. Dit blijkt uit de Voortgangsbrief Slagvaardige Overheid van staatssecretaris Eric van den Burg (BZK).",
-   "url": "https://www.computable.nl/2026/10/26/kabinet-rekent-op-ai-voor-forse-bezuiniging-op-personeel/"
-  },
-  {
-   "id": "926216512a94",
-   "titel": "Cisco Model Foundry wil prestaties van AI koppelen aan vertrouwen",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-26",
-   "samenvatting": "Cisco kondigt vandaag tijdens Partner Summit aan dat het de eigen modellen beschikbaar gaat stellen via Model Foundry. Met andere woorden, domein-specifieke AI-modellen die het zelf ontwikkelt zijn nu centraal beschikbaar. Dat lijkt wellicht niet zo’n grote stap, maar is dat wel degelijk. We legg...",
-   "url": "https://www.techzine.nl/blogs/analytics/583163/cisco-stelt-eigen-ai-modellen-breed-beschikbaar-via-model-foundry/"
-  },
-  {
-   "id": "823aac33e0c5",
-   "titel": "Oracle wordt een ‘system of outcomes’ voor agents",
-   "categorie": "Data",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-26",
-   "samenvatting": "De agents binnen het Oracle-domein moeten leiden tot een ‘system of outcomes’ bovenop een system of record. Tijdens AI World 2026 spreekt de IT-speler van agentic acties die op een hoger niveau dan voorheen te plannen en orkestreren zijn. Het resultaat is een beheerlaag die de database centraal h...",
-   "url": "https://www.techzine.nl/blogs/applications/583158/oracle-wordt-een-system-of-outcomes-voor-agents/"
-  },
-  {
-   "id": "434ecb77b218",
-   "titel": "CodeRabbit voert gratis scans uit en voegt zich bij OpenAI-initiatief",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-26",
-   "samenvatting": "CodeRabbit gaat maximaal 5000 dollar aan securityscans per organisatie gratis uitvoeren, voor een totaalwaarde van 1 miljoen dollar. Daarnaast voegt de code review-speler zich bij het Daybreak Defense Network van OpenAI. Deep Scan zet LLM’s in zoals onder meer OpenAI GPT-6.1 Sol. Het neemt daarbi...",
-   "url": "https://www.techzine.nl/nieuws/security/583155/coderabbit-voert-gratis-scans-uit-en-voegt-zich-bij-openai-initiatief/"
-  },
-  {
-   "id": "322ec1626872",
-   "titel": "Connect coding agents to Fabric notebooks with FNTK (Preview)",
-   "categorie": "BI",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-10-26",
-   "samenvatting": "The Fabric Notebook Toolkit (Preview) helps developers shorten the feedback loop between writing code and validating it with live notebook results. It connects coding agents to Microsoft Fabric notebooks through a command-line interface (CLI) that runs in the terminal alongside tools such as Clau...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Connect-coding-agents-to-Fabric-notebooks-with-FNTK-Preview/ba-p/5375986"
   }
  ]
 }
