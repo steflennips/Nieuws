@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-27T10:50:07+00:00",
+ "bijgewerkt": "2026-12-28T12:40:56+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
@@ -21,8 +21,8 @@
    "feed": "SQLBI",
    "status": "OK",
    "items": 30,
-   "bewaard": 1,
-   "verouderd": 24,
+   "bewaard": 2,
+   "verouderd": 23,
    "geweigerd": 0
   },
   {
@@ -37,8 +37,8 @@
    "feed": "Camunda Blog (procesautomatisering)",
    "status": "OK",
    "items": 50,
-   "bewaard": 9,
-   "verouderd": 14,
+   "bewaard": 8,
+   "verouderd": 15,
    "geweigerd": 4
   },
   {
@@ -53,7 +53,7 @@
    "feed": "Computable",
    "status": "OK",
    "items": 10,
-   "bewaard": 3,
+   "bewaard": 2,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -80,6 +80,56 @@
   }
  ],
  "items": [
+  {
+   "id": "cf34b1d9190b",
+   "titel": "MongoDB dicht tien kwetsbaarheden, waaronder kritiek Unicode-lek",
+   "categorie": "Data",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-28",
+   "samenvatting": "Een kritieke kwetsbaarheid in MongoDB Ops Manager stelt aanvallers zonder inloggegevens in staat accounts van legitieme gebruikers over te nemen. Het lek is een van de tien kwetsbaarheden die het databasebedrijf kort voor kerst bekendmaakte. Ops Manager is een platform voor het beheer van MongoDB...",
+   "url": "https://www.techzine.nl/nieuws/security/585499/mongodb-dicht-tien-kwetsbaarheden-waaronder-kritiek-unicode-lek/"
+  },
+  {
+   "id": "7fa0f9a987da",
+   "titel": "Palo Alto Networks koopt Terra Security, dat AI-aanvallen simuleert",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-28",
+   "samenvatting": "Palo Alto Networks blijft via overnames groeien. Terra Security, gericht op het aansturen van AI-agents om cyberaanvallen na te bootsen, wordt volgens Calcalist voor zo’n 550 miljoen dollar ingelijfd. De technieken en innovaties van Terra zouden op den duur in het Cortex-platform van Palo Alto Ne...",
+   "url": "https://www.techzine.nl/nieuws/security/585488/palo-alto-networks-koopt-terra-security-dat-ai-aanvallen-simuleert/"
+  },
+  {
+   "id": "731dcbc31a9a",
+   "titel": "SK hynix heeft AI-troef in productie: snelste geheugen voor GPU’s",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-28",
+   "samenvatting": "HBM4E is de nieuwste generatie van het supersnelle geheugen dat direct naast AI-chips wordt geplaatst. SK hynix verrast de concurrentie door nu al met de massaproductie ervan te beginnen. Eén nadeel: de keuze is gevallen op een lagere capaciteit dan eerder in samples voorkwam. SK hynix kiest name...",
+   "url": "https://www.techzine.nl/nieuws/devices/585502/sk-hynix-heeft-ai-troef-in-productie-snelste-geheugen-voor-gpus/"
+  },
+  {
+   "id": "6d67149f8431",
+   "titel": "Satya Nadella twijfelt aan maatschappelijke opbrengst van AI",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-28",
+   "samenvatting": "De periode tussen kerst en nieuwjaarsdag zet mensen soms aan het denken. Dat geldt in elk geval voor Satya Nadella (foto), CEO van Microsoft. Hij vraagt zich af of AI het leven van mensen daadwerkelijk verbetert. Natuurlijk spreekt de CEO ook een ambitie uit. Kunstmatige intelligentie moet volgen...",
+   "url": "https://www.techzine.nl/nieuws/applications/585505/satya-nadella-twijfelt-aan-maatschappelijke-opbrengst-van-ai/"
+  },
+  {
+   "id": "313b54f13f74",
+   "titel": "Google beperkt inzet Gemini voor het kraken van encryptie",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-28",
+   "samenvatting": "Google meldt dat het veiligheidsmaatregelen introduceert voor de nieuwste Gemini-modellen. Het betreft op dit moment de modellen Carbon en Neon. De maatregelen moeten voorkomen dat gebruikers veelgebruikte cryptografische systemen met behulp van AI kunnen kraken. Moderne cryptografie vormt de bas...",
+   "url": "https://www.techzine.nl/nieuws/security/585491/google-beperkt-inzet-gemini-voor-het-kraken-van-encryptie/"
+  },
   {
    "id": "9e26cd54f5fb",
    "titel": "In 2027 draait AI in HR om context",
@@ -279,6 +329,16 @@
    "datum": "2026-12-22",
    "samenvatting": "Anthropic maakte maandag nieuwe beveiligingsmaatregelen bekend om ongeautoriseerde acties van zijn AI-modellen te beperken. Het bedrijf testte naar eigen zeggen ook met succes een procedure om het tempo van recursieve zelfverbetering door AI te beperken. Dit meldt Reuters. Anthropic reageert met...",
    "url": "https://www.techzine.nl/nieuws/applications/585319/anthropic-zet-rem-op-zelfverbetering-van-ai/"
+  },
+  {
+   "id": "5ab83b42519a",
+   "titel": "SQLBI+ updates in December 2026",
+   "categorie": "BI",
+   "bron": "SQLBI",
+   "taal": "en",
+   "datum": "2026-12-22",
+   "samenvatting": "We released a new video and a new article for SQLBI+ subscribers. Compare different storage engines for semantic models You have several storage options in a semantic model on Fabric and Power BI. The tables of a semantic model can…",
+   "url": "https://www.sqlbi.com/blog/marco/2026/12/22/sqlbi-updates-in-december-2026/"
   },
   {
    "id": "4cb3ef80b7b2",
@@ -4229,106 +4289,6 @@
    "datum": "2026-10-29",
    "samenvatting": "Your teams are ready to build. They know their data, understand their business, and need the freedom to manage the workspaces where ideas become solutions. As adoption grows, that freedom becomes even more valuable. So does the ability to protect the settings that matter most. A workspace admin r...",
    "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Using-Allow-workspace-settings-editing-policy-in-Fabric-Preview/ba-p/5377845"
-  },
-  {
-   "id": "e95b75f1c6c9",
-   "titel": "Akamai lanceert AI Inference Service en Agent Sandbox",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-28",
-   "samenvatting": "Akamai brengt twee nieuwe diensten naar Akamai Cloud: Akamai Inference voor managed model serving en Akamai Agent Sandbox voor de geïsoleerde uitvoering van code die AI-agents zelf schrijven. Met de twee nieuwe diensten wil Akamai bedrijven één platform bieden voor het bouwen, draaien en beveilig...",
-   "url": "https://www.techzine.nl/nieuws/infrastructure/583270/akamai-lanceert-ai-inference-service-en-agent-sandbox/"
-  },
-  {
-   "id": "d8ab32c2d8b1",
-   "titel": "Govern your Microsoft Fabric data estate from one place with the OneLake catalog and Govern Skills (Generally Available)",
-   "categorie": "BI",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-10-28",
-   "samenvatting": "The Govern experience in the OneLake catalog is now generally available, providing centralized governance capabilities for tenants, domains, capacities, workspaces, tags, and policies in Microsoft Fabric. Govern Skills are also now available in the Skills for Fabric collection, giving AI agents t...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Govern-your-Microsoft-Fabric-data-estate-from-one-place-with-the/ba-p/5377369"
-  },
-  {
-   "id": "d33525fc8eb0",
-   "titel": "More ways to use scalar UDFs in Microsoft Fabric Data Warehouse (Preview)",
-   "categorie": "BI",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-10-28",
-   "samenvatting": "Scalar user-defined functions (UDFs) let data teams define a business rule once and reuse it across workloads in both Warehouse and the SQL analytics endpoint in Microsoft Fabric. This helps teams maintain consistent logic without duplicating it across queries. Some business rules require more th...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/More-ways-to-use-scalar-UDFs-in-Microsoft-Fabric-Data-Warehouse/ba-p/5376708"
-  },
-  {
-   "id": "a917f67db803",
-   "titel": "91% Nederlandse organisaties had incident met AI-agent",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-28",
-   "samenvatting": "Vrijwel alle Nederlandse organisaties (91 procent) kregen het afgelopen jaar te maken met een securityincident rond een AI-agent. Slechts 34 procent loste dat binnen 24 uur op. Dat blijkt uit wereldwijd onderzoek van ServiceNow onder ruim 3.700 security- en techleiders. AI-agents zitten niet lang...",
-   "url": "https://www.techzine.nl/nieuws/security/583268/91-nederlandse-organisaties-had-incident-met-ai-agent/"
-  },
-  {
-   "id": "726df706cd04",
-   "titel": "Dell breidt cyberresilience uit naar AI, identiteit en quantum",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-28",
-   "samenvatting": "Dell Technologies breidt zijn cyberresilience-portfolio uit met nieuwe diensten voor AI-omgevingen, herstel van identiteitsplatforms en quantum-safe encryptie in PowerStore. Dell richt zich met de aankondiging op de drie domeinen waar aanvallers volgens het bedrijf steeds vaker toeslaan. De kern...",
-   "url": "https://www.techzine.nl/nieuws/infrastructure/583260/dell-breidt-cyberresilience-uit-naar-ai-identiteit-en-quantum/"
-  },
-  {
-   "id": "6b722784aecf",
-   "titel": "Migrating from Camunda 7 to Camunda 8: What Support Does AI Bring?",
-   "categorie": "AI",
-   "bron": "Camunda Blog (procesautomatisering)",
-   "taal": "en",
-   "datum": "2026-10-28",
-   "samenvatting": "AI can make Camunda 7-to-8 migrations faster and less costly—but cleaner output doesn’t guarantee correctness. In a four-run comparison on one sample application, a fully agentic Sonnet run used 40% fewer input tokens and finished in about half the time of the converter-and-OpenRewrite path, yet...",
-   "url": "https://camunda.com/blog/2026/10/migrating-from-camunda-7-to-camunda-8-what-support-does-ai-bring/"
-  },
-  {
-   "id": "5a3ff8788438",
-   "titel": "From one prompt to a governed Dataverse app: the Dataverse plugin lands in Copilot Cowork",
-   "categorie": "AI",
-   "bron": "Microsoft Power Platform Blog (Power Automate)",
-   "taal": "en",
-   "datum": "2026-10-28",
-   "samenvatting": "The Microsoft Dataverse plugin for Copilot Cowork turns a plain-language request into real Dataverse tables, sample data and a published app, with every change approved by you and every action running under your own permissions. The post From one prompt to a governed Dataverse app: the Dataverse...",
-   "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/10/28/dataverse-plugin-copilot-cowork/"
-  },
-  {
-   "id": "331f7028edb8",
-   "titel": "CIO’s vetrouwen veiligheid AI-agents, maar inzicht is gebrekkig",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-28",
-   "samenvatting": "Driekwart van de Nederlandse CIO’s vertrouwt erop dat hun AI-agents veilig en volgens de regels werken. Toch weet maar 38 procent precies hoe data door de organisatie stroomt. Ook heeft maar een kwart volledig zicht op de software supply chain. Dat blijkt uit onderzoek van Red Hat onder 1.400 CIO...",
-   "url": "https://www.techzine.nl/nieuws/security/583273/cios-vetrouwen-veiligheid-ai-agents-maar-inzicht-is-gebrekkig/"
-  },
-  {
-   "id": "0fe553949cbf",
-   "titel": "Kort: Waag lanceert sociale-mediaplatform zonder Big Tech-algoritmes, Wtta-regeling van kracht (en meer)",
-   "categorie": "Automatisering",
-   "bron": "Computable",
-   "taal": "nl",
-   "datum": "2026-10-28",
-   "samenvatting": "Waag passeert Big Tech met alternatief platform, uitleners moeten zich vóór 2027 aanmelden voor Wtta-overgangsregeling, Proton stelt gebruik van ai als voorwaarde voor baan, NetSuite zet ai-agents in voor automatisering bedrijfsprocessen, en Main Capital koopt Duitse specialist in productdatabeheer.",
-   "url": "https://www.computable.nl/2026/10/28/kort-waag-lanceert-sociale-mediaplatform-zonder-big-tech-algoritmes-wtta-regeling-van-kracht-en-meer/"
-  },
-  {
-   "id": "00c0238adee1",
-   "titel": "Pinecone brengt eigen vector-zoektechnologie naar PostgreSQL",
-   "categorie": "Data",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-10-28",
-   "samenvatting": "Pinecone presenteert onder de naam pg_pinecone een opensource-uitbreiding voor PostgreSQL. Hiermee kunnen ontwikkelaars vectorzoekopdrachten uitvoeren zonder dat ze een afzonderlijke vectordatabase moeten gebruiken. Pg_pinecone zorgt met name bij AI-toepassingen voor snellere zoekopdrachten en ee...",
-   "url": "https://www.techzine.nl/nieuws/applications/583262/pinecone-brengt-eigen-vector-zoektechnologie-naar-postgresql/"
   }
  ]
 }
