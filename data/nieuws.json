@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-30T11:26:46+00:00",
+ "bijgewerkt": "2026-12-31T11:45:33+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
@@ -53,7 +53,7 @@
    "feed": "Computable",
    "status": "OK",
    "items": 10,
-   "bewaard": 0,
+   "bewaard": 2,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -80,6 +80,56 @@
   }
  ],
  "items": [
+  {
+   "id": "751da2db40fb",
+   "titel": "Na Google ook Anthropic doelwit van cyberaanvallen",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-31",
+   "samenvatting": "Anthropic heeft pogingen om in te breken in zijn systemen ontdekt en verijdeld. Dat meldde Reuters woensdag op basis van een ingewijde bron, een dag nadat Google bekendmaakte dat aanvallers broncode van twee AI-modellen hadden gestolen. Anthropic had geen aanwijzingen dat er iets was gestolen. Oo...",
+   "url": "https://www.techzine.nl/nieuws/security/585579/na-google-ook-anthropic-doelwit-van-cyberaanvallen/"
+  },
+  {
+   "id": "be4ec5af31b6",
+   "titel": "2027 is de storm vóór het gouden tijdperk van AI",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-30",
+   "samenvatting": "In 2027 gaan organisaties een beslissende fase van het AI-tijdperk in. Dezelfde technologie die een enorme sprong voorwaarts belooft op het gebied van softwarekwaliteit, veerkracht en productiviteit, maakt het tegelijkertijd steeds eenvoudiger om geavanceerde cyberaanvallen uit te voeren. Organis...",
+   "url": "https://www.techzine.nl/experts/security/585395/2027-is-de-storm-voor-het-gouden-tijdperk-van-ai/"
+  },
+  {
+   "id": "a49d44bcb76a",
+   "titel": "Dit zijn de aanvalsmethoden die de banken teisteren",
+   "categorie": "Automatisering",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-30",
+   "samenvatting": "Het Nationaal Cyber Security Centrum (NCSC) signaleert een vuurwerk van geautomatiseerde cyberaanvallen op financiële instellingen. Op basis van signalen en meldingen van partners ziet het NCSC vlak voor de jaarwisseling een sterke toename van verdachte activiteiten bij banken.",
+   "url": "https://www.computable.nl/2026/12/30/dit-zijn-de-aanvalsmethoden-die-de-banken-teisteren/"
+  },
+  {
+   "id": "8eb5ac58b5e9",
+   "titel": "Oracle leent 15,7 miljard bij Broadcom voor OpenAI-chip",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-30",
+   "samenvatting": "Jalapeño, de door OpenAI en Broadcom ontwikkelde AI-chip, is gewild bij Oracle. Het cloudbedrijf is voornemens om een groot deel van de rekencapaciteit van OpenAI te verzorgen, maar zal dit doen via een lening bij Broadcom van 15,7 miljard dollar. Dat meldt The Information. Oracle en Broadcom maa...",
+   "url": "https://www.techzine.nl/nieuws/infrastructure/585549/oracle-leent-157-miljard-bij-broadcom-voor-openai-chip/"
+  },
+  {
+   "id": "036b16e1da94",
+   "titel": "Kort: Efteling getroffen door datalek, hack bij salarissoftware, code Google Gemini gestolen (en meer)",
+   "categorie": "AI",
+   "bron": "Computable",
+   "taal": "nl",
+   "datum": "2026-12-30",
+   "samenvatting": "In dit nieuwsoverzicht: hackers kopiëren persoonsgegevens van bezoekers en medewerkers van de Efteling, Google verliest code van twee Gemini-modellen en cybercriminelen krijgen toegang tot gevoelige salarisgegevens. Verder: beveiligingsbedrijf Rootsec telt 191 Nederlandse cyberincidenten in 2026.",
+   "url": "https://www.computable.nl/2026/12/30/kort-efteling-getroffen-door-datalek-hack-bij-salarissoftware-code-google-gemini-gestolen-en-meer/"
+  },
   {
    "id": "d7933568990d",
    "titel": "Hacker breekt in bij Google en steelt softwarecode van twee AI-modellen",
@@ -4099,16 +4149,6 @@
    "datum": "2026-11-02",
    "samenvatting": "De eerste release candidate of Linux 7.4 is vrijgegeven na een ongewoon lange ontwikkelperiode (‘merge window’). Volgens Linux-oprichter Linus Torvalds is AI-gedreven softwareontwikkeling de belangrijkste reden voor het grote aantal veranderingen aan de kernel. In een toelichting stelt Torvalds d...",
    "url": "https://www.techzine.nl/nieuws/devops/583444/steeds-grotere-rol-voor-ai-bij-linux-ontwikkeling/"
-  },
-  {
-   "id": "668ba99e4b11",
-   "titel": "Ongeneeslijk zieke hoogleraar Jan Rotmans laat 'AI-tweeling' van zichzelf maken",
-   "categorie": "AI",
-   "bron": "NOS Tech",
-   "taal": "nl",
-   "datum": "2026-10-31",
-   "samenvatting": "Lezingen geven en vragen beantwoorden, ook als hij er zelf niet meer is. Dat moet een digitale versie van hoogleraar Jan Rotmans (65) straks kunnen. De ongeneeslijk zieke wetenschapper laat met kunstmatige intelligentie zijn \"digitale tweeling\" bouwen. Op die manier moet zijn kennis over maatscha...",
-   "url": "https://nos.nl/l/2637407"
   }
  ]
 }
