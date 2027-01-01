@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-31T11:45:33+00:00",
+ "bijgewerkt": "2027-01-01T11:59:05+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
@@ -66,7 +66,7 @@
    "feed": "Techzine",
    "status": "OK",
    "items": 10,
-   "bewaard": 3,
+   "bewaard": 5,
    "verouderd": 0,
    "geweigerd": 0
   },
@@ -81,6 +81,26 @@
  ],
  "items": [
   {
+   "id": "5d5951aae1f5",
+   "titel": "Vier ontwikkelingen die bepalen hoe organisaties AI in 2027 inzetten",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2027-01-01",
+   "samenvatting": "Een bedrijf koopt een AI-tool, geeft medewerkers toegang en noemt zichzelf AI-getransformeerd. Maar toegang tot een model is nog geen resultaat. In gesprekken met klanten zie ik dat organisaties steeds vaker worstelen met dezelfdevraag: hoe zet je AI gericht in, op een manier die past bij je bedr...",
+   "url": "https://www.techzine.nl/experts/analytics/585410/vier-ontwikkelingen-die-bepalen-hoe-organisaties-ai-in-2027-inzetten/"
+  },
+  {
+   "id": "f6804510df3c",
+   "titel": "HPE-topman vreest kapitaaltekort, geen AI-zeepbel",
+   "categorie": "AI",
+   "bron": "Techzine",
+   "taal": "nl",
+   "datum": "2026-12-31",
+   "samenvatting": "Antonio Neri (foto), CEO van HPE, veegt de vrees voor een AI-zeepbel van tafel, maar waarschuwt dat het geld dat nodig is om infrastructuur te blijven bouwen wellicht niet onbeperkt is. Volgens Neri is er aan de vraagzijde geen sprake van een zeepbel, schrijft The Register. De vraag is volgens he...",
+   "url": "https://www.techzine.nl/nieuws/infrastructure/585592/hpe-topman-vreest-kapitaaltekort-geen-ai-zeepbel/"
+  },
+  {
    "id": "751da2db40fb",
    "titel": "Na Google ook Anthropic doelwit van cyberaanvallen",
    "categorie": "AI",
@@ -89,6 +109,16 @@
    "datum": "2026-12-31",
    "samenvatting": "Anthropic heeft pogingen om in te breken in zijn systemen ontdekt en verijdeld. Dat meldde Reuters woensdag op basis van een ingewijde bron, een dag nadat Google bekendmaakte dat aanvallers broncode van twee AI-modellen hadden gestolen. Anthropic had geen aanwijzingen dat er iets was gestolen. Oo...",
    "url": "https://www.techzine.nl/nieuws/security/585579/na-google-ook-anthropic-doelwit-van-cyberaanvallen/"
+  },
+  {
+   "id": "4a366517fc10",
+   "titel": "Hoe werkt AI-tool Artex bij de cyberaanvallen op banken? En nog drie vragen",
+   "categorie": "AI",
+   "bron": "NOS Tech",
+   "taal": "nl",
+   "datum": "2026-12-31",
+   "samenvatting": "Hackers hebben de afgelopen dagen geprobeerd om in de systemen van meerdere Nederlandse banken te komen. Eerder vandaag meldde ASN Bank dat het als gevolg daarvan tijdelijk niet mogelijk is om nieuwe rekeningen of verzekeringen af te sluiten bij de bank. Het Nationaal Cyber Security Centrum (NCSC...",
+   "url": "https://nos.nl/l/2646015"
   },
   {
    "id": "be4ec5af31b6",
