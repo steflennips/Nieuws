@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2027-01-01T11:59:05+00:00",
+ "bijgewerkt": "2027-01-02T10:58:34+00:00",
  "feeds": [
   {
    "feed": "Power BI Blog (Microsoft)",
@@ -21,8 +21,8 @@
    "feed": "SQLBI",
    "status": "OK",
    "items": 30,
-   "bewaard": 3,
-   "verouderd": 22,
+   "bewaard": 2,
+   "verouderd": 23,
    "geweigerd": 0
   },
   {
@@ -4099,86 +4099,6 @@
    "datum": "2026-11-03",
    "samenvatting": "Access more Unity Catalog objects through the existing mirrored catalog experience in Microsoft Fabric We are expanding Mirrored Azure Databricks catalogs in Microsoft Fabric to support materialized views and streaming tables alongside tables. These objects remain created and managed in Azure Dat...",
    "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Announcing-support-for-Materialized-views-and-streaming-tables/ba-p/5377928"
-  },
-  {
-   "id": "ff99bb7dd341",
-   "titel": "Dataverse goes where you build: Copilot Cowork, coding agents and n8n",
-   "categorie": "Automatisering",
-   "bron": "Microsoft Power Platform Blog (Power Automate)",
-   "taal": "en",
-   "datum": "2026-11-02",
-   "samenvatting": "The Dataverse plugin and native integrations now reach Copilot Cowork, GitHub Copilot, Claude, Codex and ChatGPT, Cursor, Gemini CLI, Google Antigravity and n8n, so developers and makers get the same trusted business data and guardrails in the tools they already use. The post Dataverse goes where...",
-   "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/11/02/dataverse-for-coding-agents-n8n-copilot-cowork/"
-  },
-  {
-   "id": "d38d58f36394",
-   "titel": "AI-spelers ondersteunen gedeelde anti-scraping-standaard",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-11-02",
-   "samenvatting": "Een zogeheten ‘policy token’ zal scraping door de grootste AI-modelbouwers tegengaan. Deze standaard binnen het bestaande robots.txt krijgt de steun van OpenAI, Google, Microsoft en Anthropic. Tot nu toe moesten uitgevers per AI-bedrijf een anti-scraping-standaard adopteren. Kevin Kelley, Technic...",
-   "url": "https://www.techzine.nl/nieuws/infrastructure/583433/ai-spelers-ondersteunen-gedeelde-anti-scraping-standaard/"
-  },
-  {
-   "id": "d2783cf958c5",
-   "titel": "DAX with AI: Scenarios is now available",
-   "categorie": "BI",
-   "bron": "SQLBI",
-   "taal": "en",
-   "datum": "2026-11-02",
-   "samenvatting": "This post describes DAX with AI: Scenarios, our new video course on using AI for complex business requirements in DAX. DISCLAIMER: I drafted this post with the help of AI, starting from my notes and the outlines of the course…",
-   "url": "https://www.sqlbi.com/blog/marco/2026/11/02/dax-with-ai-scenarios-is-now-available/"
-  },
-  {
-   "id": "9a47a3031dae",
-   "titel": "Diepe verdeeldheid over generatieve ai in de wetenschap",
-   "categorie": "AI",
-   "bron": "Computable",
-   "taal": "nl",
-   "datum": "2026-11-02",
-   "samenvatting": "Nederlandse experts zijn sterk verdeeld over welke rol generatieve ai zoals ChatGPT moet spelen in de toekomst van de wetenschap. Dat blijkt uit het rapport 'Regie over ai in de wetenschap' van het Rathenau Instituut. De onderzoekers roepen betrokkenen op om snel met elkaar keuzes te maken.",
-   "url": "https://www.computable.nl/2026/11/02/diepe-verdeeldheid-over-generatieve-ai-in-de-wetenschap/"
-  },
-  {
-   "id": "77a24df8194e",
-   "titel": "DeepSeek Super-Agent is open-source Claude Code-alternatief",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-11-02",
-   "samenvatting": "DeepSeek presenteert een prototype van een meer autonome programmeeragent in een poging Claude Code van Anthropic concurrentie aan te doen. Daarmee begeeft de Chinese AI-modelbouwer zich nadrukkelijker op de markt voor programmeerassistenten. DeepSeek noemt het nieuwe opensourceproject Super-Agen...",
-   "url": "https://www.techzine.nl/nieuws/applications/583451/deepseek-super-agent-is-open-source-claude-code-alternatief/"
-  },
-  {
-   "id": "6d9c0429baf2",
-   "titel": "Data Days: Learn, build, and connect with AI @Work",
-   "categorie": "BI",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-11-02",
-   "samenvatting": "Real people. Real projects. Real AI on Fabric, SQL, and Power BI. From November 2 through December 15, Data Days is your chance to get past polished demos and put data and AI to work yourself. Join a live session, build something new, work toward a certification, or connect with a community study...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Data-Days-Learn-build-and-connect-with-AI-Work/ba-p/5382446"
-  },
-  {
-   "id": "5f209baed0bf",
-   "titel": "From a prompt to an operational dashboard: Generate Real-Time Dashboards with Copilot (Preview)",
-   "categorie": "BI",
-   "bron": "Microsoft Fabric Blog",
-   "taal": "en",
-   "datum": "2026-11-02",
-   "samenvatting": "Start with the question, not a blank dashboard Which transit stations are sending the most fans toward a stadium? How does that incoming demand compare with activity at the gates? Where are queues building? Answering these operational questions traditionally requires translating them into tables,...",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/From-a-prompt-to-an-operational-dashboard-Generate-Real-Time/ba-p/5380258"
-  },
-  {
-   "id": "4473a020f5f2",
-   "titel": "Steeds grotere rol voor AI bij Linux-ontwikkeling",
-   "categorie": "AI",
-   "bron": "Techzine",
-   "taal": "nl",
-   "datum": "2026-11-02",
-   "samenvatting": "De eerste release candidate of Linux 7.4 is vrijgegeven na een ongewoon lange ontwikkelperiode (‘merge window’). Volgens Linux-oprichter Linus Torvalds is AI-gedreven softwareontwikkeling de belangrijkste reden voor het grote aantal veranderingen aan de kernel. In een toelichting stelt Torvalds d...",
-   "url": "https://www.techzine.nl/nieuws/devops/583444/steeds-grotere-rol-voor-ai-bij-linux-ontwikkeling/"
   }
  ]
 }
